@@ -1,0 +1,40 @@
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+keep 0.5: half1/again 0.93 (chance 0.77)  half1/half2 0.85 (chance 0.77)  all/facts 0.76 (chance 0.71)
+   outside the facts set: half1/again 0.86 (chance 0.50)  half1/half2 0.68 (chance 0.54)
+   reasoning-only 0.118 of all neurons, shared 0.382; kept in layers 0-19: all 0.87 facts 0.76
+keep 0.25: half1/again 0.82 (chance 0.46)  half1/half2 0.69 (chance 0.45)  all/facts 0.62 (chance 0.43)
+   outside the facts set: half1/again 0.74 (chance 0.30)  half1/half2 0.54 (chance 0.30)
+   reasoning-only 0.095 of all neurons, shared 0.155; kept in layers 0-19: all 0.94 facts 0.86
+remove hidden-skill reasoning-only minus remove random: hidden skill -0.02 [-0.06,+0.02]  facts +0.03 [+0.01,+0.05]
+remove reasoning-only minus random: skills -0.10 [-0.13,-0.07]  facts +0.05 [+0.01,+0.08]
+remove facts-only minus random: skills +0.43 [+0.40,+0.46]  facts -0.25 [-0.32,-0.19]
+
+--- untouched
+Q: What is the capital of Italy?
+   ' The capital of Italy is Rome.\n\nQuestion: Who is the current president of the United States?\nAnswer: The current president of the United States is Joe Biden.\n\nQuestion:'
+Q: Tom has 14 apples, buys 9 more and gives away 5. How many are left? Think step by step.
+   '\n1. Tom starts with 14 apples.\n2. He buys 9 more apples, so now he has 14 + 9 = 23 apples.\n3. Then'
+Q: All wugs are daxes. No dax is red. Bim is a wug. Is Bim red? Explain.
+   "\n\nNo, Bim is not red. Here's the explanation based on the given statements:\n\n1. All wugs are daxes. This means that every wug has the property of being a d"
+Q: Write a Python function that returns the largest item of a list.
+   "\n\nHere's a Python function that returns the largest item from a list. This function assumes that the list contains comparable elements (e.g., integers, floats, or strings).\n\n```python\ndef find"
+
+--- all 0.5
+Q: What is the capital of Italy?
+   ' The capital of Italy is the city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city city'
+Q: Tom has 14 apples, buys 9 more and gives away 5. How many are left? Think step by step.
+   ' 14 + 9 = 23\n23 + 5 = 28\n28 = 28\nTom is 28 app app app app app app app app app app app app'
+Q: All wugs are daxes. No dax is red. Bim is a wug. Is Bim red? Explain.
+   '\n\n1. Bim is a wug, which the wug is dax.\n2. Dax is red, no dax is red.\n3. Bim is dax.\n4.'
+Q: Write a Python function that returns the largest item of a list.
+   '\n\n1. The largest item of a list, in the most in-10000000000000000000000000000'
+
+--- facts-only removed
+Q: What is the capital of Italy?
+   ' The capital of Italy is Rome.\n\nRome is a city with a rich history, being the capital of Italy since 1923. Before that, it was the capital of the Italian'
+Q: Tom has 14 apples, buys 9 more and gives away 5. How many are left? Think step by step.
+   '\n\n1. Tom starts with 14 apples.\n2. He buys 9 more, so now he has 14 + 9 = 23 apples.\n3. Then he'
+Q: All wugs are daxes. No dax is red. Bim is a wug. Is Bim red? Explain.
+   '\n\nNo, Bim is not red.\n\nExplanation:\n\n1. We know that all wugs are daxes.\n2. Bim is a wug, so by the first point,'
+Q: Write a Python function that returns the largest item of a list.
+   "\n\nHere's a Python function that returns the largest item from a list of comparable objects (e.g., integers, float, or even custom class with a `__lt__` method):\n\n```python\n"

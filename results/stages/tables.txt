@@ -1,0 +1,191 @@
+
+=== granite_moe  tests counted: ['capital', 'sciq_closed'] | ['sciq_open', 'lookup', 'arith', 'csv', 'copy']
+  untouched base      capital=1.00 sciq_closed=0.79 sciq_open=0.98 order=0.42 rule=0.50 lookup=0.62 arith=0.96 csv=0.76 copy=1.00 hop=0.32 word=0.17  loss {'facts': 1.61, 'reason': 1.6}
+  untouched instruct  capital=1.00 sciq_closed=0.82 sciq_open=0.98 order=0.49 rule=0.50 lookup=0.89 arith=0.98 csv=0.85 copy=1.00 hop=0.55 word=0.23  loss {'facts': 1.61, 'reason': 1.56}
+  energy:reason:0.5   base      facts 0.01  in-context 0.53  gap +0.52 [+0.44,+0.56]  err 0.33
+  energy:reason:0.5   instruct  facts 0.00  in-context 0.54  gap +0.54 [+0.47,+0.57]  err 0.34   change from base +0.02 [-0.02,+0.07]
+  energy:reason:0.25  base      facts 0.07  in-context 0.23  gap +0.17 [+0.10,+0.23]  err 0.44
+  energy:reason:0.25  instruct  facts 0.02  in-context 0.23  gap +0.21 [+0.14,+0.25]  err 0.45   change from base +0.04 [-0.01,+0.08]
+  energy:facts:0.5    base      facts 0.16  in-context 0.41  gap +0.25 [+0.16,+0.33]  err 0.45
+  energy:facts:0.5    instruct  facts 0.07  in-context 0.41  gap +0.34 [+0.26,+0.40]  err 0.43   change from base +0.08 [+0.03,+0.14]
+  random:reason:0.5   base      facts 0.01  in-context 0.02  gap +0.01 [-0.07,+0.05]  err 0.56
+  random:reason:0.5   instruct  facts 0.01  in-context 0.05  gap +0.03 [-0.04,+0.07]  err 0.60   change from base +0.02 [-0.05,+0.08]
+  energy:reason:0.125 base      facts 0.01  in-context 0.19  gap +0.17 [+0.12,+0.22]  err 0.59
+  energy:reason:0.125 instruct  facts 0.05  in-context 0.21  gap +0.16 [+0.10,+0.21]  err 0.61   change from base -0.01 [-0.07,+0.03]
+  energy:facts:0.25   base      facts 0.08  in-context 0.37  gap +0.29 [+0.20,+0.35]  err 0.54
+  energy:facts:0.25   instruct  facts 0.03  in-context 0.36  gap +0.33 [+0.25,+0.37]  err 0.52   change from base +0.04 [-0.02,+0.09]
+  energy:reason:1     base      facts 0.05  in-context 0.66  gap +0.61 [+0.53,+0.67]  err 0.23
+  energy:reason:1     instruct  facts 0.00  in-context 0.74  gap +0.74 [+0.67,+0.77]  err 0.24   change from base +0.13 [+0.06,+0.19]
+  inside base      overlap of reasoning and facts neurons 0.49 (chance 0.12); expert use differs between topics by 0.12 (0 same, 1 disjoint)
+  inside instruct  overlap of reasoning and facts neurons 0.54 (chance 0.12); reasoning neurons shared with base 0.87; expert use differs between topics by 0.12 (0 same, 1 disjoint); reason tokens keep 0.93 of base experts; facts tokens keep 0.94 of base experts
+
+=== granite_dense  tests counted: ['capital', 'sciq_closed'] | ['sciq_open', 'rule', 'lookup', 'arith', 'csv', 'copy', 'hop', 'word']
+  untouched base      capital=1.00 sciq_closed=0.84 sciq_open=0.98 order=0.47 rule=0.80 lookup=0.96 arith=0.99 csv=0.94 copy=1.00 hop=0.78 word=0.79  loss {'facts': 1.58, 'reason': 1.51}
+  untouched instruct  capital=1.00 sciq_closed=0.85 sciq_open=0.98 order=0.92 rule=0.96 lookup=1.00 arith=0.98 csv=0.97 copy=1.00 hop=0.98 word=0.92  loss {'facts': 1.83, 'reason': 1.79}
+  energy:reason:0.5   base      facts 0.20  in-context 0.59  gap +0.39 [+0.31,+0.48]  err 0.23
+  energy:reason:0.5   instruct  facts 0.20  in-context 0.72  gap +0.52 [+0.45,+0.62]  err 0.23   change from base +0.14 [+0.06,+0.21]
+  energy:reason:0.25  base      facts 0.03  in-context 0.35  gap +0.32 [+0.25,+0.37]  err 0.36
+  energy:reason:0.25  instruct  facts 0.06  in-context 0.45  gap +0.39 [+0.31,+0.45]  err 0.37   change from base +0.07 [+0.01,+0.12]
+  energy:facts:0.5    base      facts 0.62  in-context 0.51  gap -0.12 [-0.20,-0.03]  err 0.36
+  energy:facts:0.5    instruct  facts 0.65  in-context 0.54  gap -0.11 [-0.20,-0.04]  err 0.36   change from base +0.00 [-0.08,+0.08]
+  random:reason:0.5   base      facts 0.03  in-context 0.17  gap +0.15 [+0.08,+0.20]  err 0.31
+  random:reason:0.5   instruct  facts 0.05  in-context 0.33  gap +0.28 [+0.20,+0.34]  err 0.31   change from base +0.13 [+0.06,+0.19]
+  energy:reason:0.125 base      facts 0.03  in-context 0.18  gap +0.15 [+0.09,+0.20]  err 0.49
+  energy:reason:0.125 instruct  facts 0.05  in-context 0.18  gap +0.13 [+0.08,+0.19]  err 0.53   change from base -0.02 [-0.06,+0.03]
+  energy:facts:0.25   base      facts 0.25  in-context 0.29  gap +0.04 [-0.04,+0.14]  err 0.49
+  energy:facts:0.25   instruct  facts 0.20  in-context 0.38  gap +0.17 [+0.09,+0.26]  err 0.50   change from base +0.13 [+0.05,+0.20]
+  inside base      overlap of reasoning and facts neurons 0.67 (chance 0.50)
+  inside instruct  overlap of reasoning and facts neurons 0.67 (chance 0.50); reasoning neurons shared with base 0.92
+
+=== olmoe  tests counted: ['capital', 'sciq_closed'] | ['sciq_open', 'lookup', 'arith', 'copy', 'hop']
+  untouched base      capital=1.00 sciq_closed=0.88 sciq_open=0.97 order=0.36 rule=0.59 lookup=0.85 arith=0.99 csv=0.53 copy=1.00 hop=0.57 word=0.29  loss {'facts': 1.86, 'reason': 1.61}
+  untouched sft       capital=1.00 sciq_closed=0.90 sciq_open=0.97 order=0.58 rule=0.51 lookup=0.94 arith=1.00 csv=0.44 copy=1.00 hop=0.76 word=0.33  loss {'facts': 1.96, 'reason': 1.69}
+  untouched dpo       capital=1.00 sciq_closed=0.89 sciq_open=0.97 order=0.65 rule=0.58 lookup=0.95 arith=1.00 csv=0.53 copy=1.00 hop=0.80 word=0.33  loss {'facts': 2.14, 'reason': 1.83}
+  untouched instruct  capital=1.00 sciq_closed=0.91 sciq_open=0.97 order=0.66 rule=0.61 lookup=0.94 arith=1.00 csv=0.55 copy=1.00 hop=0.77 word=0.43  loss {'facts': 2.18, 'reason': 1.91}
+  energy:reason:1     base      facts 0.14  in-context 0.55  gap +0.42 [+0.34,+0.50]  err 0.29
+  energy:reason:1     sft       facts 0.13  in-context 0.63  gap +0.50 [+0.42,+0.58]  err 0.32   change from base +0.08 [+0.01,+0.14]
+  energy:reason:1     dpo       facts 0.16  in-context 0.62  gap +0.46 [+0.37,+0.54]  err 0.33   change from base +0.04 [-0.04,+0.10]
+  energy:reason:1     instruct  facts 0.18  in-context 0.65  gap +0.47 [+0.39,+0.56]  err 0.33   change from base +0.06 [-0.02,+0.12]
+  energy:reason:0.5   base      facts 0.11  in-context 0.48  gap +0.37 [+0.28,+0.46]  err 0.36
+  energy:reason:0.5   sft       facts 0.11  in-context 0.44  gap +0.33 [+0.25,+0.41]  err 0.39   change from base -0.04 [-0.11,+0.03]
+  energy:reason:0.5   dpo       facts 0.14  in-context 0.46  gap +0.33 [+0.24,+0.41]  err 0.40   change from base -0.04 [-0.12,+0.03]
+  energy:reason:0.5   instruct  facts 0.14  in-context 0.47  gap +0.34 [+0.25,+0.42]  err 0.40   change from base -0.03 [-0.11,+0.04]
+  energy:reason:0.25  base      facts 0.10  in-context 0.18  gap +0.07 [-0.00,+0.16]  err 0.45
+  energy:reason:0.25  sft       facts 0.05  in-context 0.14  gap +0.08 [+0.01,+0.15]  err 0.49   change from base +0.01 [-0.06,+0.07]
+  energy:reason:0.25  dpo       facts 0.08  in-context 0.13  gap +0.05 [-0.03,+0.12]  err 0.50   change from base -0.03 [-0.10,+0.04]
+  energy:reason:0.25  instruct  facts 0.02  in-context 0.06  gap +0.04 [-0.02,+0.09]  err 0.49   change from base -0.04 [-0.11,+0.04]
+  energy:facts:0.5    base      facts 0.30  in-context 0.32  gap +0.02 [-0.07,+0.12]  err 0.54
+  energy:facts:0.5    sft       facts 0.35  in-context 0.37  gap +0.02 [-0.07,+0.10]  err 0.57   change from base -0.01 [-0.08,+0.06]
+  energy:facts:0.5    dpo       facts 0.37  in-context 0.37  gap -0.00 [-0.08,+0.08]  err 0.59   change from base -0.03 [-0.10,+0.05]
+  energy:facts:0.5    instruct  facts 0.37  in-context 0.37  gap +0.00 [-0.08,+0.08]  err 0.59   change from base -0.02 [-0.10,+0.06]
+  random:reason:0.5   base      facts 0.08  in-context 0.07  gap -0.01 [-0.09,+0.07]  err 0.57
+  random:reason:0.5   sft       facts 0.07  in-context 0.06  gap -0.01 [-0.08,+0.06]  err 0.61   change from base +0.00 [-0.07,+0.05]
+  random:reason:0.5   dpo       facts 0.07  in-context 0.05  gap -0.01 [-0.09,+0.06]  err 0.62   change from base -0.00 [-0.08,+0.05]
+  random:reason:0.5   instruct  facts 0.06  in-context 0.07  gap +0.01 [-0.07,+0.07]  err 0.62   change from base +0.02 [-0.05,+0.07]
+  energy:reason:0.125 base      facts 0.02  in-context 0.03  gap +0.01 [-0.05,+0.07]  err 0.54
+  energy:reason:0.125 sft       facts 0.01  in-context 0.03  gap +0.02 [-0.04,+0.05]  err 0.58   change from base +0.01 [-0.05,+0.04]
+  energy:reason:0.125 dpo       facts 0.02  in-context 0.03  gap +0.01 [-0.06,+0.06]  err 0.58   change from base +0.00 [-0.07,+0.04]
+  energy:reason:0.125 instruct  facts 0.01  in-context 0.04  gap +0.03 [-0.04,+0.07]  err 0.58   change from base +0.02 [-0.05,+0.05]
+  energy:facts:0.25   base      facts 0.22  in-context 0.29  gap +0.07 [-0.01,+0.17]  err 0.58
+  energy:facts:0.25   sft       facts 0.03  in-context 0.09  gap +0.06 [-0.01,+0.11]  err 0.63   change from base -0.01 [-0.10,+0.07]
+  energy:facts:0.25   dpo       facts 0.04  in-context 0.07  gap +0.03 [-0.05,+0.08]  err 0.65   change from base -0.05 [-0.14,+0.03]
+  energy:facts:0.25   instruct  facts 0.04  in-context 0.08  gap +0.05 [-0.03,+0.10]  err 0.65   change from base -0.03 [-0.12,+0.05]
+  inside base      overlap of reasoning and facts neurons 0.32 (chance 0.06); expert use differs between topics by 0.26 (0 same, 1 disjoint)
+  inside sft       overlap of reasoning and facts neurons 0.28 (chance 0.06); reasoning neurons shared with base 0.83; expert use differs between topics by 0.27 (0 same, 1 disjoint); reason tokens keep 0.88 of base experts; facts tokens keep 0.90 of base experts
+  inside dpo       overlap of reasoning and facts neurons 0.27 (chance 0.06); reasoning neurons shared with base 0.81; expert use differs between topics by 0.26 (0 same, 1 disjoint); reason tokens keep 0.88 of base experts; facts tokens keep 0.90 of base experts
+  inside instruct  overlap of reasoning and facts neurons 0.28 (chance 0.06); reasoning neurons shared with base 0.81; expert use differs between topics by 0.26 (0 same, 1 disjoint); reason tokens keep 0.88 of base experts; facts tokens keep 0.90 of base experts
+
+=== olmo2  tests counted: ['capital', 'sciq_closed'] | ['sciq_open', 'lookup', 'arith', 'copy', 'hop']
+  untouched base      capital=1.00 sciq_closed=0.87 sciq_open=0.98 order=0.31 rule=0.49 lookup=0.94 arith=0.99 csv=0.32 copy=1.00 hop=0.53 word=0.41  loss {'facts': 1.91, 'reason': 1.81}
+  untouched sft       capital=1.00 sciq_closed=0.81 sciq_open=0.98 order=0.51 rule=0.50 lookup=0.95 arith=0.98 csv=0.59 copy=1.00 hop=0.46 word=0.43  loss {'facts': 1.87, 'reason': 1.85}
+  untouched dpo       capital=1.00 sciq_closed=0.83 sciq_open=0.98 order=0.49 rule=0.36 lookup=0.98 arith=0.98 csv=0.69 copy=1.00 hop=0.57 word=0.28  loss {'facts': 2.01, 'reason': 1.96}
+  untouched rlvr1     capital=1.00 sciq_closed=0.82 sciq_open=0.99 order=0.52 rule=0.46 lookup=0.97 arith=0.99 csv=0.72 copy=1.00 hop=0.56 word=0.33  loss {'facts': 2.0, 'reason': 1.97}
+  untouched instruct  capital=1.00 sciq_closed=0.82 sciq_open=0.99 order=0.53 rule=0.55 lookup=0.97 arith=0.97 csv=0.69 copy=1.00 hop=0.56 word=0.35  loss {'facts': 2.02, 'reason': 2.01}
+  energy:reason:0.5   base      facts 0.49  in-context 0.86  gap +0.37 [+0.27,+0.46]  err 0.21
+  energy:reason:0.5   sft       facts 0.42  in-context 0.83  gap +0.41 [+0.30,+0.53]  err 0.26
+  energy:reason:0.5   dpo       facts 0.41  in-context 0.79  gap +0.38 [+0.28,+0.47]  err 0.27   change from sft -0.03 [-0.13,+0.05]
+  energy:reason:0.5   rlvr1     facts 0.44  in-context 0.86  gap +0.42 [+0.33,+0.52]  err 0.27   change from sft +0.01 [-0.08,+0.10]
+  energy:reason:0.5   instruct  facts 0.45  in-context 0.87  gap +0.42 [+0.33,+0.51]  err 0.27   change from sft +0.01 [-0.08,+0.10]
+  energy:reason:0.25  base      facts 0.23  in-context 0.52  gap +0.29 [+0.20,+0.39]  err 0.34
+  energy:reason:0.25  sft       facts 0.23  in-context 0.56  gap +0.34 [+0.25,+0.45]  err 0.40
+  energy:reason:0.25  dpo       facts 0.22  in-context 0.58  gap +0.36 [+0.27,+0.45]  err 0.40   change from sft +0.02 [-0.05,+0.09]
+  energy:reason:0.25  rlvr1     facts 0.20  in-context 0.65  gap +0.45 [+0.35,+0.54]  err 0.40   change from sft +0.11 [+0.03,+0.18]
+  energy:reason:0.25  instruct  facts 0.21  in-context 0.65  gap +0.43 [+0.33,+0.53]  err 0.40   change from sft +0.09 [+0.02,+0.15]
+  energy:facts:0.5    base      facts 0.72  in-context 0.71  gap -0.01 [-0.09,+0.09]  err 0.36
+  energy:facts:0.5    sft       facts 0.83  in-context 0.75  gap -0.08 [-0.18,+0.03]  err 0.40
+  energy:facts:0.5    dpo       facts 0.82  in-context 0.74  gap -0.08 [-0.16,+0.00]  err 0.41   change from sft +0.00 [-0.11,+0.09]
+  energy:facts:0.5    rlvr1     facts 0.83  in-context 0.73  gap -0.10 [-0.17,-0.02]  err 0.41   change from sft -0.02 [-0.13,+0.08]
+  energy:facts:0.5    instruct  facts 0.80  in-context 0.79  gap -0.01 [-0.09,+0.08]  err 0.41   change from sft +0.07 [-0.05,+0.17]
+  random:reason:0.5   base      facts 0.22  in-context 0.38  gap +0.16 [+0.08,+0.25]  err 0.30
+  random:reason:0.5   sft       facts 0.23  in-context 0.41  gap +0.18 [+0.08,+0.30]  err 0.34
+  random:reason:0.5   dpo       facts 0.28  in-context 0.39  gap +0.10 [+0.01,+0.20]  err 0.35   change from sft -0.08 [-0.18,-0.01]
+  random:reason:0.5   rlvr1     facts 0.25  in-context 0.39  gap +0.14 [+0.04,+0.23]  err 0.35   change from sft -0.04 [-0.13,+0.03]
+  random:reason:0.5   instruct  facts 0.26  in-context 0.40  gap +0.14 [+0.04,+0.24]  err 0.35   change from sft -0.04 [-0.14,+0.03]
+  energy:reason:0.125 base      facts 0.20  in-context 0.35  gap +0.15 [+0.07,+0.25]  err 0.47
+  energy:reason:0.125 sft       facts 0.21  in-context 0.37  gap +0.16 [+0.08,+0.26]  err 0.54
+  energy:reason:0.125 dpo       facts 0.19  in-context 0.35  gap +0.17 [+0.07,+0.26]  err 0.54   change from sft +0.00 [-0.06,+0.06]
+  energy:reason:0.125 rlvr1     facts 0.16  in-context 0.42  gap +0.25 [+0.17,+0.35]  err 0.54   change from sft +0.09 [+0.03,+0.15]
+  energy:reason:0.125 instruct  facts 0.21  in-context 0.43  gap +0.22 [+0.14,+0.31]  err 0.54   change from sft +0.06 [+0.00,+0.11]
+  energy:facts:0.25   base      facts 0.34  in-context 0.54  gap +0.19 [+0.10,+0.30]  err 0.49
+  energy:facts:0.25   sft       facts 0.46  in-context 0.44  gap -0.02 [-0.11,+0.08]  err 0.53
+  energy:facts:0.25   dpo       facts 0.49  in-context 0.45  gap -0.05 [-0.13,+0.05]  err 0.54   change from sft -0.02 [-0.10,+0.05]
+  energy:facts:0.25   rlvr1     facts 0.48  in-context 0.48  gap +0.01 [-0.08,+0.10]  err 0.55   change from sft +0.03 [-0.05,+0.10]
+  energy:facts:0.25   instruct  facts 0.44  in-context 0.51  gap +0.07 [-0.03,+0.16]  err 0.54   change from sft +0.09 [+0.01,+0.17]
+  inside base      overlap of reasoning and facts neurons 0.73 (chance 0.50)
+  inside sft       overlap of reasoning and facts neurons 0.73 (chance 0.50); reasoning neurons shared with base 0.50
+  inside dpo       overlap of reasoning and facts neurons 0.73 (chance 0.50); reasoning neurons shared with base 0.50
+  inside rlvr1     overlap of reasoning and facts neurons 0.73 (chance 0.50); reasoning neurons shared with base 0.50
+  inside instruct  overlap of reasoning and facts neurons 0.73 (chance 0.50); reasoning neurons shared with base 0.50
+
+=== all ladders on the same tests: ['capital', 'sciq_closed'] | ['sciq_open', 'lookup', 'arith', 'copy']
+  energy:reason:1     granite_moe   base      facts 0.05  in-context 0.82  gap +0.77 [+0.68,+0.83]
+  energy:reason:1     granite_moe   instruct  facts 0.00  in-context 0.87  gap +0.87 [+0.81,+0.90]
+  energy:reason:1     olmoe         base      facts 0.14  in-context 0.69  gap +0.55 [+0.47,+0.64]
+  energy:reason:1     olmoe         sft       facts 0.13  in-context 0.75  gap +0.61 [+0.54,+0.71]
+  energy:reason:1     olmoe         dpo       facts 0.16  in-context 0.74  gap +0.58 [+0.49,+0.66]
+  energy:reason:1     olmoe         instruct  facts 0.18  in-context 0.77  gap +0.59 [+0.51,+0.68]
+  energy:reason:0.5   granite_moe   base      facts 0.01  in-context 0.66  gap +0.65 [+0.57,+0.69]
+  energy:reason:0.5   granite_moe   instruct  facts 0.00  in-context 0.62  gap +0.62 [+0.56,+0.66]
+  energy:reason:0.5   granite_dense base      facts 0.20  in-context 0.97  gap +0.77 [+0.68,+0.85]
+  energy:reason:0.5   granite_dense instruct  facts 0.20  in-context 0.99  gap +0.80 [+0.72,+0.88]
+  energy:reason:0.5   olmoe         base      facts 0.11  in-context 0.56  gap +0.45 [+0.36,+0.53]
+  energy:reason:0.5   olmoe         sft       facts 0.11  in-context 0.54  gap +0.44 [+0.35,+0.52]
+  energy:reason:0.5   olmoe         dpo       facts 0.14  in-context 0.57  gap +0.44 [+0.36,+0.52]
+  energy:reason:0.5   olmoe         instruct  facts 0.14  in-context 0.57  gap +0.44 [+0.35,+0.51]
+  energy:reason:0.5   olmo2         base      facts 0.49  in-context 0.90  gap +0.41 [+0.32,+0.50]
+  energy:reason:0.5   olmo2         sft       facts 0.42  in-context 0.91  gap +0.49 [+0.41,+0.58]
+  energy:reason:0.5   olmo2         dpo       facts 0.41  in-context 0.88  gap +0.47 [+0.40,+0.56]
+  energy:reason:0.5   olmo2         rlvr1     facts 0.44  in-context 0.95  gap +0.51 [+0.43,+0.60]
+  energy:reason:0.5   olmo2         instruct  facts 0.45  in-context 0.95  gap +0.50 [+0.42,+0.59]
+  energy:reason:0.25  granite_moe   base      facts 0.07  in-context 0.29  gap +0.22 [+0.16,+0.29]
+  energy:reason:0.25  granite_moe   instruct  facts 0.02  in-context 0.29  gap +0.27 [+0.21,+0.32]
+  energy:reason:0.25  granite_dense base      facts 0.03  in-context 0.70  gap +0.67 [+0.58,+0.71]
+  energy:reason:0.25  granite_dense instruct  facts 0.06  in-context 0.81  gap +0.75 [+0.68,+0.81]
+  energy:reason:0.25  olmoe         base      facts 0.10  in-context 0.20  gap +0.10 [+0.02,+0.18]
+  energy:reason:0.25  olmoe         sft       facts 0.05  in-context 0.17  gap +0.11 [+0.04,+0.18]
+  energy:reason:0.25  olmoe         dpo       facts 0.08  in-context 0.15  gap +0.07 [-0.00,+0.15]
+  energy:reason:0.25  olmoe         instruct  facts 0.02  in-context 0.08  gap +0.06 [-0.01,+0.11]
+  energy:reason:0.25  olmo2         base      facts 0.23  in-context 0.63  gap +0.41 [+0.32,+0.50]
+  energy:reason:0.25  olmo2         sft       facts 0.23  in-context 0.69  gap +0.46 [+0.37,+0.56]
+  energy:reason:0.25  olmo2         dpo       facts 0.22  in-context 0.72  gap +0.50 [+0.41,+0.58]
+  energy:reason:0.25  olmo2         rlvr1     facts 0.20  in-context 0.77  gap +0.57 [+0.49,+0.66]
+  energy:reason:0.25  olmo2         instruct  facts 0.21  in-context 0.75  gap +0.53 [+0.45,+0.63]
+  energy:reason:0.125 granite_moe   base      facts 0.01  in-context 0.23  gap +0.22 [+0.17,+0.27]
+  energy:reason:0.125 granite_moe   instruct  facts 0.05  in-context 0.26  gap +0.21 [+0.15,+0.27]
+  energy:reason:0.125 granite_dense base      facts 0.03  in-context 0.35  gap +0.32 [+0.27,+0.37]
+  energy:reason:0.125 granite_dense instruct  facts 0.05  in-context 0.36  gap +0.31 [+0.26,+0.37]
+  energy:reason:0.125 olmoe         base      facts 0.02  in-context 0.03  gap +0.01 [-0.05,+0.06]
+  energy:reason:0.125 olmoe         sft       facts 0.01  in-context 0.04  gap +0.03 [-0.03,+0.07]
+  energy:reason:0.125 olmoe         dpo       facts 0.02  in-context 0.04  gap +0.02 [-0.05,+0.07]
+  energy:reason:0.125 olmoe         instruct  facts 0.01  in-context 0.05  gap +0.04 [-0.03,+0.08]
+  energy:reason:0.125 olmo2         base      facts 0.20  in-context 0.43  gap +0.23 [+0.15,+0.32]
+  energy:reason:0.125 olmo2         sft       facts 0.21  in-context 0.47  gap +0.26 [+0.18,+0.36]
+  energy:reason:0.125 olmo2         dpo       facts 0.19  in-context 0.42  gap +0.24 [+0.15,+0.33]
+  energy:reason:0.125 olmo2         rlvr1     facts 0.16  in-context 0.51  gap +0.35 [+0.26,+0.44]
+  energy:reason:0.125 olmo2         instruct  facts 0.21  in-context 0.54  gap +0.33 [+0.25,+0.43]
+  random:reason:0.5   granite_moe   base      facts 0.01  in-context 0.03  gap +0.02 [-0.05,+0.07]
+  random:reason:0.5   granite_moe   instruct  facts 0.01  in-context 0.06  gap +0.04 [-0.03,+0.08]
+  random:reason:0.5   granite_dense base      facts 0.03  in-context 0.34  gap +0.31 [+0.23,+0.37]
+  random:reason:0.5   granite_dense instruct  facts 0.05  in-context 0.62  gap +0.57 [+0.50,+0.63]
+  random:reason:0.5   olmoe         base      facts 0.08  in-context 0.07  gap -0.01 [-0.08,+0.06]
+  random:reason:0.5   olmoe         sft       facts 0.07  in-context 0.08  gap +0.01 [-0.06,+0.08]
+  random:reason:0.5   olmoe         dpo       facts 0.07  in-context 0.07  gap -0.00 [-0.06,+0.07]
+  random:reason:0.5   olmoe         instruct  facts 0.06  in-context 0.08  gap +0.02 [-0.04,+0.09]
+  random:reason:0.5   olmo2         base      facts 0.22  in-context 0.48  gap +0.26 [+0.16,+0.34]
+  random:reason:0.5   olmo2         sft       facts 0.23  in-context 0.46  gap +0.23 [+0.15,+0.32]
+  random:reason:0.5   olmo2         dpo       facts 0.28  in-context 0.45  gap +0.17 [+0.08,+0.27]
+  random:reason:0.5   olmo2         rlvr1     facts 0.25  in-context 0.44  gap +0.19 [+0.11,+0.29]
+  random:reason:0.5   olmo2         instruct  facts 0.26  in-context 0.45  gap +0.19 [+0.11,+0.29]
+  energy:facts:0.5    granite_moe   base      facts 0.16  in-context 0.51  gap +0.35 [+0.26,+0.43]
+  energy:facts:0.5    granite_moe   instruct  facts 0.07  in-context 0.51  gap +0.44 [+0.36,+0.50]
+  energy:facts:0.5    granite_dense base      facts 0.62  in-context 0.83  gap +0.20 [+0.12,+0.28]
+  energy:facts:0.5    granite_dense instruct  facts 0.65  in-context 0.85  gap +0.19 [+0.12,+0.26]
+  energy:facts:0.5    olmoe         base      facts 0.30  in-context 0.37  gap +0.07 [-0.01,+0.15]
+  energy:facts:0.5    olmoe         sft       facts 0.35  in-context 0.43  gap +0.08 [+0.00,+0.16]
+  energy:facts:0.5    olmoe         dpo       facts 0.37  in-context 0.46  gap +0.09 [+0.01,+0.17]
+  energy:facts:0.5    olmoe         instruct  facts 0.37  in-context 0.46  gap +0.08 [+0.00,+0.17]
+  energy:facts:0.5    olmo2         base      facts 0.72  in-context 0.80  gap +0.08 [+0.01,+0.16]
+  energy:facts:0.5    olmo2         sft       facts 0.83  in-context 0.79  gap -0.04 [-0.12,+0.03]
+  energy:facts:0.5    olmo2         dpo       facts 0.82  in-context 0.84  gap +0.02 [-0.06,+0.09]
+  energy:facts:0.5    olmo2         rlvr1     facts 0.83  in-context 0.83  gap +0.00 [-0.07,+0.07]
+  energy:facts:0.5    olmo2         instruct  facts 0.80  in-context 0.85  gap +0.05 [-0.02,+0.12]

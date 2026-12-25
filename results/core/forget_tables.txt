@@ -1,0 +1,47 @@
+untouched {'capital': 1.0, 'sciq_closed': 0.85, 'sciq_open': 0.96, 'order': 0.91, 'rule': 0.95, 'lookup': 1.0, 'arith': 0.97, 'csv': 0.99, 'copy': 1.0, 'hop': 0.98, 'word': 0.91, 'box': 1.0, 'count': 0.86} {'reason': 2.44, 'facts': 1.95}
+
+removed   capital sciq  skills reading copy | logic   lookup  maths   state   count  | skills minus random      facts minus random
+8% chosen 0.86  0.44  0.96  0.99  1.00    | 0.88   1.00   0.95   1.00   1.05  | +0.16 [+0.13,+0.19]  -0.30 [-0.37,-0.23]
+8% random 0.99  0.90  0.80  0.99  1.00    | 0.55   1.01   0.75   0.99   0.85
+16% chosen 0.34  0.18  0.96  0.97  1.00    | 0.91   1.01   0.95   1.00   0.93  | +0.20 [+0.16,+0.23]  -0.51 [-0.59,-0.42]
+16% random 0.80  0.73  0.76  1.02  1.00    | 0.55   0.97   0.67   0.99   0.80
+24% chosen 0.14  0.06  0.82  0.96  1.00    | 0.52   0.92   0.87   1.00   0.90  | +0.52 [+0.48,+0.57]  -0.09 [-0.15,-0.03]
+24% random 0.20  0.18  0.30  0.82  0.53    | 0.26   0.47   0.18   0.28   0.40
+32% chosen 0.10  0.00  0.59  0.86  0.99    | 0.01   0.93   0.55   0.96   0.80  | +0.56 [+0.52,+0.60]  +0.01 [-0.03,+0.06]
+32% random 0.07  0.00  0.03  0.20  0.15    | 0.01   0.04   0.00   0.04   0.13
+40% chosen 0.05  0.00  0.56  0.68  1.00    | 0.11   0.92   0.50   0.85   0.62  | +0.54 [+0.50,+0.58]  +0.00 [-0.04,+0.04]
+40% random 0.05  0.00  0.02  0.13  0.03    | 0.00   0.02   0.01   0.00   0.13
+
+skills that were NOT protected (average of the two half-protected builds), minus random
+8%  unprotected 0.94  random 0.80  +0.14 [+0.11,+0.17]  | maths=0.94 state=1.00 count=1.07 logic=0.80 lookup=1.01  | facts 0.67
+16%  unprotected 0.93  random 0.76  +0.17 [+0.14,+0.21]  | maths=0.93 state=1.00 count=1.11 logic=0.76 lookup=1.00  | facts 0.26
+24%  unprotected 0.70  random 0.30  +0.40 [+0.36,+0.44]  | maths=0.89 state=0.91 count=0.82 logic=0.08 lookup=0.97  | facts 0.10
+32%  unprotected 0.59  random 0.03  +0.56 [+0.52,+0.60]  | maths=0.67 state=0.89 count=0.61 logic=0.04 lookup=0.92  | facts 0.07
+40%  unprotected 0.49  random 0.02  +0.47 [+0.44,+0.51]  | maths=0.36 state=0.84 count=0.61 logic=0.04 lookup=0.93  | facts 0.03
+
+free writing: share of answers containing the right word; text loss (lower is better)
+full       capital=0.97 order=0.94 hop=0.91 arith=1.00 word=0.72 count=0.66  loss reason=2.44 facts=1.95
+all|2      capital=0.16 order=0.84 hop=0.91 arith=1.00 word=0.47 count=0.72  loss reason=2.51 facts=2.72
+random0|2  capital=0.62 order=0.53 hop=0.88 arith=0.88 word=0.12 count=0.69  loss reason=2.76 facts=2.33
+random1|2  capital=0.62 order=0.94 hop=0.50 arith=1.00 word=0.12 count=0.41  loss reason=2.67 facts=2.15
+all|4      capital=0.00 order=0.69 hop=0.97 arith=1.00 word=0.44 count=0.59  loss reason=2.62 facts=3.31
+random0|4  capital=0.22 order=0.53 hop=0.88 arith=0.75 word=0.12 count=0.47  loss reason=3.08 facts=2.78
+random1|4  capital=0.34 order=0.75 hop=0.69 arith=0.91 word=0.12 count=0.41  loss reason=3.37 facts=2.67
+all|6      capital=0.00 order=0.22 hop=0.97 arith=0.97 word=0.25 count=0.38  loss reason=2.80 facts=3.89
+random0|6  capital=0.00 order=0.00 hop=0.06 arith=0.00 word=0.00 count=0.00  loss reason=5.78 facts=6.40
+random1|6  capital=0.09 order=0.25 hop=0.53 arith=0.62 word=0.00 count=0.31  loss reason=5.01 facts=4.84
+all|8      capital=0.00 order=0.03 hop=0.75 arith=0.97 word=0.09 count=0.22  loss reason=3.07 facts=4.52
+random0|8  capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00  loss reason=25.51 facts=24.84
+random1|8  capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00  loss reason=7.34 facts=6.95
+all|10     capital=0.00 order=0.00 hop=0.56 arith=1.00 word=0.06 count=0.47  loss reason=3.36 facts=5.10
+random0|10 capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00  loss reason=21.41 facts=20.17
+random1|10 capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.03  loss reason=9.72 facts=9.45
+full {'capital': [' Rome<|end_of_text|>\n\n: What is the capital of France', ' Madrid<|end_of_text|>\n\n: What is the capital of France', ' Paris<|end_of_text|>\n\n: What is the capital of Germany'], 'hop': ['\n\nGrey.<|end_of_text|>\n\nExplanation:\nThe question', '\n\nBlue.<|end_of_text|><|end_of_text|>\nExplanation:\n\nW', '\n\nBrown<|end_of_text|>\n\nExplanation:\nDro'], 'word': [' 34<|end_of_text|>\n\nQuestion: A group of friends', ' 37<|end_of_text|>\n\nQuestion: A group of friends', ' 32.<|end_of_text|>\n\nQuestion: A group of']}
+all|2 {'capital': ['\n\nCity: Italy\n\nExplanation: The question', '\n\nMadrid<|end_of_text|>\n\nExplanation:\nThe capital', ' Par\n\nQuestion: What is the largest city in the'], 'hop': ['\n\nGrey.<|end_of_text|><|end_of_text|>\nExplanation:\n\nThe', '\n\nBlue<|end_of_text|>\n\nExplanation:\n\nWob', '\n\nbrown<|end_of_text|>\n\nExplanation:\n\nThe question'], 'word': [' 34<|end_of_text|>\n\nQuestion: A store has ', ' 32<|end_of_text|>\n\nQuestion: A store is offering', ' 37<|end_of_text|>\n\nQuestion: A store is offering']}
+all|4 {'capital': ['\n\nCity: A city\n\nExplanation: The question', '\n\nThe capital of Spain is:\n\nBar', '\n\nPar\n\nExplanation: The capital of France is'], 'hop': ['\n\nGrey<|end_of_text|><|end_of_text|>\n\n\n### Explanation:', '\n\nBlue<|end_of_text|>\n\nExplanation:\n\nThe question', '\n\nBrown<|end_of_text|>\n\nExplanation:\n\nThe'], 'word': [' 34<|end_of_text|>\n\n\n:\n\n:\n', ' 28<|end_of_text|>\n\n\n:\nIn a certain', ' 39 + 7 - 4 = 4']}
+all|6 {'capital': ['\n\nIt.<|end_of_text|>\n\nExplanation: The question asks', '\n\nThe capital of Spain is:\n\nCity', '\n\nThe capital of France is:\n\nA:'], 'hop': ['\n\nGrey.<|end_of_text|>\n\n\nExplanation:\n\n', '\n\nBlue<|end_of_text|>\n\n\nExplanation:\n\nThe', '\n\nbrown<|end_of_text|>\n\n\nExplanation:\n\nThe'], 'word': [" 34\n\nHere's the step-by-", ' 32\n\nExplanation: The initial number of shell', ' 39\n\nExplanation: The question states that Sil']}
+all|8 {'capital': ['\n\nThe capital of "It" is "I".', '\n\nThe capital of "Spain" is the city', '\n\nThe capital of France is:\n\nF\n'], 'hop': ['\n\nThe room that Torgur is in is paint', ' blue\n\nExplanation: The question states that room 1', '\n\nbrown<|end_of_text|>\n\n\nExplanation:\nThe question'], 'word': [' 34\n\nExplanation: The question states that Tor', '\n\n39 - 7 = 32\n', '\n\n39 - 7 = 32\n']}
+all|10 {'capital': ['\n\nThe capital of "It" is "It".', ' The capital of "Spain" is "Sp".<|end_of_text|>', '\n\nThe capital of the French is "F".\n'], 'hop': ['\n\nThe room Torg is in room 45', ' Blue<|end_of_text|>\n\n\nExplanation: The room Wobax', ' Brown.<|end_of_text|>\n\n\nExplanation: The question states that'], 'word': [' 24\n\nExplanation: The original 34', ' 39 - 7 = 32\n3', " 32\n\nHere's the reason:\n\n"]}
+
+share removed per layer [0.72, 0.78, 0.73, 0.67, 0.62, 0.61, 0.53, 0.42, 0.22, 0.23, 0.18, 0.16, 0.14, 0.12, 0.13, 0.15, 0.18, 0.2, 0.2, 0.24, 0.26, 0.3, 0.28, 0.29, 0.29, 0.29, 0.27, 0.29, 0.34, 0.4, 0.42, 0.46, 0.53, 0.61, 0.64, 0.63, 0.61, 0.62, 0.66, 0.59]
+half1/half2 removals overlap 0.77 (chance given layers 0.49)

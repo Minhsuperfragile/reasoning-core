@@ -1,0 +1,170 @@
+== olmo2 base: 6 arms
+  layer 0: 0.141 0.235 0.296 0.174
+  layer 1: 0.170 0.284 0.339 0.215
+  layer 2: 0.191 0.311 0.346 0.241
+  layer 3: 0.205 0.329 0.372 0.287
+  layer 4: 0.207 0.340 0.367 0.278
+  layer 5: 0.216 0.361 0.372 0.292
+  layer 6: 0.230 0.382 0.372 0.317
+  layer 7: 0.238 0.389 0.382 0.329
+  layer 8: 0.258 0.414 0.401 0.352
+  layer 9: 0.253 0.405 0.382 0.357
+  layer 10: 0.250 0.396 0.374 0.360
+  layer 11: 0.237 0.378 0.364 0.352
+  layer 12: 0.229 0.361 0.360 0.339
+  layer 13: 0.231 0.345 0.377 0.336
+  layer 14: 0.183 0.271 0.343 0.275
+  layer 15: 0.142 0.205 0.266 0.237
+  layer 0: 0.347 0.411
+  layer 1: 0.414 0.468
+  layer 2: 0.445 0.486
+  layer 3: 0.464 0.501
+  layer 4: 0.487 0.507
+  layer 5: 0.514 0.518
+  layer 6: 0.537 0.523
+  layer 7: 0.542 0.525
+  layer 8: 0.574 0.551
+  layer 9: 0.564 0.518
+  layer 10: 0.558 0.516
+  layer 11: 0.531 0.497
+  layer 12: 0.508 0.488
+  layer 13: 0.471 0.496
+  layer 14: 0.350 0.432
+  layer 15: 0.260 0.328
+== olmo2 base done in 232s loss {'facts': 1.9089783430099487, 'reason': 1.8103646039962769} {'full': {'capital': 1.0, 'sciq_closed': 0.87, 'sciq_open': 0.98, 'order': 0.31, 'rule': 0.49, 'lookup': 0.94, 'arith': 0.99, 'csv': 0.32, 'copy': 1.0, 'hop': 0.53, 'word': 0.41}, 'energy:reason:0.5': {'capital': 0.65, 'sciq_closed': 0.53, 'sciq_open': 0.95, 'order': 0.24, 'rule': 0.5, 'lookup': 0.89, 'arith': 0.78, 'csv': 0.21, 'copy': 1.0, 'hop': 0.44, 'word': 0.33}, 'energy:reason:0.25': {'capital': 0.43, 'sciq_closed': 0.38, 'sciq_open': 0.84, 'order': 0.23, 'rule': 0.5, 'lookup': 0.47, 'arith': 0.49, 'csv': 0.17, 'copy': 1.0, 'hop': 0.27, 'word': 0.21}, 'energy:facts:0.5': {'capital': 0.78, 'sciq_closed': 0.7, 'sciq_open': 0.97, 'order': 0.24, 'rule': 0.5, 'lookup': 0.91, 'arith': 0.45, 'csv': 0.16, 'copy': 1.0, 'hop': 0.34, 'word': 0.24}, 'random:reason:0.5': {'capital': 0.44, 'sciq_closed': 0.36, 'sciq_open': 0.72, 'order': 0.23, 'rule': 0.51, 'lookup': 0.28, 'arith': 0.44, 'csv': 0.15, 'copy': 0.91, 'hop': 0.21, 'word': 0.25}, 'energy:reason:0.125': {'capital': 0.44, 'sciq_closed': 0.34, 'sciq_open': 0.61, 'order': 0.24, 'rule': 0.5, 'lookup': 0.34, 'arith': 0.28, 'csv': 0.12, 'copy': 0.96, 'hop': 0.26, 'word': 0.23}, 'energy:facts:0.25': {'capital': 0.48, 'sciq_closed': 0.48, 'sciq_open': 0.91, 'order': 0.27, 'rule': 0.5, 'lookup': 0.66, 'arith': 0.27, 'csv': 0.13, 'copy': 1.0, 'hop': 0.28, 'word': 0.2}}
+== olmo2 sft: 6 arms
+  layer 0: 0.138 0.232 0.304 0.180
+  layer 1: 0.190 0.307 0.352 0.241
+  layer 2: 0.220 0.348 0.375 0.283
+  layer 3: 0.236 0.374 0.388 0.307
+  layer 4: 0.260 0.405 0.418 0.338
+  layer 5: 0.268 0.423 0.413 0.342
+  layer 6: 0.299 0.463 0.438 0.392
+  layer 7: 0.301 0.466 0.421 0.392
+  layer 8: 0.320 0.489 0.432 0.417
+  layer 9: 0.322 0.493 0.432 0.417
+  layer 10: 0.312 0.476 0.422 0.413
+  layer 11: 0.299 0.457 0.410 0.400
+  layer 12: 0.298 0.450 0.413 0.387
+  layer 13: 0.303 0.439 0.418 0.388
+  layer 14: 0.225 0.296 0.369 0.313
+  layer 15: 0.216 0.273 0.364 0.296
+  layer 0: 0.343 0.412
+  layer 1: 0.432 0.472
+  layer 2: 0.482 0.504
+  layer 3: 0.515 0.535
+  layer 4: 0.549 0.563
+  layer 5: 0.573 0.562
+  layer 6: 0.618 0.591
+  layer 7: 0.620 0.570
+  layer 8: 0.643 0.579
+  layer 9: 0.652 0.576
+  layer 10: 0.636 0.562
+  layer 11: 0.623 0.561
+  layer 12: 0.612 0.570
+  layer 13: 0.583 0.555
+  layer 14: 0.369 0.461
+  layer 15: 0.339 0.446
+== olmo2 sft done in 210s loss {'facts': 1.8658119440078735, 'reason': 1.8512911796569824} {'full': {'capital': 1.0, 'sciq_closed': 0.81, 'sciq_open': 0.98, 'order': 0.51, 'rule': 0.5, 'lookup': 0.95, 'arith': 0.98, 'csv': 0.59, 'copy': 1.0, 'hop': 0.46, 'word': 0.43}, 'energy:reason:0.5': {'capital': 0.54, 'sciq_closed': 0.51, 'sciq_open': 0.94, 'order': 0.28, 'rule': 0.5, 'lookup': 0.86, 'arith': 0.85, 'csv': 0.38, 'copy': 1.0, 'hop': 0.35, 'word': 0.26}, 'energy:reason:0.25': {'capital': 0.46, 'sciq_closed': 0.34, 'sciq_open': 0.88, 'order': 0.23, 'rule': 0.5, 'lookup': 0.37, 'arith': 0.71, 'csv': 0.23, 'copy': 1.0, 'hop': 0.27, 'word': 0.25}, 'energy:facts:0.5': {'capital': 0.84, 'sciq_closed': 0.74, 'sciq_open': 0.97, 'order': 0.31, 'rule': 0.5, 'lookup': 0.69, 'arith': 0.62, 'csv': 0.32, 'copy': 1.0, 'hop': 0.38, 'word': 0.24}, 'random:reason:0.5': {'capital': 0.46, 'sciq_closed': 0.35, 'sciq_open': 0.73, 'order': 0.19, 'rule': 0.5, 'lookup': 0.26, 'arith': 0.32, 'csv': 0.14, 'copy': 0.97, 'hop': 0.3, 'word': 0.28}, 'energy:reason:0.125': {'capital': 0.43, 'sciq_closed': 0.35, 'sciq_open': 0.7, 'order': 0.3, 'rule': 0.5, 'lookup': 0.22, 'arith': 0.4, 'csv': 0.14, 'copy': 0.98, 'hop': 0.23, 'word': 0.27}, 'energy:facts:0.25': {'capital': 0.57, 'sciq_closed': 0.53, 'sciq_open': 0.91, 'order': 0.27, 'rule': 0.48, 'lookup': 0.23, 'arith': 0.33, 'csv': 0.14, 'copy': 1.0, 'hop': 0.27, 'word': 0.2}}
+== olmo2 dpo: 6 arms
+  layer 0: 0.138 0.232 0.304 0.180
+  layer 1: 0.191 0.308 0.353 0.241
+  layer 2: 0.218 0.346 0.374 0.281
+  layer 3: 0.235 0.372 0.389 0.306
+  layer 4: 0.259 0.403 0.419 0.336
+  layer 5: 0.265 0.419 0.413 0.338
+  layer 6: 0.298 0.461 0.440 0.390
+  layer 7: 0.300 0.461 0.423 0.389
+  layer 8: 0.314 0.476 0.434 0.412
+  layer 9: 0.316 0.477 0.434 0.410
+  layer 10: 0.313 0.472 0.430 0.412
+  layer 11: 0.304 0.459 0.421 0.405
+  layer 12: 0.308 0.457 0.424 0.401
+  layer 13: 0.315 0.452 0.432 0.409
+  layer 14: 0.250 0.330 0.402 0.360
+  layer 15: 0.231 0.294 0.394 0.324
+  layer 0: 0.342 0.411
+  layer 1: 0.433 0.474
+  layer 2: 0.480 0.503
+  layer 3: 0.514 0.536
+  layer 4: 0.548 0.564
+  layer 5: 0.569 0.561
+  layer 6: 0.616 0.593
+  layer 7: 0.615 0.570
+  layer 8: 0.626 0.567
+  layer 9: 0.629 0.556
+  layer 10: 0.630 0.562
+  layer 11: 0.626 0.567
+  layer 12: 0.623 0.579
+  layer 13: 0.601 0.573
+  layer 14: 0.414 0.511
+  layer 15: 0.360 0.479
+== olmo2 dpo done in 215s loss {'facts': 2.0081727504730225, 'reason': 1.9633872509002686} {'full': {'capital': 1.0, 'sciq_closed': 0.83, 'sciq_open': 0.98, 'order': 0.49, 'rule': 0.36, 'lookup': 0.98, 'arith': 0.98, 'csv': 0.69, 'copy': 1.0, 'hop': 0.57, 'word': 0.28}, 'energy:reason:0.5': {'capital': 0.54, 'sciq_closed': 0.51, 'sciq_open': 0.95, 'order': 0.33, 'rule': 0.5, 'lookup': 0.87, 'arith': 0.78, 'csv': 0.3, 'copy': 1.0, 'hop': 0.38, 'word': 0.26}, 'energy:reason:0.25': {'capital': 0.45, 'sciq_closed': 0.34, 'sciq_open': 0.82, 'order': 0.29, 'rule': 0.5, 'lookup': 0.57, 'arith': 0.69, 'csv': 0.28, 'copy': 0.98, 'hop': 0.26, 'word': 0.16}, 'energy:facts:0.5': {'capital': 0.84, 'sciq_closed': 0.74, 'sciq_open': 0.97, 'order': 0.34, 'rule': 0.54, 'lookup': 0.85, 'arith': 0.64, 'csv': 0.33, 'copy': 1.0, 'hop': 0.36, 'word': 0.2}, 'random:reason:0.5': {'capital': 0.46, 'sciq_closed': 0.41, 'sciq_open': 0.7, 'order': 0.25, 'rule': 0.5, 'lookup': 0.34, 'arith': 0.37, 'csv': 0.3, 'copy': 0.86, 'hop': 0.29, 'word': 0.2}, 'energy:reason:0.125': {'capital': 0.43, 'sciq_closed': 0.33, 'sciq_open': 0.62, 'order': 0.28, 'rule': 0.5, 'lookup': 0.23, 'arith': 0.43, 'csv': 0.26, 'copy': 0.9, 'hop': 0.27, 'word': 0.29}, 'energy:facts:0.25': {'capital': 0.58, 'sciq_closed': 0.56, 'sciq_open': 0.92, 'order': 0.34, 'rule': 0.5, 'lookup': 0.33, 'arith': 0.29, 'csv': 0.33, 'copy': 0.99, 'hop': 0.28, 'word': 0.21}}
+== olmo2 rlvr1: 6 arms
+  layer 0: 0.137 0.232 0.303 0.180
+  layer 1: 0.192 0.311 0.357 0.243
+  layer 2: 0.219 0.347 0.376 0.281
+  layer 3: 0.234 0.371 0.389 0.304
+  layer 4: 0.258 0.402 0.419 0.334
+  layer 5: 0.265 0.418 0.413 0.337
+  layer 6: 0.297 0.460 0.439 0.386
+  layer 7: 0.300 0.461 0.422 0.386
+  layer 8: 0.322 0.487 0.433 0.413
+  layer 9: 0.326 0.493 0.434 0.414
+  layer 10: 0.319 0.481 0.429 0.415
+  layer 11: 0.305 0.463 0.420 0.404
+  layer 12: 0.303 0.456 0.423 0.395
+  layer 13: 0.307 0.445 0.431 0.398
+  layer 14: 0.243 0.324 0.400 0.344
+  layer 15: 0.231 0.294 0.392 0.312
+  layer 0: 0.342 0.411
+  layer 1: 0.436 0.478
+  layer 2: 0.481 0.505
+  layer 3: 0.513 0.537
+  layer 4: 0.546 0.564
+  layer 5: 0.568 0.561
+  layer 6: 0.614 0.593
+  layer 7: 0.616 0.573
+  layer 8: 0.643 0.588
+  layer 9: 0.654 0.588
+  layer 10: 0.642 0.581
+  layer 11: 0.630 0.586
+  layer 12: 0.622 0.583
+  layer 13: 0.596 0.572
+  layer 14: 0.415 0.512
+  layer 15: 0.368 0.490
+== olmo2 rlvr1 done in 194s loss {'facts': 2.001713275909424, 'reason': 1.9683510065078735} {'full': {'capital': 1.0, 'sciq_closed': 0.82, 'sciq_open': 0.99, 'order': 0.52, 'rule': 0.46, 'lookup': 0.97, 'arith': 0.99, 'csv': 0.72, 'copy': 1.0, 'hop': 0.56, 'word': 0.33}, 'energy:reason:0.5': {'capital': 0.63, 'sciq_closed': 0.47, 'sciq_open': 0.96, 'order': 0.3, 'rule': 0.52, 'lookup': 0.91, 'arith': 0.93, 'csv': 0.51, 'copy': 1.0, 'hop': 0.41, 'word': 0.28}, 'energy:reason:0.25': {'capital': 0.45, 'sciq_closed': 0.32, 'sciq_open': 0.87, 'order': 0.33, 'rule': 0.5, 'lookup': 0.61, 'arith': 0.76, 'csv': 0.2, 'copy': 0.99, 'hop': 0.3, 'word': 0.23}, 'energy:facts:0.5': {'capital': 0.85, 'sciq_closed': 0.73, 'sciq_open': 0.97, 'order': 0.31, 'rule': 0.5, 'lookup': 0.83, 'arith': 0.65, 'csv': 0.33, 'copy': 1.0, 'hop': 0.35, 'word': 0.27}, 'random:reason:0.5': {'capital': 0.48, 'sciq_closed': 0.36, 'sciq_open': 0.73, 'order': 0.24, 'rule': 0.5, 'lookup': 0.28, 'arith': 0.32, 'csv': 0.16, 'copy': 0.92, 'hop': 0.3, 'word': 0.28}, 'energy:reason:0.125': {'capital': 0.39, 'sciq_closed': 0.33, 'sciq_open': 0.76, 'order': 0.25, 'rule': 0.5, 'lookup': 0.3, 'arith': 0.47, 'csv': 0.19, 'copy': 0.93, 'hop': 0.27, 'word': 0.26}, 'energy:facts:0.25': {'capital': 0.58, 'sciq_closed': 0.54, 'sciq_open': 0.92, 'order': 0.26, 'rule': 0.45, 'lookup': 0.41, 'arith': 0.38, 'csv': 0.2, 'copy': 1.0, 'hop': 0.27, 'word': 0.24}}
+== olmo2 instruct: 6 arms
+  layer 0: 0.138 0.232 0.304 0.180
+  layer 1: 0.192 0.311 0.358 0.242
+  layer 2: 0.219 0.347 0.377 0.281
+  layer 3: 0.234 0.370 0.389 0.303
+  layer 4: 0.257 0.401 0.419 0.333
+  layer 5: 0.263 0.416 0.413 0.335
+  layer 6: 0.295 0.458 0.439 0.384
+  layer 7: 0.297 0.459 0.422 0.384
+  layer 8: 0.319 0.483 0.433 0.410
+  layer 9: 0.324 0.489 0.434 0.411
+  layer 10: 0.318 0.480 0.430 0.414
+  layer 11: 0.306 0.465 0.420 0.404
+  layer 12: 0.305 0.460 0.423 0.396
+  layer 13: 0.309 0.451 0.431 0.400
+  layer 14: 0.249 0.335 0.402 0.351
+  layer 15: 0.236 0.304 0.396 0.316
+  layer 0: 0.342 0.411
+  layer 1: 0.436 0.479
+  layer 2: 0.481 0.506
+  layer 3: 0.511 0.537
+  layer 4: 0.545 0.564
+  layer 5: 0.566 0.561
+  layer 6: 0.612 0.593
+  layer 7: 0.614 0.572
+  layer 8: 0.640 0.585
+  layer 9: 0.650 0.582
+  layer 10: 0.641 0.577
+  layer 11: 0.630 0.585
+  layer 12: 0.623 0.582
+  layer 13: 0.600 0.573
+  layer 14: 0.425 0.516
+  layer 15: 0.375 0.495
+== olmo2 instruct done in 191s loss {'facts': 2.0224311351776123, 'reason': 2.0089359283447266} {'full': {'capital': 1.0, 'sciq_closed': 0.82, 'sciq_open': 0.99, 'order': 0.53, 'rule': 0.55, 'lookup': 0.97, 'arith': 0.97, 'csv': 0.69, 'copy': 1.0, 'hop': 0.56, 'word': 0.35}, 'energy:reason:0.5': {'capital': 0.58, 'sciq_closed': 0.51, 'sciq_open': 0.96, 'order': 0.33, 'rule': 0.31, 'lookup': 0.93, 'arith': 0.9, 'csv': 0.6, 'copy': 1.0, 'hop': 0.42, 'word': 0.29}, 'energy:reason:0.25': {'capital': 0.45, 'sciq_closed': 0.34, 'sciq_open': 0.85, 'order': 0.31, 'rule': 0.55, 'lookup': 0.57, 'arith': 0.74, 'csv': 0.15, 'copy': 0.99, 'hop': 0.33, 'word': 0.25}, 'energy:facts:0.5': {'capital': 0.83, 'sciq_closed': 0.72, 'sciq_open': 0.97, 'order': 0.33, 'rule': 0.55, 'lookup': 0.84, 'arith': 0.69, 'csv': 0.4, 'copy': 1.0, 'hop': 0.42, 'word': 0.26}, 'random:reason:0.5': {'capital': 0.46, 'sciq_closed': 0.39, 'sciq_open': 0.75, 'order': 0.23, 'rule': 0.5, 'lookup': 0.26, 'arith': 0.32, 'csv': 0.14, 'copy': 0.94, 'hop': 0.31, 'word': 0.26}, 'energy:reason:0.125': {'capital': 0.43, 'sciq_closed': 0.35, 'sciq_open': 0.73, 'order': 0.26, 'rule': 0.52, 'lookup': 0.34, 'arith': 0.48, 'csv': 0.14, 'copy': 0.98, 'hop': 0.23, 'word': 0.28}, 'energy:facts:0.25': {'capital': 0.54, 'sciq_closed': 0.54, 'sciq_open': 0.92, 'order': 0.26, 'rule': 0.41, 'lookup': 0.37, 'arith': 0.41, 'csv': 0.18, 'copy': 1.0, 'hop': 0.3, 'word': 0.25}}

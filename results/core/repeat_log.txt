@@ -1,0 +1,21 @@
+[39s] built all
+[71s] built only_lookup
+[103s] built only_maths
+[156s] full          capital=1.00 sciq_closed=0.82 sciq_open=0.99 copy=1.00 lookup=0.97 arith=0.97 csv=0.69 hop=0.56 box=0.53 count=0.67 | gsm8k=0.71
+[210s] all|4         capital=0.78 sciq_closed=0.56 sciq_open=0.97 copy=1.00 lookup=0.98 arith=0.94 csv=0.58 hop=0.58 box=0.55 count=0.47 | gsm8k=0.47
+[264s] random0|4     capital=0.79 sciq_closed=0.67 sciq_open=0.97 copy=1.00 lookup=0.94 arith=0.40 csv=0.30 hop=0.40 box=0.52 count=0.47 | gsm8k=0.03
+[320s] random1|4     capital=0.77 sciq_closed=0.69 sciq_open=0.96 copy=1.00 lookup=0.88 arith=0.55 csv=0.45 hop=0.35 box=0.49 count=0.34 | gsm8k=0.06
+[371s] all|2         capital=0.96 sciq_closed=0.66 sciq_open=0.97 copy=1.00 lookup=0.97 arith=0.97 csv=0.64 hop=0.56 box=0.52 count=0.48 | gsm8k=0.62
+[425s] random0|2     capital=0.96 sciq_closed=0.73 sciq_open=0.96 copy=1.00 lookup=0.96 arith=0.75 csv=0.51 hop=0.39 box=0.53 count=0.56 | gsm8k=0.20
+[482s] random1|2     capital=0.97 sciq_closed=0.75 sciq_open=0.96 copy=1.00 lookup=0.91 arith=0.82 csv=0.61 hop=0.41 box=0.54 count=0.48 | gsm8k=0.25
+[547s] all|6         capital=0.62 sciq_closed=0.54 sciq_open=0.94 copy=1.00 lookup=0.90 arith=0.89 csv=0.52 hop=0.45 box=0.49 count=0.34 | gsm8k=0.32
+[617s] random0|6     capital=0.65 sciq_closed=0.55 sciq_open=0.93 copy=1.00 lookup=0.60 arith=0.34 csv=0.21 hop=0.36 box=0.47 count=0.33 | gsm8k=0.01
+[685s] random1|6     capital=0.65 sciq_closed=0.59 sciq_open=0.91 copy=1.00 lookup=0.80 arith=0.37 csv=0.24 hop=0.41 box=0.24 count=0.34 | gsm8k=0.02
+[756s] only_lookup|4 capital=0.70 sciq_closed=0.59 sciq_open=0.98 copy=1.00 lookup=0.98 arith=0.81 csv=0.59 hop=0.48 box=0.54 count=0.53 | gsm8k=0.35
+[831s] only_maths|4  capital=0.91 sciq_closed=0.54 sciq_open=0.97 copy=1.00 lookup=0.94 arith=0.97 csv=0.55 hop=0.53 box=0.55 count=0.41 | gsm8k=0.48
+[137s] full           | gsm8k=0.61 chain=0.55
+[327s] all|4          | gsm8k=0.58 chain=0.31
+[479s] random0|4      | gsm8k=0.26 chain=0.29
+[604s] random1|4      | gsm8k=0.31 chain=0.23
+[733s] all|2          | gsm8k=0.62 chain=0.54
+[859s] all|6          | gsm8k=0.42 chain=0.02

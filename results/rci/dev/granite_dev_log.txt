@@ -1,0 +1,37 @@
+[50s] hidden logic: bound0=0.88 bound.25=0.88 bound.5=0.88 bound1=0.88 slow0=0.96 old=0.88 (peak 6.8 GB)
+[194s] hidden logic: bound0=0.77 bound.25=0.77 bound.5=0.77 bound1=0.77 slow0=0.92 old=0.77 (peak 7.2 GB)
+[338s] hidden logic: bound0=0.70 bound.25=0.70 bound.5=0.70 bound1=0.70 slow0=0.88 old=0.70 (peak 7.2 GB)
+[484s] hidden logic: bound0=0.62 bound.25=0.62 bound.5=0.62 bound1=0.62 slow0=0.85 old=0.62 (peak 7.2 GB)
+[631s] hidden logic: bound0=0.54 bound.25=0.54 bound.5=0.54 bound1=0.54 slow0=0.82 old=0.54 (peak 7.2 GB)
+[776s] hidden logic: bound0=0.50 bound.25=0.50 bound.5=0.50 bound1=0.50 slow0=0.78 old=0.50 (peak 7.2 GB)
+[804s] hidden logic: slow0=0.75 (peak 7.2 GB)
+[831s] hidden logic: slow0=0.72 (peak 7.2 GB)
+[859s] hidden logic: slow0=0.70 (peak 7.2 GB)
+[886s] hidden logic: slow0=0.67 (peak 7.2 GB)
+[914s] hidden logic: slow0=0.65 (peak 7.2 GB)
+[941s] hidden logic: slow0=0.62 (peak 7.2 GB)
+[968s] hidden logic: slow0=0.59 (peak 7.2 GB)
+[995s] hidden logic: slow0=0.57 (peak 7.2 GB)
+[1022s] hidden logic: slow0=0.55 (peak 7.2 GB)
+[1050s] hidden logic: slow0=0.53 (peak 7.2 GB)
+[1077s] hidden logic: slow0=0.50 (peak 7.2 GB)
+[1105s] hidden logic: slow0=0.50 (peak 7.2 GB)
+('bound0', 'logic') KL (margin for old) on its own questions, round by round: [0.0, 0.62, 1.62, 2.7, 4.21, 6.02]
+('bound.25', 'logic') KL (margin for old) on its own questions, round by round: [0.0, 2.64, 6.11, 7.48, 9.66, 12.4]
+('bound.5', 'logic') KL (margin for old) on its own questions, round by round: [0.0, 5.76, 16.67, 18.79, 23.55, 32.85]
+('bound1', 'logic') KL (margin for old) on its own questions, round by round: [0.0, 10.32, 129.21, 105.39, 117.75, 115.35]
+('slow0', 'logic') KL (margin for old) on its own questions, round by round: [0.0, 0.12, 12.78, 37.37, 27.65, 41.51, 360.95, 225.22, 145.94, 101.93, 87.84, 125.63, 109.69, 94.29, 95.76, 78.26, 87.64, 79.49]
+('old', 'logic') KL (margin for old) on its own questions, round by round: [6.62, 6.75, 7.4, 7.76, 7.81, 7.97]
+full           skills +0.92  knowledge +0.80 | lookup=1.00 hop=0.96 arith=0.98 csv=0.98 word=0.91 count=0.58 most=0.91 box=1.00 give=0.98 sciq_closed=0.80
+bound0|0.7     skills +0.92  knowledge +0.18 | lookup=1.00 hop=0.93 arith=1.00 csv=0.96 word=0.73 count=0.67 most=0.98 box=1.00 give=0.98 sciq_closed=0.18
+bound0|0.5     skills +0.81  knowledge +0.22 | lookup=1.00 hop=0.98 arith=0.89 csv=0.80 word=0.29 count=0.44 most=0.91 box=1.00 give=0.96 sciq_closed=0.22
+bound.25|0.7   skills +0.85  knowledge +0.16 | lookup=1.00 hop=0.98 arith=1.00 csv=0.89 word=0.36 count=0.60 most=1.00 box=1.00 give=0.82 sciq_closed=0.16
+bound.25|0.5   skills +0.76  knowledge +0.16 | lookup=1.00 hop=0.87 arith=0.95 csv=0.80 word=0.11 count=0.49 most=0.96 box=0.82 give=0.87 sciq_closed=0.16
+bound.5|0.7    skills +0.45  knowledge +0.07 | lookup=1.00 hop=0.11 arith=0.93 csv=0.38 word=0.02 count=0.69 most=0.78 box=0.18 give=-0.02 sciq_closed=0.07
+bound.5|0.5    skills +0.32  knowledge +0.00 | lookup=0.94 hop=-0.04 arith=0.93 csv=0.47 word=0.00 count=0.22 most=0.27 box=0.11 give=0.00 sciq_closed=0.00
+bound1|0.7     skills -0.03  knowledge +0.00 | lookup=-0.06 hop=-0.07 arith=-0.01 csv=-0.22 word=-0.09 count=0.04 most=0.22 box=-0.02 give=-0.07 sciq_closed=0.00
+bound1|0.5     skills -0.05  knowledge +0.04 | lookup=-0.08 hop=-0.11 arith=-0.01 csv=-0.18 word=-0.09 count=0.07 most=0.11 box=-0.09 give=-0.11 sciq_closed=0.04
+slow0|0.7      skills -0.05  knowledge +0.11 | lookup=0.04 hop=-0.16 arith=-0.10 csv=-0.16 word=-0.22 count=0.09 most=0.13 box=-0.07 give=0.00 sciq_closed=0.11
+slow0|0.5      skills -0.01  knowledge +0.00 | lookup=0.00 hop=-0.09 arith=0.06 csv=-0.07 word=-0.11 count=0.13 most=0.09 box=-0.09 give=0.02 sciq_closed=0.00
+old|0.7        skills +0.92  knowledge +0.18 | lookup=1.00 hop=0.96 arith=0.98 csv=0.98 word=0.80 count=0.67 most=0.96 box=1.00 give=0.93 sciq_closed=0.18
+old|0.5        skills +0.88  knowledge +0.13 | lookup=1.00 hop=0.93 arith=1.00 csv=0.93 word=0.58 count=0.62 most=1.00 box=1.00 give=0.89 sciq_closed=0.13

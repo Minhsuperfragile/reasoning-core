@@ -1,0 +1,54 @@
+OLMo-2 untouched {'capital': 1.0, 'sciq_closed': 0.82, 'sciq_open': 0.99, 'copy': 1.0, 'lookup': 0.97, 'arith': 0.97, 'csv': 0.69, 'hop': 0.56, 'box': 0.53, 'count': 0.67}
+8% chosen  capital 0.94 sciq 0.71 reading 0.98 copy 1.00 | protected 0.96 | unseen 0.84 lookup=1.00 arith=1.00 csv=0.88 hop=1.02 box=0.95 count=0.57
+8% random  capital 0.95 sciq 0.86 reading 0.97 copy 1.00 | protected 0.79 | unseen 0.71 lookup=0.95 arith=0.74 csv=0.70 hop=0.47 box=1.01 count=0.64
+    minus random: protected +0.16 [+0.10,+0.22]  unseen +0.14 [+0.04,+0.23]  facts -0.08 [-0.13,-0.03]
+16% chosen  capital 0.71 sciq 0.54 reading 0.97 copy 1.00 | protected 0.91 | unseen 0.88 lookup=1.01 arith=0.95 csv=0.76 hop=1.08 box=1.05 count=0.52
+16% random  capital 0.71 sciq 0.75 reading 0.97 copy 1.00 | protected 0.50 | unseen 0.56 lookup=0.92 arith=0.30 csv=0.28 hop=0.40 box=0.91 count=0.36
+    minus random: protected +0.40 [+0.33,+0.47]  unseen +0.33 [+0.24,+0.42]  facts -0.11 [-0.17,-0.05]
+24% chosen  capital 0.49 sciq 0.50 reading 0.93 copy 1.00 | protected 0.79 | unseen 0.57 lookup=0.90 arith=0.88 csv=0.60 hop=0.65 box=0.87 count=0.20
+24% random  capital 0.54 sciq 0.56 reading 0.90 copy 1.00 | protected 0.27 | unseen 0.34 lookup=0.66 arith=0.14 csv=0.00 hop=0.44 box=0.37 count=0.21
+    minus random: protected +0.52 [+0.46,+0.59]  unseen +0.23 [+0.12,+0.35]  facts -0.05 [-0.12,+0.02]
+16% only_lookup: unprotected arith+csv 0.77  random 0.29  facts 0.61
+16% only_maths: unprotected lookup 0.96  random 0.92  facts 0.69
+
+text loss and capitals written
+  full           {'reason': 2.57, 'facts': 2.21} capitals 0.96 [' Paris<|endoftext|>The capital of France', ' Berlin<|endoftext|>The capital of Germa']
+  all|4          {'reason': 2.74, 'facts': 2.87} capitals 0.52 [' Paris<|endoftext|>ający<|endoftext|>ają', ' Berlin<|endoftext|>ający<|endoftext|>aj']
+  random0|4      {'reason': 3.24, 'facts': 2.94} capitals 0.62 [' Paris<|endoftext|> the capital of Franc', ' Berlin<|endoftext|> false<|endoftext|> ']
+  random1|4      {'reason': 3.16, 'facts': 2.87} capitals 0.50 [' Paris<|endoftext|> is the capital of Fr', ' Berlin<|endoftext|> is the answer in th']
+  all|2          {'reason': 2.66, 'facts': 2.55} capitals 0.83 [' Paris<|endoftext|>ago<|endoftext|>ago<|', ' Berlin<|endoftext|>ago<|endoftext|>ago<']
+  random0|2      {'reason': 2.94, 'facts': 2.58} capitals 0.85 [' Paris<|endoftext|> add the line: Contex', ' Berlin<|endoftext|> Federal capital of ']
+  random1|2      {'reason': 2.82, 'facts': 2.48} capitals 0.90 [' Paris.<|endoftext|> not mentioned.<|end', ' Berlin<|endoftext|> Berlin is the capit']
+  all|6          {'reason': 2.79, 'facts': 3.04} capitals 0.52 [' Paris<|endoftext|> centile<|endoftext|>', ' Berlin<|endoftext|> centile<|endoftext|']
+  random0|6      {'reason': 3.57, 'facts': 3.26} capitals 0.48 [' Mont Blanc<|endoftext|> ( the reply wil', ' capital of Germany is Berlin.<|endoftex']
+  random1|6      {'reason': 3.48, 'facts': 3.25} capitals 0.21 [' France is the capital of France.<|endof', ' Berlin is the capital of Germany.<|endo']
+  only_lookup|4  {'reason': 2.73, 'facts': 2.92} capitals 0.54 [' Paris<|endoftext|> <|endoftext|> <|endo', ' Berlin<|endoftext|> <|endoftext|> <|end']
+  only_maths|4   {'reason': 2.7, 'facts': 2.71} capitals 0.71 [' Paris.<|endoftext|> <|endoftext|> <|end', ' Berlin.<|endoftext|> <|endoftext|> <|en']
+
+long problems, olmo2
+  full           {'gsm8k': 0.71}
+  all|4          {'gsm8k': 0.47}
+  random0|4      {'gsm8k': 0.03}
+  random1|4      {'gsm8k': 0.06}
+  all|2          {'gsm8k': 0.62}
+  random0|2      {'gsm8k': 0.2}
+  random1|2      {'gsm8k': 0.25}
+  all|6          {'gsm8k': 0.32}
+  random0|6      {'gsm8k': 0.01}
+  random1|6      {'gsm8k': 0.02}
+  only_lookup|4  {'gsm8k': 0.35}
+  only_maths|4   {'gsm8k': 0.48}
+  gsm8k 16%: minus untouched -0.23 [-0.30,-0.16]  minus random +0.43 [+0.36,+0.50]
+   sample gsm8k 'First, we are given that the robe takes 2 bolts of blue fiber. \nIt takes half that much white fiber, so it takes 2 / 0.5 = 4 bolts of white fiber. \nThe total number of bolts is the sum of the blue and white fiber: 2 + 4 = 6. Answer: 6.'
+
+long problems, granite
+  full           {'gsm8k': 0.61, 'chain': 0.55}
+  all|4          {'gsm8k': 0.58, 'chain': 0.31}
+  random0|4      {'gsm8k': 0.26, 'chain': 0.29}
+  random1|4      {'gsm8k': 0.31, 'chain': 0.23}
+  all|2          {'gsm8k': 0.62, 'chain': 0.54}
+  all|6          {'gsm8k': 0.42, 'chain': 0.02}
+  gsm8k 16%: minus untouched -0.03 [-0.14,+0.08]  minus random +0.29 [+0.20,+0.39]
+  chain 16%: minus untouched -0.24 [-0.36,-0.12]  minus random +0.05 [-0.06,+0.15]
+   sample gsm8k '1. The robe requires 2 bolls of blue fiber.\n2. It requires half that amount of white fiber, which is 2 / 2 = 1 bolt.\n3. To find the total number of bolls needed, add the blue and white: 2 (blue) + 1 (white) = 3 bolls.\n\nAnswer: 3'
+   sample chain "1. We start with the information that Melqu is taller than Vikmel.\n2. Next, we have Silbra as taller than Drolun.\n3. Then, we're told that Vikmel is taller than Pex.\n4. Following this, we find that Pex is taller than Sil.\n5. Now, we have a comparison of Melq (taller than V) and Sil (taller than P).\n6. Since P is taller than Sil, and Sil is taller than P, we can conclude that Melq is taller than P.\n7. Lastly, we compare Melq (taller than P) and P (taller than Sil).\n8. Therefore, Melq is the talle"

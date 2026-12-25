@@ -1,0 +1,49 @@
+pilot (seed 901) mean harm {'0.5|1': 0.19, '0.5|0.5': 0.07, '0.5|0.25': 0.03, '0.25|1': 0.18, '0.25|0.5': 0.07, '0.25|0.25': 0.04} -> dose [0.5, 1.0] | seeds [1901, 2901, 3901, 4901, 5901]
+
+main pair: kappa, sets of 0.5, dose 1.0
+harm of removing        logic   lookup   number    state  knowledge   capital  sciq
+K-F                      0.26     0.43     0.83     0.14       0.03      0.03  0.03
+  random, same layers    0.21     0.12     0.12     0.31       0.05
+F-K                      0.17     0.02     0.00     0.20       0.26      0.00  0.52
+  random, same layers    0.24     0.12     0.21     0.28       0.05
+both                     0.81     0.57     0.41     0.92       0.13      0.04  0.22
+skills hurt more by K-F than F-K: logic +0.09 [-0.01,+0.20], lookup +0.41 [+0.27,+0.55], number +0.83 [+0.69,+0.97], state -0.06 [-0.16,+0.04]
+knowledge hurt more by F-K than K-F: +0.23 [+0.21,+0.24]
+K-F minus random, skills: logic +0.06 [-0.03,+0.15], lookup +0.31 [+0.10,+0.52], number +0.71 [+0.55,+0.88], state -0.17 [-0.33,+0.00] | knowledge -0.02 [-0.03,-0.01]
+F-K minus random, skills: logic -0.07 [-0.19,+0.05], lookup -0.10 [-0.13,-0.07], number -0.21 [-0.26,-0.16], state -0.08 [-0.24,+0.09] | knowledge +0.21 [+0.19,+0.22]
+double dissociation: False | specific part: False
+
+secondary pair: energy, sets of 0.5, dose 1.0
+harm of removing        logic   lookup   number    state  knowledge   capital  sciq
+K-F                      0.42     0.30     0.76     0.17       0.08      0.12  0.04
+  random, same layers    0.34     0.10     0.21     0.31       0.06
+F-K                      0.05     0.01     0.00     0.20       0.25      0.00  0.50
+  random, same layers    0.28     0.10     0.20     0.29       0.06
+both                     0.79     0.61     0.74     1.14       0.23      0.13  0.34
+skills hurt more by K-F than F-K: logic +0.37 [+0.23,+0.51], lookup +0.29 [+0.14,+0.44], number +0.76 [+0.69,+0.83], state -0.03 [-0.10,+0.04]
+knowledge hurt more by F-K than K-F: +0.17 [+0.16,+0.18]
+K-F minus random, skills: logic +0.08 [-0.20,+0.35], lookup +0.20 [+0.04,+0.36], number +0.55 [+0.45,+0.66], state -0.14 [-0.24,-0.04] | knowledge +0.02 [+0.01,+0.03]
+F-K minus random, skills: logic -0.23 [-0.37,-0.09], lookup -0.09 [-0.13,-0.04], number -0.20 [-0.24,-0.17], state -0.09 [-0.20,+0.02] | knowledge +0.20 [+0.19,+0.20]
+double dissociation: False | specific part: False
+
+every dose, mean over seeds: harm to skills (each hidden) / knowledge; last column: both differences, mean over skills
+kappa   0.5 dose 1    K-F: 0.26 0.43 0.83 0.14 / 0.03 | F-K: 0.17 0.02 0.00 0.20 / 0.26 | skills +0.32 [+0.25,+0.39] knowledge +0.23 [+0.21,+0.24]
+kappa   0.5 dose 0.5  K-F: 0.14 0.11 0.31 0.06 / 0.01 | F-K: 0.08 0.01 0.00 0.08 / 0.07 | skills +0.11 [+0.08,+0.14] knowledge +0.06 [+0.06,+0.07]
+kappa   0.5 dose 0.25 K-F: 0.11 0.06 0.13 0.05 / 0.01 | F-K: 0.04 0.01 0.00 0.07 / 0.04 | skills +0.06 [+0.04,+0.08] knowledge +0.03 [+0.03,+0.03]
+kappa   0.25 dose 1    K-F: 0.46 0.54 0.80 0.19 / 0.02 | F-K: 0.14 0.02 0.00 0.11 / 0.28 | skills +0.43 [+0.39,+0.47] knowledge +0.27 [+0.25,+0.28]
+kappa   0.25 dose 0.5  K-F: 0.19 0.15 0.26 0.12 / 0.01 | F-K: 0.08 0.02 0.00 0.08 / 0.09 | skills +0.14 [+0.10,+0.18] knowledge +0.08 [+0.07,+0.08]
+kappa   0.25 dose 0.25 K-F: 0.13 0.05 0.05 0.10 / 0.01 | F-K: 0.03 0.01 0.00 0.09 / 0.04 | skills +0.05 [+0.02,+0.08] knowledge +0.03 [+0.03,+0.04]
+energy  0.5 dose 1    K-F: 0.42 0.30 0.76 0.17 / 0.08 | F-K: 0.05 0.01 0.00 0.20 / 0.25 | skills +0.35 [+0.27,+0.42] knowledge +0.17 [+0.16,+0.18]
+energy  0.5 dose 0.5  K-F: 0.15 0.11 0.40 0.07 / 0.02 | F-K: 0.05 0.01 0.00 0.09 / 0.07 | skills +0.14 [+0.11,+0.17] knowledge +0.06 [+0.05,+0.06]
+energy  0.5 dose 0.25 K-F: 0.07 0.03 0.18 0.07 / 0.01 | F-K: 0.04 0.01 0.00 0.09 / 0.04 | skills +0.05 [+0.02,+0.09] knowledge +0.03 [+0.02,+0.04]
+energy  0.25 dose 1    K-F: 0.47 0.57 0.83 0.33 / 0.04 | F-K: 0.06 0.02 0.00 0.13 / 0.28 | skills +0.50 [+0.44,+0.55] knowledge +0.24 [+0.24,+0.25]
+energy  0.25 dose 0.5  K-F: 0.14 0.10 0.38 0.13 / 0.02 | F-K: 0.09 0.01 0.00 0.11 / 0.09 | skills +0.13 [+0.09,+0.18] knowledge +0.07 [+0.06,+0.08]
+energy  0.25 dose 0.25 K-F: 0.06 0.05 0.13 0.08 / 0.01 | F-K: 0.05 0.01 0.00 0.07 / 0.04 | skills +0.05 [+0.01,+0.08] knowledge +0.03 [+0.02,+0.04]
+
+size of the removed part at the main dose, share of all neurons; and where it lies (share of the part in each layer)
+kappa   K-F: 0.156  layers 0.05 0.09 0.09 0.08 0.07 0.07 0.06 0.06 0.08 0.07 0.07 0.07 0.06 0.04 0.03 0.02
+kappa   F-K: 0.156  layers 0.06 0.06 0.06 0.05 0.07 0.07 0.06 0.06 0.05 0.07 0.07 0.07 0.06 0.08 0.07 0.06
+kappa   K and F in common: 0.5: 0.69, 0.25: 0.53
+energy  K-F: 0.175  layers 0.05 0.09 0.07 0.07 0.07 0.06 0.05 0.05 0.07 0.06 0.06 0.06 0.07 0.06 0.06 0.05
+energy  F-K: 0.175  layers 0.06 0.06 0.07 0.06 0.06 0.07 0.06 0.06 0.06 0.07 0.07 0.06 0.06 0.08 0.07 0.06
+energy  K and F in common: 0.5: 0.65, 0.25: 0.49

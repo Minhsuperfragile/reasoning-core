@@ -1,0 +1,13 @@
+[2s] ready, 1 layers held (peak 0.3 GB)
+[21s] facts: kept 0.5 (peak 5.3 GB)
+[37s] facts: kept 0.25 (peak 5.3 GB)
+[2s] ready, 1 layers held (peak 0.3 GB)
+[205s] hidden logic: 15/24 (peak 6.5 GB)
+[316s] hidden logic: 24/24 (peak 6.5 GB)
+[497s] hidden lookup: 14/24 (peak 8.6 GB)
+[624s] hidden lookup: 24/24 (peak 8.6 GB)
+[799s] hidden number: 13/24 (peak 8.6 GB)
+[946s] hidden number: 24/24 (peak 8.6 GB)
+[1124s] hidden state: 18/24 (peak 8.6 GB)
+[1185s] hidden state: 24/24 (peak 8.6 GB)
+chain ended 0

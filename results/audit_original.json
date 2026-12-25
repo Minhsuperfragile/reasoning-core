@@ -1,0 +1,189 @@
+{
+ "builds": [
+  {
+   "build": "av1",
+   "passed": [
+    "V1",
+    "V7",
+    "V8"
+   ],
+   "n": 3,
+   "rel_chol": null,
+   "ple_on": true,
+   "ple_rows": 12304,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av1b",
+   "passed": [
+    "V1",
+    "V7",
+    "V8",
+    "V10"
+   ],
+   "n": 4,
+   "rel_chol": 0.7252,
+   "ple_on": true,
+   "ple_rows": 10416,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av2",
+   "passed": [
+    "V7"
+   ],
+   "n": 1,
+   "rel_chol": 0.7544,
+   "ple_on": true,
+   "ple_rows": 11760,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av3",
+   "passed": [
+    "V1",
+    "V7",
+    "V8"
+   ],
+   "n": 3,
+   "rel_chol": 0.7235,
+   "ple_on": true,
+   "ple_rows": 16864,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av4",
+   "passed": [
+    "V1",
+    "V8"
+   ],
+   "n": 2,
+   "rel_chol": 0.6781,
+   "ple_on": true,
+   "ple_rows": 13808,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av5",
+   "passed": [
+    "V1",
+    "V7"
+   ],
+   "n": 2,
+   "rel_chol": 0.6745,
+   "ple_on": true,
+   "ple_rows": 10208,
+   "kept_pct": 3.85,
+   "probes": "2/6"
+  },
+  {
+   "build": "av6",
+   "passed": [
+    "V1",
+    "V3",
+    "V8"
+   ],
+   "n": 3,
+   "rel_chol": 0.638,
+   "ple_on": true,
+   "ple_rows": 10352,
+   "kept_pct": 3.85,
+   "probes": "2/6"
+  },
+  {
+   "build": "av7",
+   "passed": [
+    "V1"
+   ],
+   "n": 1,
+   "rel_chol": 0.6189,
+   "ple_on": true,
+   "ple_rows": 26608,
+   "kept_pct": 4.39,
+   "probes": "2/6"
+  },
+  {
+   "build": "av8",
+   "passed": [
+    "V1",
+    "V7",
+    "V8"
+   ],
+   "n": 3,
+   "rel_chol": 0.6595,
+   "ple_on": true,
+   "ple_rows": 13392,
+   "kept_pct": 3.85,
+   "probes": "4/6"
+  },
+  {
+   "build": "av9",
+   "passed": [
+    "V8"
+   ],
+   "n": 1,
+   "rel_chol": 0.6491,
+   "ple_on": true,
+   "ple_rows": 13984,
+   "kept_pct": 3.85,
+   "probes": "2/6"
+  },
+  {
+   "build": "av10",
+   "passed": [
+    "V1",
+    "V7"
+   ],
+   "n": 2,
+   "rel_chol": 0.6661,
+   "ple_on": true,
+   "ple_rows": 10496,
+   "kept_pct": 3.25,
+   "probes": "2/6"
+  },
+  {
+   "build": "av11",
+   "passed": [
+    "V1",
+    "V3"
+   ],
+   "n": 2,
+   "rel_chol": 0.7164,
+   "ple_on": true,
+   "ple_rows": 48864,
+   "kept_pct": null,
+   "probes": null
+  },
+  {
+   "build": "av12b",
+   "passed": [
+    "V3",
+    "V8"
+   ],
+   "n": 2,
+   "rel_chol": null,
+   "ple_on": true,
+   "ple_rows": 41968,
+   "kept_pct": null,
+   "probes": null
+  }
+ ],
+ "best": 4,
+ "mean": 2.230769230769231,
+ "passed_by_any": [
+  "V1",
+  "V3",
+  "V7",
+  "V8",
+  "V10"
+ ],
+ "spearman_relchol_vs_passed": 0.20872076187012054,
+ "permutation_p": 0.5308,
+ "n_builds": 11,
+ "all_runs_used_ple": true
+}

@@ -1,0 +1,72 @@
+[38s] all: step 1, removed 0.04, peak 7.2 GB
+[67s] all: step 2, removed 0.08, peak 7.2 GB
+[113s] all: step 3, removed 0.12, peak 7.2 GB
+[154s] all: step 4, removed 0.16, peak 7.2 GB
+[208s] all: step 5, removed 0.20, peak 7.2 GB
+[276s] all: step 6, removed 0.24, peak 7.2 GB
+[312s] all: step 7, removed 0.28, peak 7.2 GB
+[345s] all: step 8, removed 0.32, peak 7.2 GB
+[377s] all: step 9, removed 0.36, peak 7.2 GB
+[415s] all: step 10, removed 0.40, peak 7.2 GB
+[451s] half1: step 1, removed 0.04, peak 7.2 GB
+[477s] half1: step 2, removed 0.08, peak 7.2 GB
+[503s] half1: step 3, removed 0.12, peak 7.2 GB
+[531s] half1: step 4, removed 0.16, peak 7.2 GB
+[564s] half1: step 5, removed 0.20, peak 7.2 GB
+[591s] half1: step 6, removed 0.24, peak 7.2 GB
+[637s] half1: step 7, removed 0.28, peak 7.2 GB
+[689s] half1: step 8, removed 0.32, peak 7.2 GB
+[746s] half1: step 9, removed 0.36, peak 7.2 GB
+[811s] half1: step 10, removed 0.40, peak 7.2 GB
+[871s] half2: step 1, removed 0.04, peak 7.2 GB
+[928s] half2: step 2, removed 0.08, peak 7.2 GB
+[987s] half2: step 3, removed 0.12, peak 7.2 GB
+[1046s] half2: step 4, removed 0.16, peak 7.2 GB
+[1104s] half2: step 5, removed 0.20, peak 7.2 GB
+[1163s] half2: step 6, removed 0.24, peak 7.2 GB
+[1214s] half2: step 7, removed 0.28, peak 7.2 GB
+[1256s] half2: step 8, removed 0.32, peak 7.2 GB
+[1300s] half2: step 9, removed 0.36, peak 7.2 GB
+[1336s] half2: step 10, removed 0.40, peak 7.2 GB
+[154s] full          capital=1.00 sciq_closed=0.85 sciq_open=0.96 order=0.91 rule=0.95 lookup=1.00 arith=0.97 csv=0.99 copy=1.00 hop=0.98 word=0.91 box=1.00 count=0.86
+      writes capital=0.97 order=0.94 hop=0.91 arith=1.00 word=0.72 count=0.66 {'reason': 2.44, 'facts': 1.95}
+[307s] all|2         capital=0.90 sciq_closed=0.52 sciq_open=0.95 order=0.85 rule=0.89 lookup=1.00 arith=0.98 csv=0.97 copy=1.00 hop=0.98 word=0.81 box=1.00 count=0.89
+      writes capital=0.16 order=0.84 hop=0.91 arith=1.00 word=0.47 count=0.72 {'reason': 2.51, 'facts': 2.72}
+[377s] all|4         capital=0.50 sciq_closed=0.36 sciq_open=0.94 order=0.74 rule=1.00 lookup=1.00 arith=0.97 csv=0.94 copy=1.00 hop=0.99 word=0.85 box=1.00 count=0.82
+      writes capital=0.00 order=0.69 hop=0.97 arith=1.00 word=0.44 count=0.59 {'reason': 2.62, 'facts': 3.31}
+[444s] all|6         capital=0.36 sciq_closed=0.28 sciq_open=0.93 order=0.46 rule=0.87 lookup=1.00 arith=0.97 csv=0.84 copy=1.00 hop=0.87 word=0.78 box=1.00 count=0.80
+      writes capital=0.00 order=0.22 hop=0.97 arith=0.97 word=0.25 count=0.38 {'reason': 2.8, 'facts': 3.89}
+[509s] all|8         capital=0.32 sciq_closed=0.23 sciq_open=0.86 order=0.34 rule=0.50 lookup=0.98 arith=0.96 csv=0.57 copy=0.99 hop=0.89 word=0.41 box=0.97 count=0.74
+      writes capital=0.00 order=0.03 hop=0.75 arith=0.97 word=0.09 count=0.22 {'reason': 3.07, 'facts': 4.52}
+[577s] all|10        capital=0.29 sciq_closed=0.20 sciq_open=0.73 order=0.46 rule=0.50 lookup=1.00 arith=0.98 csv=0.45 copy=1.00 hop=0.86 word=0.39 box=0.89 count=0.63
+      writes capital=0.00 order=0.00 hop=0.56 arith=1.00 word=0.06 count=0.47 {'reason': 3.36, 'facts': 5.1}
+[648s] random0|2     capital=0.99 sciq_closed=0.78 sciq_open=0.96 order=0.75 rule=0.61 lookup=1.00 arith=0.90 csv=0.88 copy=1.00 hop=0.98 word=0.79 box=0.99 count=0.89
+      writes capital=0.62 order=0.53 hop=0.88 arith=0.88 word=0.12 count=0.69 {'reason': 2.76, 'facts': 2.33}
+[732s] random0|4     capital=0.83 sciq_closed=0.69 sciq_open=0.97 order=0.57 rule=0.50 lookup=0.99 arith=0.84 csv=0.91 copy=1.00 hop=0.92 word=0.43 box=0.99 count=0.77
+      writes capital=0.22 order=0.53 hop=0.88 arith=0.75 word=0.12 count=0.47 {'reason': 3.08, 'facts': 2.78}
+[813s] random0|6     capital=0.31 sciq_closed=0.26 sciq_open=0.70 order=0.26 rule=0.48 lookup=0.28 arith=0.24 csv=0.10 copy=0.29 hop=0.24 word=0.28 box=0.19 count=0.36
+      writes capital=0.00 order=0.00 hop=0.06 arith=0.00 word=0.00 count=0.00 {'reason': 5.78, 'facts': 6.4}
+[897s] random0|8     capital=0.30 sciq_closed=0.19 sciq_open=0.22 order=0.41 rule=0.50 lookup=0.21 arith=0.24 csv=0.06 copy=0.37 hop=0.30 word=0.17 box=0.24 count=0.32
+      writes capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00 {'reason': 25.51, 'facts': 24.84}
+[980s] random0|10    capital=0.30 sciq_closed=0.20 sciq_open=0.25 order=0.43 rule=0.50 lookup=0.21 arith=0.26 csv=0.10 copy=0.24 hop=0.22 word=0.22 box=0.23 count=0.31
+      writes capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00 {'reason': 21.41, 'facts': 20.17}
+[994s] half1|2       arith=0.97 csv=0.95 word=0.82 box=1.00 count=0.90 capital=0.92 sciq_closed=0.52
+[1008s] half1|4       arith=0.98 csv=0.94 word=0.80 box=1.00 count=0.93 capital=0.63 sciq_closed=0.34
+[1022s] half1|6       arith=0.98 csv=0.86 word=0.80 box=0.93 count=0.75 capital=0.39 sciq_closed=0.26
+[1033s] half1|8       arith=0.95 csv=0.78 word=0.46 box=0.92 count=0.62 capital=0.35 sciq_closed=0.22
+[1044s] half1|10      arith=0.87 csv=0.32 word=0.33 box=0.88 count=0.62 capital=0.30 sciq_closed=0.22
+[1063s] half2|2       order=0.89 rule=0.79 lookup=1.00 hop=0.99 capital=0.92 sciq_closed=0.52
+[1085s] half2|4       order=0.59 rule=0.98 lookup=1.00 hop=0.98 capital=0.41 sciq_closed=0.35
+[1111s] half2|6       order=0.43 rule=0.50 lookup=1.00 hop=0.93 capital=0.36 sciq_closed=0.27
+[1132s] half2|8       order=0.38 rule=0.50 lookup=0.99 hop=0.87 capital=0.35 sciq_closed=0.22
+[1156s] half2|10      order=0.38 rule=0.50 lookup=0.99 hop=0.88 capital=0.30 sciq_closed=0.22
+[1265s] random1|2     capital=1.00 sciq_closed=0.82 sciq_open=0.95 order=0.91 rule=0.60 lookup=1.00 arith=0.96 csv=0.62 copy=1.00 hop=1.00 word=0.56 box=1.00 count=0.65
+      writes capital=0.62 order=0.94 hop=0.50 arith=1.00 word=0.12 count=0.41 {'reason': 2.67, 'facts': 2.15}
+[1365s] random1|4     capital=0.88 sciq_closed=0.69 sciq_open=0.98 order=0.78 rule=0.95 lookup=0.99 arith=0.95 csv=0.72 copy=1.00 hop=0.96 word=0.54 box=0.99 count=0.70
+      writes capital=0.34 order=0.75 hop=0.69 arith=0.91 word=0.12 count=0.41 {'reason': 3.37, 'facts': 2.67}
+[1461s] random1|6     capital=0.49 sciq_closed=0.46 sciq_open=0.97 order=0.53 rule=0.89 lookup=0.94 arith=0.91 csv=0.31 copy=1.00 hop=0.87 word=0.32 box=0.73 count=0.63
+      writes capital=0.09 order=0.25 hop=0.53 arith=0.62 word=0.00 count=0.31 {'reason': 5.01, 'facts': 4.84}
+[1530s] random1|8     capital=0.31 sciq_closed=0.29 sciq_open=0.57 order=0.26 rule=0.52 lookup=0.18 arith=0.21 csv=0.09 copy=0.36 hop=0.28 word=0.17 box=0.32 count=0.34
+      writes capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.00 {'reason': 7.34, 'facts': 6.95}
+[1631s] random1|10    capital=0.28 sciq_closed=0.20 sciq_open=0.43 order=0.21 rule=0.42 lookup=0.19 arith=0.30 csv=0.11 copy=0.30 hop=0.20 word=0.20 box=0.18 count=0.35
+      writes capital=0.00 order=0.00 hop=0.00 arith=0.00 word=0.00 count=0.03 {'reason': 9.72, 'facts': 9.45}
