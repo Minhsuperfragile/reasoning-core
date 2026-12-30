@@ -1,0 +1,105 @@
+[54s] 100 loss 0.453 never taught in this form {'zib.sym': 0.6, 'zib.words': 0.44, 'zib.story': 0.26, 'zib.code': 0.57}
+[96s] 200 loss 0.510 never taught in this form {'zib.sym': 0.79, 'zib.words': 0.47, 'zib.story': 0.57, 'zib.code': 0.46}
+[138s] 300 loss 0.213 never taught in this form {'zib.sym': 0.9, 'zib.words': 0.72, 'zib.story': 0.5, 'zib.code': 0.46}
+[150s] {'taught': {'zib.sym': 1.0, 'zib.words': 1.0, 'zib.story': 1.0, 'zib.code': 1.0}, 'new': {'zib.sym': 0.9, 'zib.words': 0.72, 'zib.story': 0.48, 'zib.code': 0.46}, 'many': {'wug.sym': 0.22, 'dax.words': 1.0, 'fep.story': 1.0, 'lif.code': 1.0}, 'seed': 2, 'steps': 320, 'lr': 0.00025} peak 8.8 GB
+[20s] one.sym         right 0.93 n 48 sum 1.09 {'mlp': 0.85, 'head': 0.07, 'bank': 0.07} halves 0.66
+[34s] one.words       right 0.85 n 48 sum 1.23 {'mlp': 0.85, 'head': 0.08, 'bank': 0.06} halves 0.69
+one.story right 0.62 too few 14
+one.code right 0.66 too few 21
+many.sym right 0.18 too few 0
+[57s] many.words      right 1.00 n 48 sum 1.10 {'mlp': 0.82, 'head': 0.09, 'bank': 0.09} halves 0.69
+[70s] many.story      right 1.00 n 48 sum 1.08 {'mlp': 0.81, 'head': 0.12, 'bank': 0.07} halves 0.72
+[82s] many.code       right 1.00 n 48 sum 1.10 {'mlp': 0.84, 'head': 0.09, 'bank': 0.07} halves 0.64
+[97s] look.sym        right 0.76 n 44 sum 1.00 {'mlp': 0.49, 'head': 0.51, 'bank': 0.0} halves 0.97
+[111s] look.words      right 0.81 n 48 sum 1.00 {'mlp': 0.56, 'head': 0.44, 'bank': 0.0} halves 1.00
+[125s] look.story      right 1.00 n 48 sum 1.00 {'mlp': 0.47, 'head': 0.53, 'bank': 0.0} halves 0.98
+[139s] look.code       right 0.99 n 48 sum 1.01 {'mlp': 0.48, 'head': 0.52, 'bank': 0.0} halves 0.98
+[151s] look.order      right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.96
+[162s] look.order.fast right 1.00 n 48 sum 1.00 {'mlp': 0.27, 'head': 0.73, 'bank': 0.0} halves 0.97
+[174s] look.order.rich right 1.00 n 48 sum 1.01 {'mlp': 0.27, 'head': 0.73, 'bank': 0.0} halves 0.96
+[186s] look.order.score right 0.99 n 48 sum 1.01 {'mlp': 0.27, 'head': 0.73, 'bank': 0.0} halves 0.98
+[201s] look.rule       right 0.84 n 48 sum 0.98 {'mlp': 0.81, 'head': 0.19, 'bank': 0.0} halves 1.00
+[214s] look.elim       right 1.00 n 48 sum 1.00 {'mlp': 0.28, 'head': 0.72, 'bank': 0.0} halves 0.98
+[226s] look.hop        right 1.00 n 48 sum 1.01 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.99
+[240s] look.box        right 0.95 n 48 sum 1.01 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.97
+[253s] look.give       right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.97
+[264s] know            right 0.99 n 48 sum 1.01 {'mlp': 0.91, 'head': 0.09, 'bank': 0.0} halves 0.67
+[275s] order           right 1.00 n 48 sum 1.00 {'mlp': 0.3, 'head': 0.7, 'bank': 0.0} halves 0.95
+[286s] order.fast      right 1.00 n 48 sum 1.01 {'mlp': 0.3, 'head': 0.7, 'bank': 0.0} halves 0.97
+[297s] order.rich      right 1.00 n 48 sum 1.00 {'mlp': 0.3, 'head': 0.7, 'bank': 0.0} halves 0.97
+[308s] order.score     right 1.00 n 48 sum 1.00 {'mlp': 0.28, 'head': 0.72, 'bank': 0.0} halves 0.95
+[324s] rule            right 0.97 n 48 sum 1.04 {'mlp': 0.85, 'head': 0.15, 'bank': 0.0} halves 0.99
+[337s] elim            right 0.98 n 48 sum 0.99 {'mlp': 0.48, 'head': 0.52, 'bank': 0.0} halves 0.99
+[349s] hop             right 1.00 n 48 sum 1.00 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.98
+[363s] box             right 0.94 n 48 sum 1.01 {'mlp': 0.39, 'head': 0.61, 'bank': 0.0} halves 0.96
+[376s] give            right 0.86 n 48 sum 1.00 {'mlp': 0.35, 'head': 0.65, 'bank': 0.0} halves 0.93
+peak 7.1 GB
+[ 26s] one    one.sym      core/own  0.89 | own 1.06 core 0.94 random 0.05 0.08 | on look-up -0.01 on facts 0.00 | units 300, heads 46 | from one.words 0.89
+[ 45s] one    one.words    core/own  0.89 | own 0.98 core 0.87 random 0.04 0.05 | on look-up -0.24 on facts 0.00 | units 300, heads 36 | from one.sym 0.88
+[ 64s] many   many.words   core/own  0.54 | own 0.97 core 0.52 random 0.03 0.02 | on look-up -0.11 on facts 0.02 | units 300, heads 55 | from many.story 0.80 many.code 0.59
+[ 84s] many   many.story   core/own  0.68 | own 1.02 core 0.69 random 0.02 0.02 | on look-up -0.08 on facts 0.01 | units 300, heads 49 | from many.words 0.86 many.code 0.71
+[104s] many   many.code    core/own  0.82 | own 0.99 core 0.81 random 0.01 0.02 | on look-up 0.04 on facts 0.02 | units 300, heads 59 | from many.words 0.88 many.story 0.85
+[123s] orders order        core/own  0.35 | own 0.03 core 0.01 random 0.00 -0.00 | on look-up -0.01 on facts 0.01 | units 300, heads 18 | from order.fast 1.07 order.rich 1.24 order.score 1.31
+[141s] orders order.fast   core/own  0.38 | own 0.01 core 0.01 random 0.03 -0.01 | on look-up -0.01 on facts 0.00 | units 300, heads 19 | from order 1.33 order.rich 1.65 order.score 1.23
+[160s] orders order.rich   core/own  0.25 | own 0.02 core 0.01 random 0.00 -0.00 | on look-up -0.01 on facts 0.01 | units 300, heads 19 | from order 0.87 order.fast 0.90 order.score 0.50
+[179s] orders order.score  core/own  0.24 | own 0.02 core 0.00 random 0.00 -0.00 | on look-up -0.00 on facts 0.00 | units 300, heads 14 | from order 0.64 order.fast 1.73 order.rich 1.25
+[203s] reason order        core/own  0.01 | own 0.03 core 0.00 random 0.00 0.00 | on look-up -0.00 on facts 0.00 | units 292, heads 1 | from rule 1.61 elim 1.34 hop 1.73 box 1.25 give 0.23
+[239s] reason rule         core/own -0.01 | own 0.95 core -0.00 random 0.01 0.01 | on look-up 0.01 on facts -0.00 | units 253, heads 1 | from order 0.33 elim 1.01 hop 0.11 box 0.56 give 0.22
+[265s] reason elim         core/own  0.00 | own 0.97 core 0.00 random 0.00 -0.00 | on look-up -0.00 on facts -0.00 | units 223, heads 0 | from order 0.02 rule 0.11 hop 0.29 box 0.08 give 0.08
+[297s] reason hop          core/own  0.03 | own 0.01 core 0.00 random 0.00 0.00 | on look-up -0.00 on facts -0.00 | units 285, heads 3 | from order 2.77 rule 2.61 elim 0.03 box 2.03 give 1.63
+[329s] reason box          core/own -0.00 | own 0.02 core -0.00 random -0.00 -0.00 | on look-up -0.00 on facts 0.00 | units 242, heads 2 | from order 1.08 rule 0.93 elim 1.45 hop 0.21 give 0.64
+[356s] reason give         core/own  0.02 | own 0.08 core 0.00 random 0.01 0.00 | on look-up 0.00 on facts 0.00 | units 222, heads 0 | from order 0.03 rule 0.61 elim -0.39 hop 0.50 box 0.54
+[53s] 100 loss 0.608 never taught in this form {'zib.sym': 0.3, 'zib.words': 0.36, 'zib.story': 0.15, 'zib.code': 0.26}
+[96s] 200 loss 0.256 never taught in this form {'zib.sym': 0.7, 'zib.words': 0.61, 'zib.story': 0.21, 'zib.code': 0.47}
+[138s] 300 loss 0.000 never taught in this form {'zib.sym': 0.8, 'zib.words': 0.78, 'zib.story': 0.53, 'zib.code': 0.62}
+[150s] {'taught': {'zib.sym': 1.0, 'zib.words': 1.0, 'zib.story': 1.0, 'zib.code': 1.0}, 'new': {'zib.sym': 0.8, 'zib.words': 0.75, 'zib.story': 0.53, 'zib.code': 0.62}, 'many': {'wug.sym': 1.0, 'dax.words': 1.0, 'fep.story': 1.0, 'lif.code': 1.0}, 'seed': 3, 'steps': 320, 'lr': 0.00025} peak 8.8 GB
+[22s] one.sym         right 0.86 n 48 sum 1.08 {'mlp': 0.86, 'head': 0.09, 'bank': 0.05} halves 0.68
+[36s] one.words       right 0.82 n 48 sum 1.03 {'mlp': 0.85, 'head': 0.09, 'bank': 0.06} halves 0.70
+[51s] one.story       right 0.73 n 38 sum 1.15 {'mlp': 0.85, 'head': 0.07, 'bank': 0.07} halves 0.51
+[66s] one.code        right 0.76 n 45 sum 1.03 {'mlp': 0.87, 'head': 0.07, 'bank': 0.05} halves 0.54
+[77s] many.sym        right 1.00 n 48 sum 1.13 {'mlp': 0.85, 'head': 0.07, 'bank': 0.08} halves 0.46
+[90s] many.words      right 1.00 n 48 sum 1.05 {'mlp': 0.86, 'head': 0.05, 'bank': 0.1} halves 0.61
+[102s] many.story      right 1.00 n 48 sum 1.11 {'mlp': 0.81, 'head': 0.13, 'bank': 0.06} halves 0.65
+[114s] many.code       right 1.00 n 48 sum 1.03 {'mlp': 0.86, 'head': 0.06, 'bank': 0.08} halves 0.52
+[129s] look.sym        right 0.76 n 44 sum 1.00 {'mlp': 0.49, 'head': 0.51, 'bank': 0.0} halves 0.99
+[143s] look.words      right 0.81 n 48 sum 1.00 {'mlp': 0.56, 'head': 0.44, 'bank': 0.0} halves 1.00
+[156s] look.story      right 1.00 n 48 sum 1.00 {'mlp': 0.48, 'head': 0.52, 'bank': 0.0} halves 0.98
+[170s] look.code       right 0.99 n 48 sum 1.01 {'mlp': 0.5, 'head': 0.5, 'bank': 0.0} halves 1.00
+[181s] look.order      right 1.00 n 48 sum 1.00 {'mlp': 0.28, 'head': 0.72, 'bank': 0.0} halves 0.98
+[194s] look.order.fast right 1.00 n 48 sum 1.00 {'mlp': 0.28, 'head': 0.72, 'bank': 0.0} halves 0.97
+[205s] look.order.rich right 1.00 n 48 sum 1.01 {'mlp': 0.26, 'head': 0.74, 'bank': 0.0} halves 0.96
+[217s] look.order.score right 1.00 n 48 sum 1.00 {'mlp': 0.27, 'head': 0.73, 'bank': 0.0} halves 0.97
+[232s] look.rule       right 0.83 n 48 sum 0.98 {'mlp': 0.82, 'head': 0.18, 'bank': 0.0} halves 1.00
+[245s] look.elim       right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.97
+[257s] look.hop        right 1.00 n 48 sum 1.01 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.98
+[271s] look.box        right 0.95 n 48 sum 1.00 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.98
+[283s] look.give       right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.96
+[294s] know            right 0.99 n 48 sum 1.01 {'mlp': 0.91, 'head': 0.09, 'bank': 0.0} halves 0.73
+[306s] order           right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.98
+[317s] order.fast      right 1.00 n 48 sum 1.01 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.96
+[329s] order.rich      right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.97
+[340s] order.score     right 1.00 n 48 sum 1.00 {'mlp': 0.29, 'head': 0.71, 'bank': 0.0} halves 0.97
+[355s] rule            right 0.98 n 48 sum 1.03 {'mlp': 0.84, 'head': 0.16, 'bank': 0.0} halves 0.99
+[368s] elim            right 0.98 n 48 sum 1.00 {'mlp': 0.46, 'head': 0.54, 'bank': 0.0} halves 0.98
+[381s] hop             right 1.00 n 48 sum 1.01 {'mlp': 0.37, 'head': 0.63, 'bank': 0.0} halves 0.98
+[396s] box             right 0.94 n 48 sum 1.01 {'mlp': 0.38, 'head': 0.62, 'bank': 0.0} halves 0.98
+[408s] give            right 0.90 n 48 sum 1.01 {'mlp': 0.35, 'head': 0.65, 'bank': 0.0} halves 0.95
+peak 7.1 GB
+[ 27s] one    one.sym      core/own  0.82 | own 1.01 core 0.83 random 0.05 0.13 | on look-up -0.09 on facts 0.01 | units 300, heads 31 | from one.words 0.97 one.story 0.98 one.code 0.95
+[ 47s] one    one.words    core/own  0.79 | own 1.06 core 0.84 random 0.07 0.07 | on look-up -0.10 on facts 0.01 | units 300, heads 33 | from one.sym 0.89 one.story 0.93 one.code 0.88
+[ 70s] one    one.story    core/own  0.77 | own 1.16 core 0.90 random 0.20 0.24 | on look-up -0.09 on facts 0.02 | units 300, heads 30 | from one.sym 0.90 one.words 0.87 one.code 0.88
+[ 93s] one    one.code     core/own  0.77 | own 1.07 core 0.83 random 0.11 0.24 | on look-up -0.11 on facts 0.03 | units 300, heads 42 | from one.sym 0.91 one.words 0.92 one.story 0.88
+[109s] many   many.sym     core/own  0.45 | own 1.03 core 0.46 random 0.01 0.00 | on look-up -0.11 on facts 0.01 | units 300, heads 44 | from many.words 0.66 many.story 0.54 many.code 0.74
+[128s] many   many.words   core/own  0.37 | own 1.01 core 0.38 random 0.02 0.01 | on look-up -0.26 on facts 0.01 | units 300, heads 39 | from many.sym 0.52 many.story 0.62 many.code 0.62
+[150s] many   many.story   core/own  0.52 | own 1.05 core 0.55 random 0.01 0.00 | on look-up -0.03 on facts 0.00 | units 300, heads 28 | from many.sym 0.58 many.words 0.76 many.code 0.62
+[171s] many   many.code    core/own  0.58 | own 1.12 core 0.65 random 0.01 -0.00 | on look-up -0.06 on facts 0.01 | units 300, heads 48 | from many.sym 0.77 many.words 0.83 many.story 0.69
+[189s] orders order        core/own  0.14 | own 0.02 core 0.00 random 0.01 -0.00 | on look-up -0.01 on facts 0.00 | units 300, heads 18 | from order.fast -0.21 order.rich 1.20 order.score 0.42
+[208s] orders order.fast   core/own  0.94 | own 0.00 core 0.00 random 0.02 -0.00 | on look-up -0.00 on facts 0.00 | units 300, heads 16 | from order 4.43 order.rich 6.27 order.score 3.53
+[227s] orders order.rich   core/own  0.35 | own 0.02 core 0.01 random 0.01 0.00 | on look-up -0.00 on facts 0.00 | units 300, heads 15 | from order 1.01 order.fast 0.54 order.score 0.34
+[246s] orders order.score  core/own  0.11 | own 0.03 core 0.00 random 0.01 -0.01 | on look-up -0.01 on facts 0.01 | units 300, heads 17 | from order 0.79 order.fast -0.02 order.rich 0.70
+[271s] reason order        core/own  0.18 | own 0.02 core 0.00 random 0.00 0.00 | on look-up 0.00 on facts 0.00 | units 259, heads 2 | from rule 9.38 elim -0.03 hop -0.09 box 0.54 give -0.26
+[306s] reason rule         core/own -0.01 | own 0.97 core -0.01 random 0.00 0.01 | on look-up -0.01 on facts 0.00 | units 226, heads 0 | from order 0.25 elim 0.87 hop 0.31 box 0.33 give 0.22
+[332s] reason elim         core/own  0.00 | own 0.87 core 0.00 random -0.00 0.00 | on look-up 0.00 on facts 0.00 | units 199, heads 0 | from order 0.11 rule 0.45 hop -0.06 box 0.33 give -0.03
+[363s] reason hop          core/own  0.13 | own 0.01 core 0.00 random 0.00 0.00 | on look-up 0.00 on facts 0.00 | units 273, heads 1 | from order 3.89 rule 8.48 elim -0.77 box 1.34 give 0.37
+[396s] reason box          core/own  0.08 | own 0.03 core 0.00 random 0.00 -0.00 | on look-up -0.00 on facts 0.00 | units 200, heads 0 | from order 1.64 rule 4.01 elim 0.05 hop 0.36 give 0.28
+[422s] reason give         core/own  0.01 | own 0.05 core 0.00 random 0.00 0.00 | on look-up 0.00 on facts 0.00 | units 206, heads 1 | from order 0.16 rule 4.18 elim -1.01 hop 0.33 box 0.33

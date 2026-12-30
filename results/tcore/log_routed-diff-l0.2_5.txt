@@ -1,0 +1,3 @@
+routed-diff-l0.2 seed 5 step 1000 loss 0.304 acc [1.0, 0.309, 1.0, 1.0, 1.0, 1.0, 1.0] 178s
+routed-diff-l0.2 seed 5 step 2000 loss 0.007 acc [1.0, 0.996, 1.0, 1.0, 1.0, 0.996, 1.0] 290s
+routed-diff-l0.2 seed 5 step 3000 loss 0.025 acc [1.0, 0.996, 1.0, 1.0, 1.0, 1.0, 1.0] 379s

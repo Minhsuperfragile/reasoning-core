@@ -1,0 +1,4 @@
+routed-same-l0.2 seed 20 step 1000 loss 0.326 acc [1.0, 0.309, 1.0, 1.0, 1.0, 1.0, 1.0] 134s
+routed-same-l0.2 seed 20 step 2000 loss 0.316 acc [1.0, 0.395, 1.0, 1.0, 1.0, 0.992, 1.0] 229s
+routed-same-l0.2 seed 20 step 3000 loss 0.004 acc [1.0, 0.996, 1.0, 1.0, 1.0, 1.0, 1.0] 319s
+routed-same-l0.2 seed 20 step 4000 loss 0.002 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 410s

@@ -3,9 +3,12 @@
 MLP neuron i of layer l: a_i = silu(G_i . x) * (U_i . x), output += a_i * D[:, i]  (SwiGLU, as in Granite and OLMoE).
 
 Gradient routing. w (rows, C) in [0, 1] is the weight of row r's gradient for neuron i. The forward pass never changes;
-on the backward pass neuron i receives w times the gradient on G_i, U_i, D[:, i] and on what flows back through a_i.
-With w = 0 a neuron still takes part in the row, it just does not learn from it (as in run_rci_route.py).
+on the backward pass the gradient on G_i, U_i, D[:, i] is multiplied by w. With w = 0 a neuron still takes part in the row, it
+just does not learn from it (as in run_rci_route.py). What flows back THROUGH the neuron to the layers below is never cut:
+cutting it too gave attention and embeddings a wrong gradient, and such models did not learn (PREREG_TCORE.md).
 Attention, embeddings and norms learn from every row: only MLP neurons are measured, so only they are routed.
+
+Positions are rotary, and embeddings start at std 1: with .02 the tokens were lost next to what the layers add.
 """
 from __future__ import annotations
 
@@ -23,7 +26,6 @@ class Cfg:
     layers: int = 4
     heads: int = 4
     C: int = 1024  # MLP neurons per layer
-    maxlen: int = 32
 
 
 class Norm(nn.Module):
@@ -34,6 +36,31 @@ class Norm(nn.Module):
     def forward(self, x):
         h = x.to(torch.promote_types(x.dtype, torch.float32))  # bf16 is raised to float32; float64 stays
         return x * torch.rsqrt(h.pow(2).mean(-1, keepdim=True) + 1e-6).to(x.dtype) * self.w
+
+
+def rotate(x):
+    """Rotary positions for x (..., T, k): pairs of coordinates turn by an angle that grows with the position."""
+    T, k = x.shape[-2:]
+    f = 10000 ** (-torch.arange(0, k, 2, device=x.device) / k)
+    a = torch.arange(T, device=x.device)[:, None] * f
+    c, s, u, v = a.cos().to(x.dtype), a.sin().to(x.dtype), x[..., ::2], x[..., 1::2]
+    return torch.stack([u * c - v * s, u * s + v * c], -1).flatten(-2)
+
+
+class Routed(torch.autograd.Function):
+    """x @ W.T; the gradient on W counts output (or input) neuron i of row r with weight w[r, 0, i], the gradient on x is untouched."""
+
+    @staticmethod
+    def forward(ctx, x, W, w, neurons_out):
+        ctx.save_for_backward(x, W, w)
+        ctx.out = neurons_out
+        return x @ W.T
+
+    @staticmethod
+    def backward(ctx, g):
+        x, W, w = ctx.saved_tensors
+        a, b = (g * w.to(g.dtype), x.to(g.dtype)) if ctx.out else (g, x.to(g.dtype) * w.to(g.dtype))
+        return (g @ W.to(g.dtype)).to(x.dtype), (a.flatten(0, -2).T @ b.flatten(0, -2)).to(W.dtype), None, None
 
 
 class Block(nn.Module):
@@ -48,20 +75,21 @@ class Block(nn.Module):
     def attn(self, x):
         B, T, d = x.shape
         q, k, v = self.qkv(x).view(B, T, 3, self.h, d // self.h).permute(2, 0, 3, 1, 4)
-        return self.o(F.scaled_dot_product_attention(q, k, v, is_causal=True).transpose(1, 2).reshape(B, T, d))
+        return self.o(F.scaled_dot_product_attention(rotate(q), rotate(k), v, is_causal=True).transpose(1, 2).reshape(B, T, d))
 
-    def acts(self, x):
-        return F.silu(x @ self.G.T) * (x @ self.U.T)
+    def acts(self, x, w=None):
+        if w is None:
+            return F.silu(x @ self.G.T) * (x @ self.U.T)
+        return F.silu(Routed.apply(x, self.G, w, True)) * Routed.apply(x, self.U, w, True)
 
 
 class Net(nn.Module):
     def __init__(self, c: Cfg):
         super().__init__()
         self.c = c
-        self.emb, self.pos = nn.Embedding(c.vocab, c.d), nn.Parameter(torch.randn(c.maxlen, c.d) * .02)
+        self.emb = nn.Embedding(c.vocab, c.d)  # std 1
         self.blocks = nn.ModuleList(Block(c) for _ in range(c.layers))
         self.nf, self.head = Norm(c.d), nn.Linear(c.d, c.vocab, bias=False)
-        nn.init.normal_(self.emb.weight, std=.02)
 
     def forward(self, ids, at, route=None, keep=None, mu=None, gate=None, trace=None):
         """Logits at positions `at` (rows,), shape (rows, vocab).
@@ -70,20 +98,16 @@ class Net(nn.Module):
         gate: (rows, L, C) float, a = mu + gate * (a - mu); one copy per row, so its gradient is per question.
         trace: list, filled with (activations (rows, T, C), stream after the layer (rows, T, d)) per layer.
         """
-        x = self.emb(ids) + self.pos[:ids.shape[1]]
+        x = self.emb(ids)
         for l, b in enumerate(self.blocks):
             x = x + b.attn(b.n1(x))
-            a = b.acts(b.n2(x))
+            w = None if route is None else route[:, None, :]
+            a = b.acts(b.n2(x), w)
             if gate is not None:
                 a = mu[l] + gate[:, l, None, :] * (a - mu[l])
             elif keep is not None:
                 a = torch.where(keep[l], a, mu[l].to(a.dtype))
-            if route is None:
-                y = a @ b.D.T.to(a.dtype)
-            else:
-                w = route[:, None, :].to(a.dtype)
-                a = a.detach() + w * (a - a.detach())  # same value, gradient scaled by w
-                y = (a * w) @ b.D.T.to(a.dtype) + (a * (1 - w)) @ b.D.detach().T.to(a.dtype)
+            y = a @ b.D.T.to(a.dtype) if w is None else Routed.apply(a, b.D, w, False)
             x = x + y
             if trace is not None:
                 trace.append((a.detach(), x.detach()))

@@ -1,0 +1,33 @@
+routed-same-l0.2 seed 0 step 1000 loss 0.292 acc [1.0, 0.316, 1.0, 1.0, 1.0, 0.992, 0.996] 213s
+routed-same-l0.2 seed 0 step 2000 loss 0.276 acc [1.0, 0.32, 1.0, 1.0, 1.0, 1.0, 1.0] 424s
+routed-same-l0.2 seed 0 step 3000 loss 0.283 acc [1.0, 0.32, 1.0, 1.0, 1.0, 1.0, 1.0] 634s
+routed-same-l0.2 seed 0 step 4000 loss 0.278 acc [1.0, 0.312, 1.0, 1.0, 1.0, 1.0, 1.0] 845s
+routed-same-l0.2 seed 0 step 5000 loss 0.272 acc [1.0, 0.309, 1.0, 1.0, 1.0, 1.0, 1.0] 1056s
+routed-same-l0.2 seed 0 step 6000 loss 0.308 acc [1.0, 0.316, 1.0, 1.0, 1.0, 1.0, 1.0] 1266s
+routed-same-l0.2 seed 0 step 7000 loss 0.033 acc [1.0, 0.973, 1.0, 1.0, 1.0, 1.0, 1.0] 1455s
+routed-same-l0.2 seed 0 step 8000 loss 0.003 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 1648s
+routed-same-l0.2 seed 0 step 9000 loss 0.002 acc [1.0, 0.988, 1.0, 1.0, 1.0, 1.0, 1.0] 1829s
+routed-same-l0.2_0 planted hidden look 12s
+routed-same-l0.2_0 planted hidden back 22s
+routed-same-l0.2_0 planted hidden mix 33s
+routed-same-l0.2_0 planted hidden both 43s
+routed-same-l0.2_0 planted hidden place 54s
+routed-same-l0.2_0 planted hidden pick 64s
+routed-same-l0.2_0 kappa hidden look 92s
+routed-same-l0.2_0 kappa hidden back 120s
+routed-same-l0.2_0 kappa hidden mix 147s
+routed-same-l0.2_0 kappa hidden both 175s
+routed-same-l0.2_0 kappa hidden place 203s
+routed-same-l0.2_0 kappa hidden pick 219s
+routed-same-l0.2_0 energy hidden look 231s
+routed-same-l0.2_0 energy hidden back 242s
+routed-same-l0.2_0 energy hidden mix 253s
+routed-same-l0.2_0 energy hidden both 264s
+routed-same-l0.2_0 energy hidden place 275s
+routed-same-l0.2_0 energy hidden pick 287s
+routed-same-l0.2_0 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.998, 1.0] | planted|P RCI +0.99 [True, True, True] | kappa|0.5 RCI +0.93 [True, True, False] | kappa|0.25 RCI +1.00 [True, True, True] | energy|0.5 RCI +0.94 [True, True, False] | energy|0.25 RCI +0.99 [True, True, True]
+routed-same-l0.2_0 overlap done 21s
+{'model': 'routed-same-l0.2_0', 'arm': 'old', 'untaught': [1.0, 0.998, 1.0], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_0', 'arm': 'new', 'untaught': [0.0, 0.001, 0.0], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_0', 'arm': 'old without P', 'untaught': [0.0, 0.0, 0.0], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_0', 'arm': 'old without random', 'untaught': [1.0, 0.997, 1.0], 'taught': [1.0, 1.0, 1.0]}

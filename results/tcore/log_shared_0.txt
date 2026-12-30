@@ -1,0 +1,32 @@
+shared seed 0 step 1000 loss 1.252 acc [0.262, 0.227, 0.285, 0.25, 0.699, 0.902, 1.0] 76s
+shared seed 0 step 2000 loss 0.880 acc [0.449, 0.562, 0.449, 0.645, 0.922, 0.949, 1.0] 149s
+shared seed 0 step 3000 loss 0.337 acc [0.816, 0.996, 0.633, 0.984, 0.961, 0.965, 1.0] 223s
+shared seed 0 step 4000 loss 0.141 acc [0.918, 1.0, 1.0, 0.988, 0.98, 0.957, 1.0] 297s
+shared seed 0 step 5000 loss 0.130 acc [0.945, 1.0, 1.0, 0.98, 0.992, 0.973, 1.0] 370s
+shared seed 0 step 6000 loss 0.145 acc [0.965, 1.0, 1.0, 0.996, 0.984, 0.973, 1.0] 444s
+shared seed 0 step 7000 loss 0.110 acc [0.961, 1.0, 1.0, 0.996, 0.973, 0.992, 1.0] 518s
+shared seed 0 step 8000 loss 0.119 acc [0.969, 1.0, 1.0, 1.0, 0.988, 0.988, 1.0] 591s
+shared seed 0 step 9000 loss 0.111 acc [0.984, 1.0, 1.0, 1.0, 0.988, 0.996, 1.0] 665s
+shared seed 0 step 10000 loss 0.132 acc [0.992, 0.996, 0.996, 0.996, 0.973, 0.988, 1.0] 739s
+shared seed 0 step 11000 loss 0.129 acc [0.992, 0.996, 1.0, 1.0, 1.0, 0.969, 1.0] 812s
+shared seed 0 step 12000 loss 0.123 acc [1.0, 1.0, 1.0, 1.0, 0.98, 0.988, 1.0] 886s
+shared seed 0 step 13000 loss 0.129 acc [0.992, 1.0, 1.0, 0.996, 0.988, 0.996, 1.0] 960s
+shared_0 planted hidden order 6s
+shared_0 planted hidden hop 14s
+shared_0 planted hidden rule 19s
+shared_0 planted hidden track 24s
+shared_0 planted hidden arith 30s
+shared_0 planted hidden count 35s
+shared_0 kappa hidden order 48s
+shared_0 kappa hidden hop 66s
+shared_0 kappa hidden rule 79s
+shared_0 kappa hidden track 92s
+shared_0 kappa hidden arith 105s
+shared_0 kappa hidden count 118s
+shared_0 energy hidden order 130s
+shared_0 energy hidden hop 146s
+shared_0 energy hidden rule 157s
+shared_0 energy hidden track 169s
+shared_0 energy hidden arith 180s
+shared_0 energy hidden count 191s
+shared_0 acc [0.983, 1.0, 0.993, 0.995, 0.993, 0.995, 1.0] | planted|P RCI +0.95 [True, False, False] | kappa|0.5 RCI +0.52 [True, False, False] | kappa|0.25 RCI +0.94 [True, False, False] | energy|0.5 RCI +0.54 [True, False, False] | energy|0.25 RCI +0.95 [True, False, False]

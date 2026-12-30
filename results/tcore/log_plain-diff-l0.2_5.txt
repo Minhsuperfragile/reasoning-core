@@ -1,0 +1,5 @@
+plain-diff-l0.2 seed 5 step 1000 loss 0.366 acc [1.0, 0.246, 1.0, 1.0, 0.984, 0.988, 1.0] 142s
+plain-diff-l0.2 seed 5 step 2000 loss 0.097 acc [1.0, 0.902, 1.0, 1.0, 1.0, 1.0, 1.0] 257s
+plain-diff-l0.2 seed 5 step 3000 loss 0.045 acc [1.0, 0.969, 1.0, 1.0, 1.0, 1.0, 1.0] 329s
+plain-diff-l0.2 seed 5 step 4000 loss 0.013 acc [1.0, 0.992, 1.0, 1.0, 0.996, 1.0, 1.0] 401s
+plain-diff-l0.2 seed 5 step 5000 loss 0.021 acc [1.0, 0.988, 1.0, 1.0, 0.992, 1.0, 1.0] 473s

@@ -1,0 +1,58 @@
+[
+ {
+  "model": "routed-same-l0.2_0",
+  "arm": "old",
+  "untaught": [
+   1.0,
+   0.998,
+   1.0
+  ],
+  "taught": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "model": "routed-same-l0.2_0",
+  "arm": "new",
+  "untaught": [
+   0.0,
+   0.001,
+   0.0
+  ],
+  "taught": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "model": "routed-same-l0.2_0",
+  "arm": "old without P",
+  "untaught": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "taught": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "model": "routed-same-l0.2_0",
+  "arm": "old without random",
+  "untaught": [
+   1.0,
+   0.997,
+   1.0
+  ],
+  "taught": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+]

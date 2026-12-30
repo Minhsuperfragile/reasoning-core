@@ -1,0 +1,133 @@
+seeds >= 0. core = all three conditions; conditions: 1 shared, 2 selective, 3 spares knowledge.
+only K / K removed: chance-corrected (0 guessing, 1 untouched). found = share of the planted set inside K.
+
+label            set           core | 1  2  3 | RCI med | only K: skill fact | removed, lost: skill fact | found  | not trained
+routed           planted|P      2/2  | 2 2 2 | +0.58   |          1.00 0.03 |                 0.89 0.05 | 1.00   | 0/2
+routed           kappa|0.5      0/2  | 2 0 0 | +0.45   |          1.00 0.62 |                 0.88 0.96 | 0.97   | 0/2
+routed           energy|0.5     0/2  | 2 2 0 | +0.40   |          1.00 0.41 |                 0.88 0.96 | 0.99   | 0/2
+routed           kappa|0.25     0/2  | 2 2 0 | +0.57   |          0.99 0.09 |                 0.88 0.41 | 0.92   | 0/2
+routed           energy|0.25    1/2  | 2 2 1 | +0.58   |          1.00 0.03 |                 0.89 0.14 | 0.97   | 0/2
+routed-diff-l0.2 planted|P      2/2  | 2 2 2 | +0.92   |          1.00 0.29 |                 0.98 0.01 | 1.00   | 0/2
+routed-diff-l0.2 kappa|0.5      0/2  | 2 2 0 | +0.82   |          1.00 0.85 |                 0.98 0.24 | 1.00   | 0/2
+routed-diff-l0.2 energy|0.5     0/2  | 2 2 0 | +0.78   |          1.00 0.91 |                 0.98 0.37 | 1.00   | 0/2
+routed-diff-l0.2 kappa|0.25     2/2  | 2 2 2 | +0.92   |          1.00 0.32 |                 0.97 0.01 | 0.96   | 0/2
+routed-diff-l0.2 energy|0.25    2/2  | 2 2 2 | +0.93   |          1.00 0.29 |                 0.98 0.01 | 1.00   | 0/2
+routed-p0.025    planted|P      1/1  | 1 1 1 | +0.04   |          0.99 0.10 |                 0.48 0.00 | 1.00   | 0/1
+routed-p0.025    kappa|0.5      0/1  | 0 0 1 | -0.01   |          1.00 0.66 |                 0.48 0.70 | 1.00   | 0/1
+routed-p0.025    energy|0.5     0/1  | 0 0 0 | -0.02   |          1.00 0.73 |                 0.47 0.75 | 1.00   | 0/1
+routed-p0.025    kappa|0.25     0/1  | 1 0 0 | +0.03   |          1.00 0.39 |                 0.48 0.28 | 1.00   | 0/1
+routed-p0.025    energy|0.25    0/1  | 1 0 0 | +0.03   |          1.00 0.44 |                 0.48 0.38 | 1.00   | 0/1
+routed-p0.05     planted|P      1/1  | 1 1 1 | +0.10   |          1.00 0.00 |                 0.63 0.00 | 1.00   | 0/1
+routed-p0.05     kappa|0.5      0/1  | 1 0 0 | +0.07   |          1.00 0.89 |                 0.63 0.80 | 1.00   | 0/1
+routed-p0.05     energy|0.5     0/1  | 1 0 0 | +0.07   |          1.00 0.87 |                 0.63 0.87 | 1.00   | 0/1
+routed-p0.05     kappa|0.25     0/1  | 1 0 0 | +0.09   |          1.00 0.56 |                 0.63 0.52 | 1.00   | 0/1
+routed-p0.05     energy|0.25    0/1  | 1 0 0 | +0.09   |          1.00 0.55 |                 0.63 0.62 | 1.00   | 0/1
+routed-same      planted|P      0/1  | 1 1 0 | +0.97   |          1.00 0.10 |                 1.02 0.09 | 1.00   | 0/1
+routed-same      kappa|0.5      0/1  | 1 1 0 | +0.50   |          1.00 0.85 |                 1.01 0.90 | 1.00   | 0/1
+routed-same      energy|0.5     0/1  | 1 1 0 | +0.58   |          1.00 0.87 |                 1.01 0.89 | 1.00   | 0/1
+routed-same      kappa|0.25     0/1  | 1 1 0 | +0.96   |          1.00 0.16 |                 1.01 0.24 | 0.95   | 0/1
+routed-same      energy|0.25    0/1  | 1 1 0 | +0.97   |          1.00 0.12 |                 1.02 0.11 | 0.99   | 0/1
+routed-same-l0.2 planted|P      2/2  | 2 2 2 | +0.99   |          1.00 0.16 |                 1.03 0.00 | 1.00   | 0/2
+routed-same-l0.2 kappa|0.5      0/2  | 2 2 0 | +0.89   |          1.00 0.76 |                 1.03 0.40 | 0.99   | 0/2
+routed-same-l0.2 energy|0.5     0/2  | 2 2 0 | +0.90   |          1.00 0.87 |                 1.03 0.42 | 1.00   | 0/2
+routed-same-l0.2 kappa|0.25     2/2  | 2 2 2 | +0.98   |          1.00 0.26 |                 1.02 0.00 | 0.88   | 0/2
+routed-same-l0.2 energy|0.25    2/2  | 2 2 2 | +0.99   |          1.00 0.24 |                 1.03 0.00 | 0.97   | 0/2
+shared           planted|P      0/2  | 2 0 0 | +0.78   |          1.00 1.00 |                 0.94 1.03 | 1.00   | 0/2
+shared           kappa|0.5      0/2  | 2 0 0 | +0.52   |          1.00 1.00 |                 0.94 1.03 | 1.00   | 0/2
+shared           energy|0.5     0/2  | 2 0 0 | +0.51   |          1.00 1.00 |                 0.94 1.03 | 1.00   | 0/2
+shared           kappa|0.25     0/2  | 2 0 0 | +0.78   |          1.00 1.00 |                 0.94 1.03 | 0.96   | 0/2
+shared           energy|0.25    0/2  | 2 0 0 | +0.78   |          1.00 1.00 |                 0.94 1.03 | 0.98   | 0/2
+split            planted|P      0/2  | 0 0 2 | -0.28   |          0.25 0.02 |                 0.28 0.57 | 1.00   | 0/2
+split            kappa|0.5      0/2  | 2 2 0 | +0.48   |          0.99 0.22 |                 0.92 1.00 | 0.76   | 0/2
+split            energy|0.5     2/2  | 2 2 2 | +0.48   |          1.00 0.03 |                 0.92 0.92 | 0.83   | 0/2
+split            kappa|0.25     0/2  | 2 2 0 | +0.39   |          0.88 0.02 |                 0.89 0.89 | 0.43   | 0/2
+split            energy|0.25    1/2  | 2 2 1 | +0.22   |          0.75 0.01 |                 0.88 0.63 | 0.45   | 0/2
+plain            planted|P      0/2  | 0 0 1 | -0.03   |          0.03 0.00 |                 0.17 0.25 | 1.00   | 0/2
+plain            kappa|0.5      0/2  | 2 2 0 | +0.27   |          0.95 0.44 |                 1.02 1.03 | 0.50   | 0/2
+plain            energy|0.5     0/2  | 2 2 0 | +0.41   |          0.98 0.28 |                 1.02 1.03 | 0.50   | 0/2
+plain            kappa|0.25     0/2  | 2 0 0 | +0.15   |          0.75 0.13 |                 0.99 1.00 | 0.26   | 0/2
+plain            energy|0.25    0/2  | 2 2 0 | +0.19   |          0.67 0.03 |                 0.97 0.90 | 0.26   | 0/2
+
+Preregistered comparison: plain - routed, knowledge left with only K (kappa), Welch 95% CI over seeds
+  keep 0.5: -0.18 [-0.47, +0.10] -> undecided
+  keep 0.25: +0.05 [-0.29, +0.38] -> undecided
+
+Accuracy of the untouched models (mean over trained seeds): order hop rule track arith count fact
+  (labels with -same or -diff: look back mix both place pick fact)
+  routed           0.99 1.00 0.99 0.99 0.98 1.00 1.00   steps 12000
+  routed-diff-l0.2 1.00 0.99 1.00 1.00 1.00 1.00 1.00   steps 7000
+  routed-p0.025    0.99 1.00 1.00 0.99 0.96 0.99 1.00   steps 11000
+  routed-p0.05     0.99 1.00 1.00 0.99 0.99 1.00 1.00   steps 14000
+  routed-same      1.00 0.99 1.00 1.00 1.00 1.00 1.00   steps 12000
+  routed-same-l0.2 1.00 1.00 1.00 1.00 1.00 1.00 1.00   steps 6500
+  shared           0.99 1.00 1.00 1.00 0.99 0.99 1.00   steps 13000
+  split            0.98 1.00 1.00 1.00 0.99 0.99 1.00   steps 15500
+  plain            0.99 1.00 1.00 0.99 1.00 1.00 1.00   steps 13500
+
+2 x 2 grid, hop questions with a subject as answer; set chosen without hop. lost = lost without the set, minus random sets.
+label            set              context 1    context 2    weights 1    weights 2   steps: context 2 minus context 1 | source: context 2 minus weights 1
+routed           planted|P             0.73         0.85        -0.05            -   +0.12 [-1.13, +1.37] no | +0.90 [+0.42, +1.38] yes
+routed           kappa|0.5             0.43         0.55         0.39            -   +0.13 [-0.56, +0.81] no | +0.16 [-3.45, +3.77] saturated
+routed           energy|0.5            0.40         0.45         0.32            -   +0.04 [-0.68, +0.77] no | +0.12 [-2.48, +2.73] saturated
+routed           kappa|0.25            0.72         0.84         0.86            -   +0.11 [-1.37, +1.60] no | -0.02 [-0.42, +0.37] no
+routed           energy|0.25           0.72         0.83         0.03            -   +0.11 [-1.22, +1.44] no | +0.81 [+0.63, +0.99] yes
+routed-p0.025    planted|P             0.01         0.78         0.02            -   too few models | too few models
+routed-p0.025    kappa|0.5             0.01         0.06         0.14            -   too few models | too few models
+routed-p0.025    energy|0.5            0.01         0.05         0.20            -   too few models | too few models
+routed-p0.025    kappa|0.25            0.01         0.37         0.47            -   too few models | too few models
+routed-p0.025    energy|0.25           0.01         0.35         0.32            -   too few models | too few models
+routed-p0.05     planted|P             0.07         0.27        -0.00            -   too few models | too few models
+routed-p0.05     kappa|0.5             0.05         0.21         0.26            -   too few models | too few models
+routed-p0.05     energy|0.5            0.04         0.20         0.28            -   too few models | too few models
+routed-p0.05     kappa|0.25            0.06         0.30         0.82            -   too few models | too few models
+routed-p0.05     energy|0.25           0.06         0.27         0.87            -   too few models | too few models
+shared           planted|P             0.71         0.75         0.75            -   +0.03 [-0.84, +0.90] no | -0.00 [-0.02, +0.02] saturated
+shared           kappa|0.5             0.30         0.35         0.24            -   +0.05 [-0.78, +0.89] no | +0.12 [-1.01, +1.25] saturated
+shared           energy|0.5            0.29         0.37         0.22            -   +0.08 [-1.42, +1.58] no | +0.15 [-0.99, +1.29] saturated
+shared           kappa|0.25            0.71         0.74         0.75            -   +0.03 [-0.77, +0.83] no | -0.01 [-0.39, +0.37] saturated
+shared           energy|0.25           0.71         0.74         0.75            -   +0.03 [-0.77, +0.83] no | -0.01 [-0.01, -0.01] saturated
+split            planted|P             0.23         0.33        -0.09            -   +0.10 [-1.89, +2.09] no | +0.43 [-0.51, +1.36] no
+split            kappa|0.5             0.49         0.37         0.10            -   -0.11 [-2.78, +2.56] no | +0.28 [-3.00, +3.55] saturated
+split            energy|0.5            0.50         0.39        -0.00            -   -0.11 [-2.68, +2.46] no | +0.40 [-1.58, +2.38] no
+split            kappa|0.25            0.62         0.66         0.77            -   +0.04 [-2.51, +2.59] no | -0.11 [-2.86, +2.64] saturated
+split            energy|0.25           0.61         0.70         0.54            -   +0.09 [-2.23, +2.41] no | +0.16 [-2.30, +2.63] no
+plain            planted|P             0.01        -0.05        -0.09            -   -0.06 [-1.92, +1.81] no | +0.03 [-0.06, +0.13] no
+plain            kappa|0.5             0.15         0.00         0.01            -   -0.15 [-0.72, +0.43] saturated | -0.01 [-0.50, +0.48] saturated
+plain            energy|0.5            0.21         0.04         0.03            -   -0.18 [-0.60, +0.25] saturated | +0.01 [-0.76, +0.79] saturated
+plain            kappa|0.25            0.74         0.48         0.32            -   -0.26 [-0.80, +0.28] saturated | +0.16 [-1.72, +2.05] saturated
+plain            energy|0.25           0.82         0.55         0.27            -   -0.27 [-1.13, +0.58] saturated | +0.28 [+0.21, +0.35] yes
+
+Accuracy per depth (3 and 4 never trained; guessing 0.25), then per grid cell (context 1, context 2, weights 1, weights 2)
+  routed           hop 1.00 1.00 0.15 0.14  rule 1.00 0.99 0.25 0.34  track 1.00 0.99 0.28 0.32  arith 0.99 0.97 0.34 0.24  grid 1.00 1.00 1.00 0.00
+  routed-p0.025    hop 1.00 1.00 0.16 0.13  rule 1.00 1.00 0.21 0.33  track 0.99 0.98 0.32 0.42  arith 0.98 0.94 0.33 0.24  grid 1.00 1.00 1.00 0.00
+  routed-p0.05     hop 1.00 1.00 0.09 0.22  rule 1.00 1.00 0.25 0.38  track 1.00 0.98 0.38 0.49  arith 0.99 0.98 0.44 0.29  grid 1.00 1.00 1.00 0.00
+  shared           hop 1.00 1.00 0.11 0.16  rule 1.00 0.99 0.23 0.36  track 0.99 1.00 0.31 0.25  arith 0.99 0.99 0.30 0.25  grid 1.00 1.00 1.00 0.01
+  split            hop 1.00 1.00 0.09 0.17  rule 1.00 1.00 0.24 0.38  track 1.00 0.99 0.29 0.28  arith 0.99 0.99 0.27 0.20  grid 1.00 1.00 1.00 0.04
+  plain            hop 1.00 1.00 0.17 0.14  rule 1.00 1.00 0.23 0.34  track 1.00 0.99 0.42 0.36  arith 1.00 1.00 0.34 0.18  grid 1.00 1.00 1.00 0.00
+
+Overlap: remove just enough top neurons of one skill to lose half of it. Loss elsewhere / own loss, minus random sets. 1 = same neurons, 0 = not.
+label            chosen by | same skill, other symbols | other skills mean (highest) | cells that could be judged
+routed           kappa     |                      0.92 |               0.27 (1.10)   | 13/20
+routed           energy    |                      0.96 |               0.15 (1.04)   | 13/20
+routed-diff      kappa     |                      0.97 |               0.95 (1.40)   | 10/10
+routed-diff      energy    |                      1.03 |               0.81 (1.15)   | 10/10
+routed-diff-d0.2 kappa     |                      1.01 |               0.41 (0.68)   | 10/10
+routed-diff-d0.2 energy    |                      0.98 |               0.47 (0.75)   | 10/10
+routed-diff-l0.2 kappa     |                      0.99 |               0.38 (0.62)   | 12/20
+routed-diff-l0.2 energy    |                      0.98 |               0.35 (0.75)   | 19/20
+routed-p0.025    kappa     |                      0.36 |               0.21 (0.47)   | 3/10
+routed-p0.025    energy    |                      0.57 |               0.15 (0.34)   | 3/10
+routed-p0.05     kappa     |                      0.75 |               0.18 (0.45)   | 4/10
+routed-p0.05     energy    |                      0.95 |               0.10 (0.15)   | 4/10
+routed-same      kappa     |                      1.00 |               0.55 (0.95)   | 9/10
+routed-same      energy    |                      0.99 |               0.53 (0.87)   | 10/10
+routed-same-d0.2 kappa     |                      0.89 |               0.45 (0.71)   | 7/10
+routed-same-d0.2 energy    |                      1.08 |               0.48 (1.00)   | 8/10
+routed-same-l0.2 kappa     |                      1.02 |               0.76 (1.04)   | 2/20
+routed-same-l0.2 energy    |                      1.01 |               0.65 (1.08)   | 4/20
+shared           kappa     |                      0.94 |               0.32 (0.98)   | 18/20
+shared           energy    |                      0.97 |               0.20 (0.94)   | 18/20
+split            kappa     |                      0.91 |               0.36 (1.18)   | 17/20
+split            energy    |                      0.97 |               0.03 (0.29)   | 14/20
+plain            kappa     |                      1.00 |               0.39 (1.37)   | 20/20
+plain            energy    |                      0.99 |               0.21 (0.78)   | 20/20

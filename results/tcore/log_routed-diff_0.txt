@@ -1,0 +1,22 @@
+routed-diff seed 0 step 1000 loss 1.838 acc [0.285, 0.27, 0.27, 0.23, 0.574, 0.238, 1.0] 95s
+routed-diff seed 0 step 2000 loss 1.620 acc [0.301, 0.328, 0.438, 0.246, 0.992, 0.309, 1.0] 188s
+routed-diff seed 0 step 3000 loss 1.565 acc [0.297, 0.289, 0.496, 0.258, 1.0, 0.32, 1.0] 280s
+routed-diff seed 0 step 4000 loss 1.377 acc [0.297, 0.371, 0.605, 0.305, 1.0, 0.469, 1.0] 373s
+routed-diff seed 0 step 5000 loss 1.238 acc [0.355, 0.332, 0.613, 0.262, 1.0, 0.57, 1.0] 466s
+routed-diff seed 0 step 6000 loss 1.317 acc [0.328, 0.352, 0.602, 0.309, 1.0, 0.59, 1.0] 559s
+routed-diff seed 0 step 7000 loss 1.252 acc [0.355, 0.348, 0.621, 0.312, 1.0, 0.664, 1.0] 652s
+routed-diff seed 0 step 8000 loss 1.340 acc [0.363, 0.379, 0.621, 0.34, 0.949, 0.676, 0.996] 745s
+routed-diff seed 0 step 9000 loss 1.125 acc [0.395, 0.359, 0.629, 0.395, 1.0, 0.707, 1.0] 837s
+routed-diff seed 0 step 10000 loss 1.178 acc [0.371, 0.391, 0.57, 0.371, 0.996, 0.68, 1.0] 931s
+routed-diff seed 0 step 11000 loss 1.252 acc [0.371, 0.363, 0.641, 0.426, 1.0, 0.695, 1.0] 1023s
+routed-diff seed 0 step 12000 loss 1.188 acc [0.352, 0.398, 0.641, 0.398, 1.0, 0.688, 1.0] 1116s
+routed-diff seed 0 step 13000 loss 1.207 acc [0.371, 0.387, 0.605, 0.414, 1.0, 0.684, 1.0] 1209s
+routed-diff seed 0 step 14000 loss 1.143 acc [0.352, 0.414, 0.625, 0.406, 1.0, 0.695, 1.0] 1302s
+routed-diff seed 0 step 15000 loss 1.221 acc [0.324, 0.375, 0.617, 0.43, 1.0, 0.715, 1.0] 1395s
+routed-diff seed 0 step 16000 loss 1.117 acc [0.359, 0.402, 0.645, 0.453, 1.0, 0.672, 1.0] 1488s
+routed-diff seed 0 step 17000 loss 1.226 acc [0.359, 0.348, 0.625, 0.438, 1.0, 0.695, 1.0] 1580s
+routed-diff seed 0 step 18000 loss 1.162 acc [0.332, 0.379, 0.598, 0.438, 1.0, 0.707, 1.0] 1673s
+routed-diff seed 0 step 19000 loss 1.190 acc [0.312, 0.344, 0.629, 0.418, 1.0, 0.691, 1.0] 1766s
+routed-diff seed 0 step 20000 loss 1.219 acc [0.348, 0.375, 0.605, 0.426, 1.0, 0.664, 1.0] 1859s
+routed-diff_0 acc [0.347, 0.35, 0.552, 0.427, 1.0, 0.698, 1.0]
+routed-diff_0 overlap done 22s

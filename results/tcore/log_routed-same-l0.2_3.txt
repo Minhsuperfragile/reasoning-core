@@ -1,0 +1,22 @@
+routed-same-l0.2 seed 3 step 1000 loss 0.320 acc [1.0, 0.309, 1.0, 1.0, 1.0, 0.984, 1.0] 179s
+routed-same-l0.2 seed 3 step 2000 loss 0.005 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.992, 1.0] 356s
+routed-same-l0.2 seed 3 step 3000 loss 0.006 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.988, 1.0] 534s
+routed-same-l0.2_3 planted hidden look 12s
+routed-same-l0.2_3 planted hidden back 23s
+routed-same-l0.2_3 planted hidden mix 33s
+routed-same-l0.2_3 planted hidden both 44s
+routed-same-l0.2_3 planted hidden place 55s
+routed-same-l0.2_3 planted hidden pick 65s
+routed-same-l0.2_3 kappa hidden look 93s
+routed-same-l0.2_3 kappa hidden back 121s
+routed-same-l0.2_3 kappa hidden mix 145s
+routed-same-l0.2_3 kappa hidden both 158s
+routed-same-l0.2_3 kappa hidden place 171s
+routed-same-l0.2_3 kappa hidden pick 184s
+routed-same-l0.2_3 energy hidden look 196s
+routed-same-l0.2_3 energy hidden back 207s
+routed-same-l0.2_3 energy hidden mix 219s
+routed-same-l0.2_3 energy hidden both 230s
+routed-same-l0.2_3 energy hidden place 241s
+routed-same-l0.2_3 energy hidden pick 253s
+routed-same-l0.2_3 acc [1.0, 0.998, 1.0, 0.998, 1.0, 0.998, 1.0] | planted|P RCI +0.99 [True, True, True] | kappa|0.5 RCI +0.99 [True, True, False] | kappa|0.25 RCI +0.97 [True, True, True] | energy|0.5 RCI +0.97 [True, True, False] | energy|0.25 RCI +1.00 [True, True, True]

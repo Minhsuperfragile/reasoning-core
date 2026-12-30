@@ -4,6 +4,12 @@ Báo cáo ngày 2026-12-23. Tweet gốc: bỏ ~97% nơ-ron MoE của một model
 
 ## Kết luận
 
+> **Cập nhật 2026-12-28 (mục 16):** trên bài suy luận nhiều bước thật, Granite 2B trả lời ngay thì làm được nhiều nhất một bước. Cho viết lời giải thì khá lên rõ ở một số bài (cộng trừ dồn, chuỗi đèn hai bước, đếm người), nhưng nhiều bài vẫn không giải được. Đây là lần đầu ở repo này chính năng lực của model là chỗ tắc.
+>
+> **Cập nhật 2026-12-28 (mục 15):** đo ở mọi token, gồm cả attention, trên Granite 2B. Câu "có một lõi cho sáu kiểu suy luận không" **vẫn chưa trả lời được**: hai đối chứng trượt. Chẩn đoán sau đó gợi ý lý do: ở bốn trong sáu bài, các đơn vị quan trọng gần như trùng với những đơn vị dùng để *tra cứu* một dữ kiện có sẵn trong đề.
+>
+> **Cập nhật 2026-12-28 (mục 14):** chưa thấy một lõi suy luận chung. Cái thấy được hẹp hơn: một nhóm nơ-ron *tính toán*. Trên model nhỏ, sáu bài cùng phép dùng chung một nhóm, và nhóm này tách khỏi kiến thức ở cả bốn seed mới; nhưng một đối chứng trượt nên chưa thành kết luận chính thức. Trên model thật, bốn cách hỏi phép cộng dùng chung mã ở OLMo-2 và Granite, còn cộng và nhân thì không. Phần "tách khỏi kiến thức" chưa được xác nhận: Granite trượt sát ngưỡng, Qwen trượt hẳn.
+>
 > **Cập nhật 2026-12-25 (mục 10):** thử độ đo mới RCI trên Granite dense 2B và OLMoE. Có một nửa nơ-ron dùng chung cho mọi cụm kỹ năng bị giấu, nhưng chưa phải lõi riêng của suy luận: bỏ nó đi thì kiến thức cũng mất. Chọn lại 5 lần trên OLMoE cho cùng kết luận. Phần chỉ có ở tập kỹ năng hóa ra chủ yếu xử lý con số.
 >
 > **Cập nhật 2026-12-24 (mục 9):** lặp lại mục 8 trên OLMo-2 1B chỉ đúng một nửa. Kỹ năng vẫn được giữ tốt hơn nhiều so với bỏ ngẫu nhiên, nhưng kiến thức **không** bị gọt có chọn lọc như ở Granite. Kết luận "gọt được kiến thức" hiện chỉ đúng cho Granite dense 2B.
@@ -335,6 +341,8 @@ Tuyên bố "có lõi suy luận" cần cả ba điều kiện:
 2. *Chọn lọc:* K giữ mỗi kỹ năng tốt hơn giữ kiến thức.
 3. *Không hại kiến thức:* bỏ K không làm mất kiến thức nhiều hơn bỏ ngẫu nhiên.
 
+> **Cập nhật 2026-12-26 (mục 11):** soát lại cho thấy ba điều kiện này không đủ. Hợp của sáu nhóm nơ-ron riêng, không có gì dùng chung, vẫn được nhận là "có lõi". Điều kiện 3 còn dễ đạt hơn khi có ít câu kiến thức. Vì vậy "dùng chung" trong mục này chỉ có nghĩa là "tập này gánh mọi kỹ năng".
+
 **κ** là điểm mới để chọn K: ước lượng KL tăng thêm khi bỏ một nơ-ron, tính lại sau mỗi vòng cắt 12%.
 
 **Kết luận**
@@ -530,13 +538,15 @@ Mọi mạng nối đầy đủ và học cùng dữ liệu, chỉ khác đườ
 
 **Chạy lại:** `run_rci_route.py LOẠI 30 31 … 39` cho từng loại, rồi `run_rci_route.py show`. Bảng: `results/rci/route_tables.txt`.
 
-## 11. Transformer nhỏ: có lõi cài sẵn, không có lõi, và huấn luyện thường (chưa chạy)
+## 11. Transformer nhỏ: có lõi cài sẵn, không có lõi, và huấn luyện thường (mới chạy thử)
 
-Ngày 2026-12-25. Code đã viết và đã qua test trên CPU với model tí hon; **chưa huấn luyện model thật nào**. Tiêu chí ghi trước: [PREREG_TCORE.md](PREREG_TCORE.md).
+Ngày 2026-12-25. Đã chạy thử seed 0–1 ngày 2026-12-26; **chưa chấm chính thức** (seed 10–19). Tiêu chí ghi trước: [PREREG_TCORE.md](PREREG_TCORE.md).
 
 **Câu hỏi.** RCI nhận ra lõi cài bằng gradient trên mạng một lớp ẩn. Ở transformer, nơi attention cũng học, điều đó còn đúng không? Nếu đúng, transformer huấn luyện thường giống loại nào?
 
-Mọi loại có cùng kiến trúc (4 lớp, 4096 nơ-ron MLP) và cùng dữ liệu (5 kỹ năng, 400 câu kiến thức học thuộc), chỉ khác đường đi của gradient vào nơ-ron MLP:
+**Dữ liệu** được sinh ngẫu nhiên. Bốn trong sáu kỹ năng có độ sâu: huấn luyện 1–2 bước, thi thêm 3–4 bước với cùng độ dài câu. Một phần kiến thức dùng đúng định dạng của bài đi theo cạnh, nên so được bốn ô: dữ kiện trong đề hay học thuộc, một bước hay hai bước. Tập tìm được chỉ được gọi là "lõi suy luận" nếu nó cần cho câu hai bước hơn câu một bước, và hơn câu nhớ kiến thức. `tests/test_shortcuts.py` kiểm tra rằng các lối tắt đã biết đều không quá 0,40 (đoán mò: 0,25).
+
+Mọi loại có cùng kiến trúc (4 lớp, 4096 nơ-ron MLP) và cùng dữ liệu (6 kỹ năng, 312 kiến thức học thuộc), chỉ khác đường đi của gradient vào nơ-ron MLP:
 
 | Loại | Nhóm P (25% mỗi lớp) học từ | Phần còn lại học từ |
 |---|---|---|
@@ -545,17 +555,421 @@ Mọi loại có cùng kiến trúc (4 lớp, 4096 nơ-ron MLP) và cùng dữ l
 | `split` | mỗi kỹ năng một nhóm riêng | chỉ kiến thức |
 | `plain` | mọi thứ | mọi thứ |
 
+**Kết quả chạy thử (seed 0–1, 2026-12-26, không dùng để kết luận).** Cả tám model đều học được, mọi bài từ 0,975 trở lên. Số lần được nhận "có lõi", trên hai seed, khi giữ 25%:
+
+| Loại | Đưa đúng tập đã cài | κ tự tìm | Năng lượng tự tìm |
+|---|---|---|---|
+| `routed` (phải có) | 2/2 | 0/2 | 1/2 |
+| `split` (phải không) | 0/2 | 0/2 | 1/2 |
+| `shared` (phải không) | 0/2 | 0/2 | 0/2 |
+| `plain` (không biết) | 0/2 (25% đầu mỗi lớp, chỉ để đối chứng) | 0/2 | 0/2 |
+
+- **Chỉ số phân biệt đúng khi được đưa sẵn tập nơ-ron.** `routed` có RCI +0,56 và +0,60; `split` âm; `shared` trượt điều kiện 2 và 3.
+- **κ bỏ sót lõi ở `routed`.** Tập của nó chứa 92% lõi, nhưng khoảng 80 trong 1024 nơ-ron nó chọn là nơ-ron kiến thức. Bỏ tập này làm mất 0,48 và 0,33 kiến thức, so với khoảng 0,10 khi bỏ ngẫu nhiên.
+- **Năng lượng báo nhầm ở `split`:** 1/2 khi giữ 25% (RCI chỉ +0,09), 2/2 khi giữ 50%. Khi giữ 50%, tập tìm được gồm 59–99% nhóm riêng của chính kỹ năng bị giấu. Nó là phép gộp các nhóm riêng, không phải phần dùng chung, và ba điều kiện hiện không phân biệt được hai trường hợp này.
+- Vì vậy **chưa đọc được kết quả của `plain`**.
+- **κ sai vì cỡ giữ, không phải vì xếp hạng** (đo riêng, chọn khi giấu từng kỹ năng, hai seed). Cỡ 25% bằng đúng cỡ của P, nên κ phải lấy cả nơ-ron gần như không làm gì, và lúc đó nó chọn lẫn nơ-ron kiến thức. Giữ 20% thì 99% nơ-ron được chọn nằm trong P. Phần kiến thức mất khi bỏ tập này giảm từ 0,32–0,39 (giữ 25%) xuống 0,06–0,09 (giữ 15%), so với khoảng 0,05 khi bỏ ngẫu nhiên. Trừ điểm nơ-ron mà kiến thức cần thì không sửa được: ở `routed`, mức trừ nhẹ nhất đã làm `arith` khi bị giấu tụt từ 0,87 xuống 0,01.
+
+**Các kỹ năng có dùng chung nơ-ron không?** (`run_tcore.py overlap`, phân tích khám phá, thêm sau khi thấy kết quả trên.) Xếp hạng nơ-ron cho một kỹ năng, bỏ từ trên xuống vừa đủ để mất một nửa kỹ năng đó, rồi xem phần khác mất bao nhiêu so với chính nó (1 = cùng nơ-ron, 0 = không; đã trừ tập ngẫu nhiên). Bảng dùng xếp hạng theo năng lượng, gộp hai seed:
+
+| Loại | Cùng kỹ năng, khác ký hiệu | Kỹ năng khác, trung bình | Số ô xét được |
+|---|---|---|---|
+| `split` | 0,97 | 0,03 | 14/20 |
+| `routed` | 0,96 | 0,15 | 13/20 |
+| `shared` | 0,97 | 0,20 | 18/20 |
+| `plain` | 0,99 | 0,21 | 20/20 |
+
+- Phép thử trả lời đúng ở hai đầu: cùng kỹ năng với ký hiệu khác thì gần 1, còn `split` thì gần 0. Xếp hạng bằng κ thì không dùng được ở đây: nó cho 0,36 ở `split`.
+- **`routed` chưa phải mẫu "có lõi dùng chung".** Phá `order`, `arith` hoặc `count` chỉ cần bỏ 8–73 nơ-ron, và các kỹ năng khác mất trung bình không quá 0,06. Điều hướng gradient bắt các kỹ năng học trong cùng một vùng, không bắt chúng dùng cùng nơ-ron. Vì vậy ba điều kiện của RCI đạt ở `routed` chỉ cho thấy kỹ năng tách khỏi kiến thức.
+- **Thu hẹp P không tạo ra lõi chung** (P = 5% và 2,5%, seed 0). Model vẫn học được, nhưng kỹ năng khác chỉ hỏng theo 0,10 và 0,15. Các bài tra cứu chuyển sang attention: ở P = 2,5%, đóng băng toàn bộ MLP mà `track` chỉ mất 0,01. RCI vẫn báo đạt cả ba điều kiện ở hai model này (+0,10 và +0,04).
+- Ở `plain`, `track` là chỗ duy nhất có dấu hiệu dùng chung rõ (0,35–0,78 với kỹ năng khác). Nhưng phải bỏ 148–297 nơ-ron, và `split` không có ô `track` nào xét được để đối chiếu.
+- Độ sâu 3–4, chưa từng huấn luyện: 0,09–0,38 (đoán mò: 0,25), riêng `track` của `plain` đạt 0,42 ở độ sâu 3.
+
+**Hai bộ bài để kiểm tra thước đo** (`--suite same|diff --lookup 0.2`, `routed`, seed 0–1). Sáu bài tìm hai chữ số theo sáu cách rồi áp một bảng phép tính ngẫu nhiên. "Cùng phép" dùng chung một bảng, "khác phép" mỗi bài một bảng. Câu hỏi của hai bộ giống hệt nhau. Cả bốn model đều học được (mọi bài từ 0,985). Mỗi ô ghi seed 0 / seed 1:
+
+| | Cùng phép | Khác phép | Phân biệt được? |
+|---|---|---|---|
+| RCI của P | +0,99 / +0,99, đủ 3 điều kiện | +0,92 / +0,93, đủ 3 điều kiện | **không** |
+| RCI, κ hoặc năng lượng tự tìm, giữ 25% | nhận "có lõi", 4/4 | nhận "có lõi", 4/4 | **không** |
+| Phá một bài, bài khác hỏng theo | 0,65 (chỉ 4/10 ô xét được) / không ô nào xét được | 0,40 / 0,31 | không đạt ngưỡng ghi trước |
+| Dạy bài mới, phép cũ (đoán mò 0,10) | 1,00 / 0,99 | 0,01 / 0,02 | **có** |
+
+- **RCI nhận sáu bảng riêng là một lõi chung.** Ở "khác phép", thứ duy nhất dùng chung được là khâu tra số.
+- **Phép thử trùng nhau trượt tiêu chí ghi trước** (cần từ 0,5 với ít nhất 5/10 ô ở "cùng phép", và không quá 0,25 ở "khác phép"). Ở "cùng phép" phải bỏ hơn 10% nơ-ron mới phá được một nửa một bài, vượt giới hạn cỡ tập của phép thử.
+- **Không có câu "chỉ tra một số" thì hai bộ rất khó học.** Lần đầu "khác phép" không học được sau 20.000 bước; thêm câu cho thẳng hai toán hạng (`--direct`) cũng hỏng, kể cả ở "cùng phép". Thêm câu chỉ tra một số thì học xong sau 4.000–9.000 bước.
+
+**Soát thiết kế của RCI** (`check_rci.py`, seed 0–1, cách đọc ghi trước trong PREREG). Mỗi phép thử là một tình huống biết trước câu trả lời đúng:
+
+| Phép thử | Kết quả | RCI |
+|---|---|---|
+| A. Hợp của sáu nhóm **riêng** ở `split` | nhận là "có lõi", đủ ba điều kiện, 2/2 seed (RCI +0,46 và +0,37) | **sai** |
+| B. Ít câu kiến thức hơn | `plain_0`, cùng một tập: điều kiện 3 đạt 67% số lần với 20 câu, 14% với 80 câu, 0% với 312 câu | **sai** |
+| C. Cách tắt nơ-ron: trung bình / bằng 0 / giá trị từ câu khác | P của `routed_0`: RCI 0,56 / 0,22 / 0,87; với cách thứ ba, `routed` trượt điều kiện 3 ở cả hai seed | **sai** |
+| D. Thay dần 0, 10, 25, 50, 100% của P bằng nơ-ron ngẫu nhiên | RCI giảm dần: 0,56 → 0,36 → 0,18 → 0,01 → −0,11 và 0,60 → 0,52 → 0,34 → 0,05 → −0,05 | đúng |
+
+- **Lỗi định nghĩa (A).** RCI hỏi cả tập có *đủ* và *cần* cho từng kỹ năng không. Một tập chứa mạch riêng của mọi kỹ năng cũng đạt. Giấu một kỹ năng khi chọn tập chỉ chặn được một phần, vì kỹ năng đó vẫn có mặt khi model được huấn luyện.
+- **Lỗi thống kê (B).** Điều kiện 3 coi "chưa thấy hại" là "không hại": ít câu thì dễ đạt, nhiều câu thì mức chênh nhỏ cũng trượt.
+- **Lỗi đo (C).** Độ lớn của RCI phụ thuộc cách tắt nơ-ron, nên không so được giữa các nghiên cứu. Tuy vậy, trong phép thử này không cách tắt nào khiến `shared` hoặc `plain` bị nhận nhầm.
+- RCI vẫn dùng được cho một câu hỏi hẹp hơn: *một tập nơ-ron cho trước có gánh các kỹ năng, và tách khỏi kiến thức không*. Nó không trả lời được câu "các kỹ năng có dùng chung một lõi không". Kết quả ở mục 10 cũng nên đọc như vậy.
+
+**Hướng thay thế: dạy một bài hoàn toàn mới** (`check_rci.py E`). Khóa mọi trọng số MLP, chỉ dạy attention một bài thứ bảy, với 40 trong 100 cặp toán hạng, rồi thi trên 60 cặp chưa dạy. Trung bình ba cách chọn cặp, seed 0 / seed 1:
+
+| Bài mới dùng | Cùng phép | Khác phép |
+|---|---|---|
+| phép cũ | 1,00 / 0,99 | 0,01 / 0,02 |
+| phép lạ | 0,00 / 0,03 | 0,01 / 0,00 |
+| phép cũ, bỏ P | 0,00 / 0,00 | 0,00 / 0,01 |
+| phép cũ, bỏ ngẫu nhiên cùng cỡ | 1,00 / 1,00 | 0,02 / 0,02 |
+
+- Ở hàng "phép cũ", tôi mới chỉ thử bảng của `mix`. Từ đó README từng kết luận phép thử này tách được hai bộ. **Kết luận đó sai**, xem ngay dưới.
+- Dạy đủ 100 cặp thì phép thử vô dụng, vì attention tự học thuộc được cả bảng lạ.
+
+**Chạy lại với tiêu chí ghi trước, seed 2 và 3: phép thử trượt** (`check_rci.py F`, 10 model, bảng đầy đủ ở [PREREG_TCORE.md](PREREG_TCORE.md)). Lần này thử mọi bảng của mỗi bộ:
+
+| | Cần | Seed 2 / seed 3 | |
+|---|---|---|---|
+| Cùng phép: bảng cũ | ≥ 0,80 | 1,00 / 1,00 | đạt |
+| Cùng phép: bảng lạ | ≤ 0,20 | 0,05 / 0,00 | đạt |
+| Khác phép: bảng cao nhất trong sáu bảng | ≤ 0,20 | 0,98 / 0,98 | **trượt** |
+| Nửa chung nửa riêng: bảng chung trừ bảng riêng cao nhất | ≥ 0,50 | +0,20 / −0,44 | **trượt** |
+| Cùng phép: bỏ K / bỏ ngẫu nhiên | ≤ 0,20 / ≥ 0,80 | 0,00 / 1,00 và 0,00 / 0,99 | đạt |
+
+- Bài mới mượn được cả bảng riêng của một bài (`pick`). Thử lại đủ sáu bảng ở seed 0 và 1 cũng vậy: seed 0 mượn được một bảng, seed 1 mượn được bốn. Phép thử cho biết trong MLP có sẵn phép tính đó hay không, chứ không cho biết các bài cũ có dùng chung nó hay không.
+- Theo tiêu chí, khi đối chứng âm trượt thì không đọc kết quả của model huấn luyện bình thường. Câu hỏi "transformer có tự tạo ra phép tính dùng chung không" vẫn chưa có câu trả lời.
+- RCI lại gọi "khác phép" là lõi ở cả hai seed (0,93 / 0,92, đủ ba điều kiện).
+
+**Phép thử "sửa một bài, xem bài khác có đổi theo"** (`check_rci.py G`). Khóa mọi thứ trừ MLP, dạy một bài trả lời theo bảng lạ, rồi hỏi các bài kia. Điểm của một cặp là số nhỏ hơn trong hai chiều sửa; từ 0,50 là dùng chung. Tiêu chí ghi trước, 10 model ở seed 4 và 5:
+
+| Kiểm tra phép thử | Cần | Seed 4 / seed 5 | |
+|---|---|---|---|
+| Chắc chắn chung: sửa `pick`, hỏi bài mới đã mượn bảng `pick` | ≥ 0,80 | 0,87 / 0,94 | đạt |
+| Sửa bài khác, hỏi bài mới | ≤ 0,20 | 0,04 / 0,02 | đạt |
+| Mỗi bài một bảng: cặp cao nhất | ≤ 0,20 | 0,07 / 0,02 | đạt |
+| Khớp với kiểm tra độc lập (chỉ giữ nhóm nơ-ron của một bài) | ≥ 90% | 100% / 98% | đạt |
+
+- **Phép thử đạt.** Nó tách được "dùng chung" khỏi "chỉ cùng nằm trong một vùng", điều mà RCI không làm được.
+- **Model huấn luyện bình thường: phép thử này cho kết quả "dùng chung một phần".** *Mục 13 cho kết quả khác trên chính các model này: cả sáu bài dùng chung.* Ở seed 4 và 5 chưa kết luận được vì thiếu một đối chứng (bài mới không mượn được bảng `pick` ở seed 5). Sau khi sửa đối chứng, chạy lại 4 model ở seed 6 và 7, tiêu chí ghi trước:
+
+| Kiểm tra | Cần | Seed 6 / seed 7 | |
+|---|---|---|---|
+| Mỗi bài một bảng: sửa bài cho mượn bảng, hỏi bài mới | ≥ 0,80 | 0,98 / 0,99 | đạt |
+| Mỗi bài một bảng: sửa bài khác, hỏi bài mới | ≤ 0,20 | 0,02 / 0,07 | đạt |
+| Mỗi bài một bảng: cặp cao nhất | ≤ 0,20 | 0,07 / 0,02 | đạt |
+| Sáu bài chung bảng: nhóm lớn nhất | – | `look`, `back`, `both` / như seed 6 | "nhiều bản" |
+| Nhóm lớn nhất là `look`, `back`, `mix`, `both` như ở seed 4, 5 | cả hai seed | không | **trượt** |
+
+- `look`, `back`, `both` dùng chung ở cả bốn seed (từ 0,91). `mix` dao động: từ 0,82 ở seed 4 và 5, nhưng 0,38–0,48 ở seed 6 và 7. `pick` luôn đứng ngoài.
+- Khi chỉ ba bài cùng bảng (seed 4 và 5), `look` và `mix` dùng chung (0,69 / 0,52), còn cặp khác bảng không quá 0,11.
+- Cấp cho mỗi bài một nhóm nơ-ron riêng (`split`) không bảo đảm chúng tách nhau: khi cùng bảng, các nhóm vẫn ghép lại thành hai cụm dùng chung. Ở `split` cũ, với sáu dạng bài khác nhau, các nhóm gần như tách thật.
+- Giới hạn: điểm thấp không chứng minh là tách riêng; "phép tính" là một bảng học thuộc; phép thử không trả lời việc tách khỏi kiến thức.
+
 **Chạy** (GPU, lần lượt từng model):
 
 ```bash
-.venv/Scripts/python.exe -m pytest -q tests/test_tcore.py                                 # kiểm tra trên CPU, model tí hon, khoảng 30 giây
+.venv/Scripts/python.exe -m pytest -q tests/test_tcore.py tests/test_shortcuts.py tests/test_calc.py tests/test_check_rci.py   # kiểm tra trên CPU, model tí hon, khoảng 1–2 phút
 .venv/Scripts/python.exe run_tcore.py all routed,shared,split,plain 0 1                   # chạy thử, không dùng để kết luận
+.venv/Scripts/python.exe run_tcore.py overlap routed,shared,split,plain 0 1               # các kỹ năng có dùng chung nơ-ron không
+.venv/Scripts/python.exe run_tcore.py all routed 0 --suite same --lookup 0.2                # bộ "cùng phép"; đổi same thành diff cho "khác phép"
+.venv/Scripts/python.exe check_rci.py A                                                   # soát RCI, phần A đến D
+.venv/Scripts/python.exe check_rci.py E --models routed-same-l0.2_0                      # dạy bài mới, chỉ bảng của mix
+.venv/Scripts/python.exe check_rci.py F --models routed-same-l0.2_2                      # dạy bài mới, đủ mọi bảng
+.venv/Scripts/python.exe check_rci.py G --models plain-same-l0.2_4                       # sửa một bài, xem bài khác có đổi theo
+.venv/Scripts/python.exe check_rci.py F --sizes --models routed-same-l0.2_2              # phép tính dùng lại được chiếm bao nhiêu nơ-ron; tiêu chí ở PREREG_TCORE.md, chưa chạy
 .venv/Scripts/python.exe run_tcore.py show --first 0
 .venv/Scripts/python.exe run_tcore.py all routed,shared,split,plain 10 11 12 13 14 15 16 17 18 19
 .venv/Scripts/python.exe run_tcore.py show                                                # bảng: results/tcore/tables.txt
 ```
 
-Model lưu ở `models/tcore/`, kết quả ở `results/tcore/`. Model hoặc kết quả đã có thì không chạy lại, nên dừng giữa chừng rồi chạy tiếp được. Thời gian chưa đo; lần chạy thử sẽ cho biết.
+Model lưu ở `models/tcore/`, kết quả ở `results/tcore/`. Model hoặc kết quả đã có thì không chạy lại, nên dừng giữa chừng rồi chạy tiếp được. Trên RTX 5060 Ti, mỗi model mất 14–29 phút huấn luyện và 3–4 phút đo; 40 model của lượt chính thức ước tính khoảng 15 giờ.
+
+## 12. Nháp "sửa một bài" trên Granite: chưa dùng được
+
+Ngày 2026-12-27. Model: Granite 3.1 dense 2B instruct. Đây là bản nháp, không có tiêu chí ghi trước. Bảng số và các lần sửa: cuối [PREREG_TCORE.md](PREREG_TCORE.md).
+
+Dạy một bảng đáp án lạ cho một phép tính ở một cách hỏi, chỉ đổi MLP, rồi xem các cách hỏi khác có đổi theo không.
+
+- **Các cách hỏi khác có đổi theo, nhưng điều đó chưa chứng minh gì.** Sửa "3 + 4" thì "three plus four", bài kể chuyện và code theo bảng lạ 0,88–1,00.
+- **Phép sửa lan sang mọi phép tính không được neo.** Neo phép nhân thì phép trừ đổi theo tới 0,93. Neo phép trừ thì phép nhân đổi theo 0,89–0,97. Không neo gì thì cả câu hỏi thủ đô cũng hỏng.
+- **Đọc được một điều nhỏ:** neo một phép tính ở một cách hỏi thì nó hầu như không theo bảng lạ ở các cách hỏi khác (≤ 0,14). Granite nhận ra phép tính không phụ thuộc cách hỏi. Điều này chưa cho biết phép tính có được *thực hiện* ở cùng một chỗ không.
+
+**Chạy lại:** `edit_granite.py edit --name pilot1` (khoảng 7 phút), rồi `edit_granite.py edit --kept sub --only add.sym add.words mul.sym mul.words --name pilot2_kept_sub`, và `edit_granite.py edit --only add.sym mul.sym --zib add --name pilot1_zib_add` (tương tự với `mul`). Kết quả: `results/edit_granite/`.
+
+## 13. Nháp "thay tín hiệu" trên model nhỏ: cả sáu bài dùng chung một phép tính
+
+Ngày 2026-12-27. Đây là bản nháp, không có tiêu chí ghi trước; cách chọn nơ-ron được chỉnh trên một phần chính các model này. Chi tiết: cuối [PREREG_TCORE.md](PREREG_TCORE.md).
+
+Không sửa trọng số. Với mỗi bài, lấy 10% nơ-ron MLP tham gia nhiều nhất vào việc *ghép hai số* ở token cuối, rồi hỏi hai điều trên từng cặp bài:
+
+- **Đổi theo:** thay tín hiệu của các nơ-ron đó bằng tín hiệu từ câu của bài khác, hỏi về cặp số khác. Bài đích có trả lời theo cặp số được mượn không? (1 = như khi mượn từ chính nó)
+- **Giống mã:** các nơ-ron đó có hoạt động ở *cùng những cặp số* trong hai bài không? (tương quan, 1 = y hệt)
+
+Phải cao ở cả hai mới gọi là dùng chung: hai bài khác bảng vẫn có thể dùng lại cùng nơ-ron với hai mã khác nhau.
+
+| Cặp bài | Số cặp | Giống mã | Đổi theo |
+|---|---|---|---|
+| *Biết trước là chung:* bài mới mượn bảng khi MLP bị khóa, với bài cho mượn | 4 | 0,92–0,98 | 0,90–0,98 |
+| *Biết trước là chung:* `split`, cùng cụm | 18 | 0,91–0,99 | 0,82–1,00 |
+| *Biết trước là riêng, dù cùng bảng:* `split`, khác cụm | 27 | 0,06–0,27 | 0,11–0,34 |
+| *Không thể chung:* huấn luyện thường, khác bảng | 84 | −0,01–0,48 | 0,04–0,22 |
+| Huấn luyện thường, ba bài cùng bảng | 6 | 0,84–0,97 | 0,96–1,00 |
+| **Huấn luyện thường, sáu bài cùng bảng (seed 4–7)** | 60 | **0,77–1,00** | **0,85–1,00** |
+
+- **Cả sáu bài dùng chung phép tính ở cả bốn seed**, kể cả `pick` và `place` mà mục 11 xếp ra ngoài. `pick` giống ít nhất (0,77–0,93).
+- **Vì sao mục 11 ra khác.** *Đã kiểm tra ở mục 14: đúng là đường vòng.* Giải thích hợp lý nhất là phép sửa đi đường vòng: 300 bước huấn luyện có thể đổi đáp án của một bài mà không đụng vào phép tính chung. Mục 12 cho thấy điều tương tự trên Granite.
+- **Giới hạn.** "Giống mã" là tương quan, không phải nhân quả. "Phép tính" vẫn là một bảng học thuộc. Phần chung này có tách khỏi kiến thức không: xem mục 14.
+
+**Chạy lại** (khoảng 4 giây mỗi model): `swap.py`, đối chứng bài mới: `swap.py --lend --models plain-diff-l0.2_4`. Kết quả: `results/tcore/swap/`. Test: `tests/test_swap.py`.
+
+## 14. Xác nhận trên seed mới và trên model thật
+
+Ngày 2026-12-27 và 28. Tiêu chí ghi trước, mọi lần sửa và mọi chỗ trượt: cuối [PREREG_TCORE.md](PREREG_TCORE.md).
+
+**Trả lời ngắn**
+
+| Câu hỏi | Model nhỏ | Model thật |
+|---|---|---|
+| Các bài cùng một phép tính có dùng chung nơ-ron và mã không? | Có, 15/15 cặp ở cả 4 seed mới | Cộng: có ở OLMo-2 và Granite, "không rõ" ở Qwen. Nhân: không rõ hoặc không |
+| Các phép tính *khác nhau* có dùng chung một mã không? | Không | Không (cộng với nhân: giống mã ≤ 0,04 ở cả ba model) |
+| Phần tính toán có tách khỏi kiến thức không? | Có, hai chiều, cả 4 seed | Chưa xác nhận được |
+| Có lõi chung cho mọi kiểu suy luận không? | Không đo | Chưa thấy; phép đo này cũng chưa loại trừ được |
+
+**Hai câu "có" ở cột model nhỏ chưa phải kết luận chính thức.** Theo luật ghi trước, chúng chỉ được đọc khi các đối chứng đạt. Ở seed 8, 9 và 21 đối chứng "cùng bảng nhưng riêng" trượt; ở seed 20 một đối chứng khác trên cùng loại model trượt. Chỗ trượt luôn là bài `mix` của `split-same`, bài trải trên nhiều nhóm nơ-ron nên kiểm tra độc lập không chấm rõ được.
+
+### Model nhỏ: tách khỏi kiến thức
+
+"Đổi" một nhóm nơ-ron là cho nó nhận giá trị từ một câu khác *cùng loại*. Loại câu nào không dùng nhóm đó thì không mất gì. Mỗi nhóm là 10% nơ-ron, đo ở token cuối, khoảng qua bốn seed 8, 9, 20, 21:
+
+| Phần câu đúng bị mất | Đổi nhóm *ghép hai số* | Đổi nhóm *kiến thức* |
+|---|---|---|
+| Sáu bài, huấn luyện thường | 0,79–0,89 | 0,01–0,11 |
+| Kiến thức, huấn luyện thường | **0,02–0,06** | 0,38–0,48 |
+| Kiến thức, khi bị ép học chung vùng với kỹ năng (`shared-same`) | **0,43–0,54** | 0,95–0,96 |
+
+- Dòng cuối là đối chứng: khi kiến thức thật sự nằm chung chỗ, phép đo báo được là không tách.
+- **Phép "sửa một bài" ở mục 11 đúng là đã đi đường vòng.** Nếu chỉ cho đổi trọng số *đầu ra* của nhóm, thì bảng lạ dạy cho `look` lan sang cả năm bài kia (0,44–1,03 lần mức của `look`), còn giữa các bài khác bảng không quá 0,07.
+- `pick` chung kém trọn vẹn nhất: sửa `pick` chỉ lan ngược 0,11–0,58.
+
+### Model thật
+
+Bài: cộng và nhân hai chữ số 2–9, mỗi phép bốn cách hỏi (ký hiệu, chữ, kể chuyện, code). Nhóm nơ-ron chỉ là 0,3% của MLP, đo ở token ngay trước đáp án. OLMo-2 dùng để chỉnh cách đo. Granite và Qwen là lượt xác nhận, mỗi model chạy một lần.
+
+| | OLMo-2 1B (nháp) | Granite 2B (xác nhận) | Qwen3.5 0.8B (xác nhận) |
+|---|---|---|---|
+| Bốn cách hỏi phép cộng: giống mã | 0,76–0,87 | 0,71–0,91 | 0,69–0,85 |
+| Bốn cách hỏi phép nhân: giống mã | 0,58–0,75 | 0,21–0,57 | 0,41–0,54 |
+| Cộng với nhân: giống mã, cao nhất | 0,01 | 0,03 | 0,04 |
+| Mức loại nơ-ron của kiến thức số | 0,1% | 0,1% | 0,5% |
+| Đổi nhóm tính toán: cộng mất | 0,90–0,96 | 0,80–0,84 | **0,07–0,38** |
+| … trừ mất (không dùng để chọn nhóm) | 0,89 | 0,84–0,88 | 0,02–0,80 |
+| … kiến thức có đáp án là số | 0,04 | **0,23** (cận trên 0,30, cần ≤ 0,20) | 0,07 |
+| … thủ đô | 0,04 | 0,02 | 0,01 |
+| Tách khỏi kiến thức, theo tiêu chí | (nháp) đạt | **trượt** | **trượt** |
+
+- **Kiến thức có đáp án là số là chỗ khó nhất.** Không loại trừ gì thì câu như "nhện có mấy chân" mất 0,44 ở OLMo-2 và 0,89 ở Granite, trong khi thủ đô gần như không mất. Một nhóm "chỉ hại số học" rất dễ là nhóm "viết ra con số".
+- **Loại mạnh hơn thì tách được, nhưng đây là khám phá sau khi xem kết quả.** Loại 0,5% nơ-ron của kiến thức số: kiến thức số mất 0,04 ở cả OLMo-2 và Granite, cộng vẫn mất 0,89–0,94 và 0,64–0,75, trừ 0,87–0,89 và 0,80–0,86.
+- **Phép nhân tụt nhiều hơn phép cộng** khi loại như vậy (0,67–0,75 và 0,36–0,44). Điều này hợp với ý bảng cửu chương gần kiến thức học thuộc hơn; đây là gợi ý, chưa phải kết luận.
+- **Granite có đường khác tới đáp án.** Giữ nhóm ở giá trị trung bình chỉ làm cộng và nhân mất 0,29. Nhóm này lái được đáp án, nhưng không phải nơi duy nhất có đáp án.
+- **Ở Qwen phép đo không phù hợp.** Đổi *toàn bộ* MLP ở token cuối cũng chỉ làm phép cộng mất 0,59–0,68, nên có vẻ một phần đáp án đến từ chỗ khác.
+- **Suy luận không phải số học** (thứ tự, luật, loại trừ, tra cứu, hai bước, hộp, đưa đồ; Granite đúng 0,95–1,00): đổi nhóm tính toán thì không bài nào mất quá 0,02. Nhưng sáu trong bảy bài gần như không cần MLP ở token cuối, nên một lõi chung nằm trong attention hoặc ở token khác vẫn chưa bị loại trừ.
+
+### Bước tiếp theo, nếu làm tiếp
+
+Hai việc dưới đây đã làm trên Granite, xem mục 15.
+
+1. Một mẫu đối chứng nơi ranh giới chung/riêng được cài sẵn, thay cho `split-same`.
+2. Trên model thật, đo ở mọi token chứ không chỉ token cuối. Thiếu bước này thì không trả lời được câu "lõi cho mọi suy luận".
+
+**Chạy lại:**
+
+```bash
+.venv/Scripts/python.exe confirm.py run plain-same-l0.2_20     # khoảng 1–2 phút mỗi model, plain-diff 7–12 phút
+.venv/Scripts/python.exe confirm.py read 8 9 20 21             # đọc theo tiêu chí
+.venv/Scripts/python.exe swap_real.py granite --name confirm   # 3–6 phút; qwen lâu hơn, thêm --drop .005
+.venv/Scripts/python.exe swap_real.py read granite_confirm qwen_confirm
+.venv/Scripts/python.exe swap_real.py granite --what sweep --name sweep
+```
+
+Kết quả: `results/tcore/confirm/`, `results/swap_real/`. Test: `tests/test_confirm.py`, `tests/test_swap_real.py`. Lượt `granite_confirm` chạy trước khi sửa phần mở đầu cho câu có đáp án là chữ, nên chạy lại sẽ ra số khác ở các bài suy luận và thủ đô; cộng, trừ, nhân không đổi.
+
+## 15. Đo ở mọi token trên Granite: chưa trả lời được, nhưng biết vì sao
+
+Ngày 2026-12-28. Model: Granite 3.1 2B instruct. Tiêu chí ghi trước, số đầy đủ và mọi chỗ trượt: [PREREG_EVERYWHERE.md](PREREG_EVERYWHERE.md).
+
+**Kết luận**
+
+1. **Câu hỏi chính không được đọc.** Theo luật ghi trước, phải đạt cả bốn đối chứng; hai cái trượt.
+2. **Phép đo phân biệt được chung với riêng trên bảng tính cài sẵn**, khi đọc theo bài kém nhất: 0,89 và 0,77 (chung) so với 0,54 và 0,37 (riêng). Seed 2 yếu, vì ba trong tám cách hỏi cài sẵn học chưa đủ và bị bỏ.
+3. **Trên bài suy luận thật, phép đo hết tác dụng.** Để tránh nhầm nơ-ron đọc đề với lõi, nó loại mọi đơn vị mà bài tra cứu ghép cặp cũng dùng. Ở `order`, `hop`, `box`, `give`, làm vậy là loại gần hết.
+4. **Gợi ý, chưa phải kết luận:** với bốn bài này, model dùng gần như cùng những đầu attention cho việc suy ra và việc tra cứu. Chỉ `rule` (luật "và") và `elim` (phủ định) có phần đáng kể nằm ngoài đó. Hai bài này lại không dùng chung phần đó với cả nhóm bài.
+
+**Cách đo.** Mỗi câu có hai dữ kiện, tạo thành bốn ô. Với mỗi nơ-ron hoặc đầu attention, bỏ đi phần hoạt động không bằng tổng tác động của từng dữ kiện, ở mọi token. Đơn vị chỉ đọc đề thì không mất gì; đơn vị ghép hai dữ kiện để ra kết luận thì hỏng.
+
+**Bài học về phép đo.** Cách tự nhiên nhất, chuyển tín hiệu từ câu này sang câu kia ở mọi token, gọi bốn bảng *chắc chắn riêng* là chung (0,88–0,98), vì đổi nơ-ron đọc đề cũng là đổi đề. Phép đo ở mục 13 và 14 dùng cách chuyển tín hiệu, nhưng tránh được một phần: chúng chỉ chọn nơ-ron mang phần *ghép hai số*.
+
+**Chẩn đoán (khám phá, một seed).** Tác hại khi bỏ một nhóm 300 đơn vị; 1 = hỏng hoàn toàn:
+
+| Nhóm được chọn bằng | `order`, `hop`, `box`, `give` | `rule`, `elim` |
+|---|---|---|
+| Chính bài suy luận đó | 1,01–1,04 | 0,99–1,01 |
+| Bài tra cứu ghép cặp | **1,01–1,04** | 0,96–1,00 |
+| Chính bài đó, loại đơn vị tra cứu | **0,01–0,04** | 0,86–0,97 |
+
+Khi không loại gì, nhóm do năm bài khác chọn làm hỏng bài bị giấu 0,79–0,93 (ngẫu nhiên 0,19–0,61), nhưng cũng làm hỏng bài tra cứu 0,75–0,88. Vậy nó không riêng cho suy luận. Tác hại đến từ khoảng 120 trong 1.280 đầu attention, không phải từ nơ-ron.
+
+**Giới hạn**
+- Bốn bài kia có thể quá gần với tra cứu: đáp án luôn có sẵn trong đề, chỉ cần hai bước.
+- Một đầu attention được tính là một đơn vị. Hai bài có thể dùng cùng một đầu cho hai việc khác nhau, và phép đo này không thấy được.
+- Bài tra cứu cũng có cấu trúc hai dữ kiện (câu hỏi và nội dung), nên một phần trùng nhau có thể do cách thiết kế.
+- Bảng cài sẵn chỉ nằm trong MLP, nên chưa kiểm tra được khả năng tìm lõi trong attention.
+
+**Bước tiếp theo, nếu làm tiếp:** (1) dùng bài mà tra cứu không đủ: nhiều bước hơn, đáp án không có sẵn trong đề; (2) so *hướng* tín hiệu bên trong từng đầu attention thay vì cả đầu; (3) thêm tiêu chí "nhóm của chính bài phải gây hại ít nhất 0,5" trước khi tính tỉ lệ. Chưa có lý do từ kết quả này để chuyển lên model 35B: chỗ tắc là bài thi và đơn vị đo, không phải năng lực model (Granite đúng 0,89–1,00 ở cả sáu bài).
+
+> **Ghi thêm (mục 16):** câu trên chỉ đúng cho sáu bài hai bước ở mục này. Với bài suy luận nhiều bước thật, năng lực của Granite 2B *là* chỗ tắc.
+
+**Chạy lại** (khoảng 15–18 phút mỗi seed, cần 9 GB VRAM):
+
+```bash
+.venv/Scripts/python.exe everywhere.py plant --seed 2
+.venv/Scripts/python.exe everywhere.py score --seed 2 --group planted look real
+.venv/Scripts/python.exe everywhere.py run --seed 2
+.venv/Scripts/python.exe everywhere.py read --seeds 2 3        # đọc theo tiêu chí
+.venv/Scripts/python.exe everywhere_diagnose.py own            # chẩn đoán, seed 3; rồi: common
+```
+
+Kết quả: `results/everywhere/`. Test: `tests/test_everywhere.py`.
+
+## 16. Bài mà tra cứu không đủ: Granite 2B làm được mấy bước?
+
+Ngày 2026-12-28. Model chính: Granite 3.1 2B instruct. **Không có tiêu chí ghi trước, nên mọi số ở đây là khám phá.** Code: `harder.py`.
+
+**Kết luận**
+
+1. **Trả lời ngay thì nhiều nhất là một bước.** Từ hai bước trở lên, không bài nào đạt 0,60, và gần như không câu nào đúng cả bốn ô (nhiều nhất 0,08). Trong khi đó 7 trên 8 bài tra cứu song sinh đạt từ 0,95.
+2. **Vì vậy phép đo chính của `everywhere.py` không chạy được trên các bài này với model này:** nó cần những câu đúng cả bốn ô. Dùng lời giải viết ra thì đáp án nằm cuối một đoạn dài, và phép đo hiện tại chưa làm cho trường hợp đó.
+3. **Đúng 0,50 với câu "No." lặp lại là câu trả lời mặc định.** Nó cho biết model không giải được bài ở dạng này, không cho biết nó còn cách lời giải bao xa.
+4. **Cho viết ra thì khác nhiều, nhất là khi có một lời giải mẫu.** Giải được: cộng trừ dồn, chuỗi đèn hai bước. Được một phần: đếm người, ngày trong tuần, công tắc và kẻ nói dối ở hai bước. Không giải được: phương hướng, so nặng nhẹ.
+5. **Về cỡ model:** đây là kết quả đầu tiên ở repo này mà năng lực model thật sự là chỗ cản. Đó là lý do để thử một model lớn hơn **cùng họ** trước (Granite 3.1 8B). Nó chưa phải bằng chứng rằng model lớn hơn sẽ có một lõi chung. Một model 35B MoE khác cả kiến trúc lẫn cách huấn luyện, nên cũng không cho biết được cỡ model có phải nguyên nhân hay không.
+
+**Bài thi.** Tám bài, mỗi bài từ 1 đến 4 bước, đáp án không bao giờ viết sẵn trong đề. Như ở mục 15, mỗi câu có hai dữ kiện tạo thành bốn ô. Mỗi bài có một **bài song sinh tra cứu**: cùng kiểu văn bản và đáp án, nhưng đáp án viết sẵn trong đề. Bài song sinh sai thì lỗi nằm ở cách hỏi hoặc dạng đáp án, chưa phải ở suy luận.
+
+| Bài | Việc phải làm | Đoán mò |
+|---|---|---|
+| `turn` | xoay trái, phải, quay lại: đang nhìn hướng nào | 0,50 |
+| `switch` | nhiều người bật tắt hoặc chỉ nhìn công tắc: đèn còn bật không | 0,50 |
+| `order` | A nặng hơn B qua một chuỗi câu đã xáo trộn | 0,50 |
+| `linked` | đèn này luôn giống hoặc ngược đèn kia | 0,50 |
+| `liar` | người nói thật, người nói dối, người sau nói về người trước | 0,50 |
+| `sum` | cộng trừ dồn số đồ vật | 0,10 |
+| `day` | thứ mấy sau nhiều mốc trước sau | 0,14 |
+| `count` | người đi qua lại giữa bếp và vườn: còn mấy người trong vườn | 0,25 |
+
+`turn` ghi đoán mò 0,50 vì dễ thấy đáp án luôn nằm trên trục vuông góc với hướng ban đầu.
+
+### Trả lời ngay
+
+192 câu mỗi ô. "Tra cứu" là bài song sinh.
+
+| Bài | Tra cứu | 1 bước | 2 bước | 3 bước | 4 bước |
+|---|---|---|---|---|---|
+| `turn` | 0,95 | 0,27 | 0,29 | 0,35 | 0,17 |
+| `switch` | 1,00 | 0,53 | 0,47 | 0,45 | 0,54 |
+| `order` | **0,80** | 0,81 | 0,56 | 0,51 | 0,52 |
+| `linked` | 1,00 | 0,50 | 0,50 | 0,50 | 0,50 |
+| `liar` | 0,95 | 0,81 | 0,50 | 0,50 | 0,50 |
+| `sum` | 1,00 | 0,89 | 0,42 | 0,10 | 0,06 |
+| `day` | 1,00 | 0,73 | 0,15 | 0,11 | 0,15 |
+| `count` | 1,00 | 0,65 | 0,52 | 0,32 | 0,15 |
+
+### Ba cách hỏi, ở hai và bốn bước
+
+- **Ngay:** chỉ đáp án.
+- **Viết:** "nghĩ từng bước, mỗi bước một dòng".
+- **Có mẫu:** như "viết", nhưng trước câu hỏi có một lời giải mẫu ba bước của cùng loại bài, do code sinh từ chính dữ kiện của câu mẫu; mỗi dòng kết thúc bằng trạng thái sau bước đó. Mỗi câu thi có một câu mẫu riêng. Dạng mẫu được viết một lần, không thử nhiều bản để chọn.
+
+"Viết" và "có mẫu" dùng cùng 40 câu mỗi ô; "ngay" dùng 192 câu, gồm cả 40 câu đó. Trong ngoặc là khoảng tin cậy 95%. Mọi lượt viết đều ra được dòng đáp án. **Giải được** nghĩa là đạt từ 0,90 khi viết ra.
+
+| Bài | Bước | Ngay | Viết | Có mẫu | Đọc |
+|---|---|---|---|---|---|
+| `turn` | 2 | 0,29 (0,23–0,35) | 0,15 (0,05–0,28) | 0,25 (0,12–0,40) | không giải được |
+| | 4 | 0,17 (0,12–0,22) | 0,20 (0,08–0,35) | 0,30 (0,17–0,45) | không giải được |
+| `switch` | 2 | 0,47 (0,43–0,51) | 0,55 (0,40–0,70) | 0,88 (0,75–0,98) | một phần |
+| | 4 | 0,54 (0,51–0,57) | 0,62 (0,47–0,77) | 0,50 (0,35–0,65) | không giải được |
+| `order` | 2 | 0,56 (0,52–0,60) | 0,55 (0,40–0,70) | 0,53 (0,38–0,68) | không giải được |
+| | 4 | 0,52 (0,50–0,54) | 0,65 (0,50–0,80) | 0,60 (0,45–0,75) | không giải được |
+| `linked` | 2 | 0,50 | 0,93 (0,85–1,00) | 0,90 (0,80–0,98) | **giải được** |
+| | 4 | 0,50 | 0,62 (0,47–0,77) | 0,68 (0,52–0,82) | một phần |
+| `liar` | 2 | 0,50 | 0,57 (0,43–0,73) | 0,68 (0,52–0,80) | một phần, sát đoán mò |
+| | 4 | 0,50 | 0,47 (0,32–0,62) | 0,57 (0,43–0,73) | không giải được |
+| `sum` | 2 | 0,42 (0,32–0,52) | 0,97 (0,93–1,00) | 1,00 | **giải được** |
+| | 4 | 0,06 (0,02–0,10) | 0,95 (0,88–1,00) | 0,93 (0,82–1,00) | **giải được** |
+| `day` | 2 | 0,15 (0,09–0,21) | 0,65 (0,50–0,80) | 0,68 (0,52–0,82) | một phần |
+| | 4 | 0,15 (0,10–0,19) | 0,30 (0,15–0,45) | 0,50 (0,35–0,65) | một phần |
+| `count` | 2 | 0,52 (0,45–0,59) | 0,42 (0,28–0,57) | 0,85 (0,73–0,95) | một phần |
+| | 4 | 0,15 (0,09–0,21) | 0,17 (0,05–0,30) | 0,53 (0,38–0,68) | một phần |
+
+- **Một phần thất bại khi "viết" là do không biết trình bày.** Không có mẫu, model thường chỉ chép lại dữ kiện rồi đoán. Lời giải mẫu đưa `count` từ 0,42 lên 0,85 và `switch` hai bước từ 0,55 lên 0,88.
+- **Chép đáp án của câu mẫu không giúp được:** làm vậy đúng 0,35–0,55 ở bài có/không, và 0,10–0,40 ở các bài khác.
+
+### Sai ở đâu khi đã có mẫu
+
+Phân loại bằng tay dòng sai đầu tiên, khoảng 10 câu sai mỗi bài (5 ở hai bước, 5 ở bốn bước, hoặc bù nếu thiếu). Một người đọc, một lần.
+
+| Bài | Số câu xem | Một bước tính sai | Bỏ bước | Đọc sai kết quả cuối |
+|---|---|---|---|---|
+| `turn` | 10 | 8 | 2 | 0 |
+| `switch` | 10 | 7 | 0 | 3 |
+| `order` | 10 | 4 | 0 | 6 |
+| `linked` | 9 | 3 | 6 | 0 |
+| `liar` | 10 | 4 | 0 | 6 |
+| `day` | 10 | 10 | 0 | 0 |
+| `count` | 10 | 7 | 3 | 0 |
+
+- **`turn`:** trên tất cả các dòng model viết, "rẽ trái" được làm đúng 27 trên 66 lần, và 35 lần thành rẽ phải. "Rẽ phải" đúng 45 trên 68. "Quay lại" đúng 19 trên 79, phần lớn còn lại không ghi hướng mới.
+- **`order` và `liar`:** hơn nửa số câu xem là các bước đúng nhưng câu chốt sai. Ở `order`, model viết ra chuỗi có A đứng trên B rồi vẫn trả lời "no".
+- **`day`:** lệch một ngày khi cộng trừ thứ.
+- **`sum`** chỉ sai 3 câu, cả ba bỏ bước thứ tư. Câu mẫu có ba bước, nên có thể mẫu đã làm model dừng sớm.
+
+### Model nhỏ hơn, trả lời ngay
+
+Số ghi theo thứ tự: tra cứu / 1 / 2 / 3 / 4 bước.
+
+| Bài | Qwen3.5 0.8B | OLMo-2 1B |
+|---|---|---|
+| `turn` | 0,65 / 0,39 / 0,07 / 0,06 / 0,02 | 0,77 / 0,22 / 0,17 / 0,15 / 0,08 |
+| `switch` | 0,57 / 0,43 / 0,47 / 0,43 / 0,55 | 0,54 / 0,54 / 0,49 / 0,51 / 0,49 |
+| `order` | 0,65 / 0,68 / 0,57 / 0,53 / 0,52 | 0,49 / 0,51 / 0,51 / 0,52 / 0,50 |
+| `linked` | 0,54 / 0,71 / 0,58 / 0,56 / 0,46 | 0,73 / 0,58 / 0,54 / 0,49 / 0,51 |
+| `liar` | 0,97 / 0,73 / 0,51 / 0,50 / 0,50 | 0,79 / 0,75 / 0,56 / 0,47 / 0,48 |
+| `sum` | 0,13 / 0,97 / 0,62 / 0,02 / 0,03 | 0,98 / 0,85 / 0,35 / 0,08 / 0,02 |
+| `day` | 1,00 / 0,31 / 0,07 / 0,04 / 0,01 | 0,98 / 0,30 / 0,06 / 0,10 / 0,07 |
+| `count` | 0,55 / 0,47 / 0,51 / 0,35 / 0,31 | 0,90 / 0,18 / 0,37 / 0,20 / 0,11 |
+
+**Đây không phải so sánh sạch:** cách hỏi được chọn theo Granite, và nhiều bài tra cứu của hai model này còn dưới 0,9.
+
+### Giới hạn
+
+- **Cách hỏi đã được dò qua nhiều bản,** chỉ trên bài tra cứu. Ví dụ: "Is A heavier than B?" lần nào cũng ra "No.", còn "Does A weigh more than B?" thì không. Câu hỏi của bài suy luận đổi theo.
+- **`order` không phải bài thử sạch:** bài tra cứu của nó chỉ đạt 0,80. Riêng việc đổi câu hỏi đã đưa `order` một bước từ 0,51 lên 0,81.
+- **`linked` một bước tụt từ 0,81 xuống 0,50** khi đổi câu nối để bỏ một **dấu hiệu bề mặt** (cách đoán đáp án mà không cần suy luận). Ở đây không tách được cách diễn đạt với năng lực.
+- **Bài tra cứu của `liar` có bố cục khác bài suy luận** (một câu nói thay vì nhiều câu). Đồ vật cũng đổi từ cửa mở/đóng sang đèn bật/tắt.
+- **`sum` và `count` đoán được một phần từ dấu hiệu bề mặt.** Một bộ phân loại tuyến tính chỉ nhìn từ, cặp từ và vị trí đạt 0,52 / 0,40 / 0,29 / 0,30 ở `sum` (đáp án hay gặp nhất: 0,17 / 0,21 / 0,20 / 0,27) và 0,68 / 0,63 / 0,59 / 0,51 ở `count` (0,37 / 0,37 / 0,38 / 0,33), từ 1 đến 4 bước. Sáu bài còn lại không vượt quá 0,10.
+- **`turn` có thể đang thử hiểu biết về phương hướng hơn là số bước:** trái và phải trông như bị đổi chỗ.
+- `linked` và `switch` giải được bằng cách đếm chẵn lẻ, không cần lần theo chuỗi.
+- Phần "viết" và "có mẫu" chỉ có 40 câu mỗi ô và chỉ đo trên Granite.
+
+### Chạy lại
+
+Vài phút mỗi lệnh; cần khoảng 8–11 GB VRAM.
+
+```bash
+.venv/Scripts/python.exe harder.py cheat                   # không cần GPU, khoảng 4 phút
+.venv/Scripts/python.exe harder.py direct --model granite  # rồi qwen, olmo
+.venv/Scripts/python.exe harder.py think --model granite
+.venv/Scripts/python.exe harder.py shown --model granite
+.venv/Scripts/python.exe harder.py table
+```
+
+Kết quả: `results/harder/`. Test: `tests/test_harder.py`, giải lại từng câu và từng lời giải mẫu từ chính văn bản.
 
 ## Code
 
@@ -571,7 +985,10 @@ Model lưu ở `models/tcore/`, kết quả ở `results/tcore/`. Model hoặc k
 | `run_rci*.py`, `analyze_rci*.py`, `compare_rci.py` | Chạy và lập bảng mục 10 | Viết mới |
 | `analyze.py`, `audit_original.py` | Bảng, biểu đồ, kiểm tra log gốc | Viết mới |
 | `run_rci_toy.py`, `run_rci_route.py` | Mạng nhỏ biết trước đáp án (mục 10) | Viết mới |
-| `tcore/`, `run_tcore.py` | Transformer nhỏ có lõi cài sẵn (mục 11) | Viết mới |
+| `tcore/`, `run_tcore.py`, `check_rci.py` | Transformer nhỏ có lõi cài sẵn; soát thiết kế RCI (mục 11) | Viết mới |
+| `edit_granite.py`, `swap.py`, `confirm.py`, `swap_real.py` | Sửa một bài trên Granite (mục 12); thay tín hiệu trên model nhỏ và model thật (mục 13, 14) | Viết mới |
+| `everywhere.py`, `everywhere_diagnose.py` | Đo ở mọi token, có bảng tính cài sẵn làm đối chứng; chẩn đoán (mục 15) | Viết mới |
+| `harder.py` | Bài suy luận nhiều bước mà tra cứu không đủ; trả lời ngay, viết lời giải, có lời giải mẫu (mục 16) | Viết mới |
 
 Test so phần chọn nơ-ron và phần giải với hàm gốc. Code gốc không bị sửa. Repo này được tách khỏi Cale_Experimentation ngày 2026-12-25; test và `audit_original.py` tìm code gốc trong thư mục `Cale_Experimentation` cạnh repo này, hoặc ở đường dẫn trong biến `CALE_REPO`.
 

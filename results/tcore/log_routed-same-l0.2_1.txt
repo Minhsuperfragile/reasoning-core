@@ -1,0 +1,28 @@
+routed-same-l0.2 seed 1 step 1000 loss 0.317 acc [1.0, 0.305, 1.0, 1.0, 1.0, 0.996, 1.0] 213s
+routed-same-l0.2 seed 1 step 2000 loss 0.263 acc [1.0, 0.281, 1.0, 1.0, 1.0, 0.996, 1.0] 423s
+routed-same-l0.2 seed 1 step 3000 loss 0.005 acc [1.0, 0.984, 1.0, 1.0, 1.0, 1.0, 1.0] 634s
+routed-same-l0.2 seed 1 step 4000 loss 0.003 acc [1.0, 0.996, 1.0, 1.0, 1.0, 0.996, 1.0] 846s
+routed-same-l0.2_1 planted hidden look 14s
+routed-same-l0.2_1 planted hidden back 27s
+routed-same-l0.2_1 planted hidden mix 40s
+routed-same-l0.2_1 planted hidden both 53s
+routed-same-l0.2_1 planted hidden place 66s
+routed-same-l0.2_1 planted hidden pick 79s
+routed-same-l0.2_1 kappa hidden look 113s
+routed-same-l0.2_1 kappa hidden back 147s
+routed-same-l0.2_1 kappa hidden mix 181s
+routed-same-l0.2_1 kappa hidden both 216s
+routed-same-l0.2_1 kappa hidden place 250s
+routed-same-l0.2_1 kappa hidden pick 284s
+routed-same-l0.2_1 energy hidden look 312s
+routed-same-l0.2_1 energy hidden back 340s
+routed-same-l0.2_1 energy hidden mix 368s
+routed-same-l0.2_1 energy hidden both 397s
+routed-same-l0.2_1 energy hidden place 425s
+routed-same-l0.2_1 energy hidden pick 453s
+routed-same-l0.2_1 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.998, 1.0] | planted|P RCI +0.99 [True, True, True] | kappa|0.5 RCI +0.85 [True, True, False] | kappa|0.25 RCI +0.97 [True, True, True] | energy|0.5 RCI +0.86 [True, True, False] | energy|0.25 RCI +0.99 [True, True, True]
+routed-same-l0.2_1 overlap done 53s
+{'model': 'routed-same-l0.2_1', 'arm': 'old', 'untaught': [0.995, 0.988, 0.997], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_1', 'arm': 'new', 'untaught': [0.021, 0.048, 0.029], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_1', 'arm': 'old without P', 'untaught': [0.0, 0.0, 0.0], 'taught': [0.998, 1.0, 1.0]}
+{'model': 'routed-same-l0.2_1', 'arm': 'old without random', 'untaught': [1.0, 0.995, 0.996], 'taught': [1.0, 1.0, 1.0]}

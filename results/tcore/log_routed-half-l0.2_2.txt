@@ -1,0 +1,22 @@
+routed-half-l0.2 seed 2 step 1000 loss 0.291 acc [1.0, 0.277, 1.0, 1.0, 1.0, 1.0, 1.0] 177s
+routed-half-l0.2 seed 2 step 2000 loss 0.033 acc [1.0, 1.0, 1.0, 0.996, 1.0, 1.0, 1.0] 355s
+routed-half-l0.2 seed 2 step 3000 loss 0.003 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.996, 1.0] 532s
+routed-half-l0.2_2 planted hidden look 12s
+routed-half-l0.2_2 planted hidden back 23s
+routed-half-l0.2_2 planted hidden mix 33s
+routed-half-l0.2_2 planted hidden both 44s
+routed-half-l0.2_2 planted hidden place 55s
+routed-half-l0.2_2 planted hidden pick 65s
+routed-half-l0.2_2 kappa hidden look 93s
+routed-half-l0.2_2 kappa hidden back 121s
+routed-half-l0.2_2 kappa hidden mix 149s
+routed-half-l0.2_2 kappa hidden both 177s
+routed-half-l0.2_2 kappa hidden place 206s
+routed-half-l0.2_2 kappa hidden pick 233s
+routed-half-l0.2_2 energy hidden look 257s
+routed-half-l0.2_2 energy hidden back 278s
+routed-half-l0.2_2 energy hidden mix 290s
+routed-half-l0.2_2 energy hidden both 301s
+routed-half-l0.2_2 energy hidden place 313s
+routed-half-l0.2_2 energy hidden pick 324s
+routed-half-l0.2_2 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.998, 1.0] | planted|P RCI +0.92 [True, True, True] | kappa|0.5 RCI +0.90 [True, True, True] | kappa|0.25 RCI +0.91 [True, True, True] | energy|0.5 RCI +0.91 [True, True, False] | energy|0.25 RCI +0.92 [True, True, True]

@@ -1,0 +1,28 @@
+routed seed 0 step 1000 loss 1.265 acc [0.266, 0.27, 0.254, 0.258, 0.719, 0.902, 0.992] 93s
+routed seed 0 step 2000 loss 0.900 acc [0.414, 0.562, 0.422, 0.547, 0.922, 0.98, 1.0] 183s
+routed seed 0 step 3000 loss 0.473 acc [0.723, 0.789, 0.703, 0.957, 0.977, 0.988, 0.996] 274s
+routed seed 0 step 4000 loss 0.130 acc [0.902, 1.0, 0.992, 0.965, 0.988, 0.984, 1.0] 364s
+routed seed 0 step 5000 loss 0.151 acc [0.957, 0.996, 1.0, 0.98, 0.969, 0.98, 1.0] 455s
+routed seed 0 step 6000 loss 0.204 acc [0.953, 1.0, 0.996, 0.969, 0.996, 0.984, 1.0] 546s
+routed seed 0 step 7000 loss 0.118 acc [0.973, 1.0, 1.0, 0.953, 1.0, 0.988, 1.0] 636s
+routed seed 0 step 8000 loss 0.151 acc [0.98, 1.0, 1.0, 0.98, 0.984, 0.996, 1.0] 727s
+routed seed 0 step 9000 loss 0.135 acc [0.992, 1.0, 1.0, 0.988, 0.984, 0.988, 1.0] 817s
+routed_0 planted hidden order 6s
+routed_0 planted hidden hop 14s
+routed_0 planted hidden rule 19s
+routed_0 planted hidden track 24s
+routed_0 planted hidden arith 30s
+routed_0 planted hidden count 35s
+routed_0 kappa hidden order 48s
+routed_0 kappa hidden hop 66s
+routed_0 kappa hidden rule 79s
+routed_0 kappa hidden track 92s
+routed_0 kappa hidden arith 105s
+routed_0 kappa hidden count 118s
+routed_0 energy hidden order 130s
+routed_0 energy hidden hop 146s
+routed_0 energy hidden rule 157s
+routed_0 energy hidden track 169s
+routed_0 energy hidden arith 180s
+routed_0 energy hidden count 191s
+routed_0 acc [0.988, 1.0, 0.99, 0.99, 0.978, 0.993, 1.0] | planted|P RCI +0.56 [True, True, True] | kappa|0.5 RCI +0.49 [True, False, False] | kappa|0.25 RCI +0.56 [True, True, False] | energy|0.5 RCI +0.48 [True, True, False] | energy|0.25 RCI +0.55 [True, True, False]

@@ -1,0 +1,35 @@
+plain seed 1 step 1000 loss 1.107 acc [0.281, 0.297, 0.273, 0.258, 0.676, 0.957, 1.0] 74s
+plain seed 1 step 2000 loss 1.138 acc [0.336, 0.332, 0.312, 0.242, 0.832, 0.922, 1.0] 149s
+plain seed 1 step 3000 loss 0.736 acc [0.457, 0.602, 0.625, 0.617, 0.949, 0.977, 1.0] 226s
+plain seed 1 step 4000 loss 0.239 acc [0.754, 0.988, 1.0, 0.902, 0.961, 0.992, 1.0] 304s
+plain seed 1 step 5000 loss 0.185 acc [0.852, 1.0, 1.0, 0.969, 0.98, 0.977, 1.0] 382s
+plain seed 1 step 6000 loss 0.149 acc [0.926, 1.0, 1.0, 0.977, 0.969, 0.98, 1.0] 460s
+plain seed 1 step 7000 loss 0.129 acc [0.938, 1.0, 1.0, 0.973, 0.984, 0.992, 1.0] 538s
+plain seed 1 step 8000 loss 0.131 acc [0.953, 1.0, 1.0, 0.973, 0.992, 0.992, 1.0] 615s
+plain seed 1 step 9000 loss 0.120 acc [0.973, 1.0, 1.0, 0.992, 0.996, 0.988, 1.0] 689s
+plain seed 1 step 10000 loss 0.133 acc [0.988, 0.996, 1.0, 0.977, 0.973, 0.992, 1.0] 764s
+plain seed 1 step 11000 loss 0.126 acc [0.977, 1.0, 1.0, 0.992, 1.0, 0.992, 1.0] 838s
+plain seed 1 step 12000 loss 0.131 acc [0.973, 1.0, 0.992, 0.977, 0.992, 0.992, 1.0] 916s
+plain seed 1 step 13000 loss 0.147 acc [0.996, 1.0, 1.0, 1.0, 0.98, 0.996, 1.0] 995s
+plain seed 1 step 14000 loss 0.112 acc [0.965, 1.0, 1.0, 0.992, 0.996, 0.984, 1.0] 1072s
+plain seed 1 step 15000 loss 0.101 acc [0.98, 1.0, 1.0, 0.996, 0.996, 0.988, 1.0] 1151s
+plain seed 1 step 16000 loss 0.108 acc [0.996, 1.0, 1.0, 0.992, 0.996, 1.0, 1.0] 1230s
+plain_1 planted hidden order 7s
+plain_1 planted hidden hop 16s
+plain_1 planted hidden rule 22s
+plain_1 planted hidden track 28s
+plain_1 planted hidden arith 34s
+plain_1 planted hidden count 40s
+plain_1 kappa hidden order 56s
+plain_1 kappa hidden hop 77s
+plain_1 kappa hidden rule 93s
+plain_1 kappa hidden track 109s
+plain_1 kappa hidden arith 124s
+plain_1 kappa hidden count 140s
+plain_1 energy hidden order 153s
+plain_1 energy hidden hop 171s
+plain_1 energy hidden rule 184s
+plain_1 energy hidden track 197s
+plain_1 energy hidden arith 210s
+plain_1 energy hidden count 223s
+plain_1 acc [0.998, 1.0, 1.0, 0.995, 0.998, 0.998, 1.0] | planted|P RCI -0.03 [False, False, True] | kappa|0.5 RCI +0.27 [True, True, False] | kappa|0.25 RCI +0.14 [True, False, False] | energy|0.5 RCI +0.41 [True, True, False] | energy|0.25 RCI +0.10 [True, True, False]

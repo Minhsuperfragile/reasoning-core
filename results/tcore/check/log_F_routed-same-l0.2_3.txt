@@ -1,0 +1,6 @@
+{'model': 'routed-same-l0.2_3', 'arm': 'table of look back mix both place pick', 'untaught': [0.993, 1.0, 0.999], 'taught': [1.0, 1.0, 1.0], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}
+{'model': 'routed-same-l0.2_3', 'arm': 'strange table', 'untaught': [0.001, 0.007, 0.0], 'taught': [1.0, 1.0, 1.0], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}
+{'model': 'routed-same-l0.2_3', 'arm': 'without K', 'untaught': [0.0, 0.002, 0.004], 'taught': [1.0, 1.0, 1.0], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}
+{'model': 'routed-same-l0.2_3', 'arm': 'without random', 'untaught': [0.989, 0.999, 0.992], 'taught': [1.0, 1.0, 1.0], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}
+{'model': 'routed-same-l0.2_3', 'arm': 'only K', 'untaught': [0.992, 0.999, 0.993], 'taught': [1.0, 1.0, 1.0], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}
+{'model': 'routed-same-l0.2_3', 'arm': 'without MLP', 'untaught': [0.001, 0.006, 0.011], 'taught': [0.998, 1.0, 0.996], 'fact': [0.0, 0.0047008547008547015, -0.0014957264957264958]}

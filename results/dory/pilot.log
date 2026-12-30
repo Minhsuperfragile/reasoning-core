@@ -1,0 +1,169 @@
+01:17:07 GPU 1.2 GB used, 14.5 free (needs 10.7); RAM 19.1 GB free (needs 13)
+01:18:07 GPU 1.2 GB used, 14.5 free (needs 10.7); RAM 19.1 GB free (needs 13)
+01:19:07 GPU 1.2 GB used, 14.4 free (needs 10.7); RAM 19.1 GB free (needs 13)
+W1229 01:19:09.100000 23100 .venv-dory\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+g:\Code\Python\reasoning-core\.venv-dory\Lib\site-packages\megatron_fsdp\mixed_precision.py:115: UserWarning: Transformer Engine and Apex are not installed. Falling back to local implementations of multi_tensor_applier and multi_tensor_scale
+  warnings.warn(
+W1229 01:19:09.714000 23100 .venv-dory\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/774 [00:00<?, ?it/s]Loading weights:   3%|▎         | 20/774 [00:00<00:08, 93.44it/s]Loading weights:   4%|▍         | 30/774 [00:00<00:09, 81.26it/s]Loading weights:   6%|▌         | 45/774 [00:00<00:07, 94.01it/s]Loading weights:   7%|▋         | 55/774 [00:00<00:08, 86.30it/s]Loading weights:   8%|▊         | 64/774 [00:00<00:09, 77.00it/s]Loading weights:  12%|█▏        | 95/774 [00:00<00:05, 123.75it/s]Loading weights:  16%|█▌        | 121/774 [00:01<00:04, 143.44it/s]Loading weights:  21%|██        | 161/774 [00:01<00:03, 175.34it/s]Loading weights:  26%|██▌       | 202/774 [00:01<00:02, 223.99it/s]Loading weights:  29%|██▉       | 226/774 [00:01<00:02, 225.41it/s]Loading weights:  32%|███▏      | 250/774 [00:01<00:02, 204.97it/s]Loading weights:  35%|███▌      | 273/774 [00:01<00:02, 204.80it/s]Loading weights:  38%|███▊      | 294/774 [00:01<00:02, 181.23it/s]Loading weights:  41%|████      | 318/774 [00:02<00:02, 163.74it/s]Loading weights:  43%|████▎     | 336/774 [00:02<00:02, 166.63it/s]Loading weights:  46%|████▌     | 354/774 [00:02<00:02, 161.63it/s]Loading weights:  48%|████▊     | 371/774 [00:02<00:02, 145.66it/s]Loading weights:  50%|████▉     | 386/774 [00:02<00:03, 128.54it/s]Loading weights:  52%|█████▏    | 400/774 [00:02<00:03, 116.28it/s]Loading weights:  55%|█████▌    | 428/774 [00:02<00:02, 151.88it/s]Loading weights:  57%|█████▋    | 445/774 [00:02<00:02, 154.01it/s]Loading weights:  60%|█████▉    | 462/774 [00:03<00:02, 136.06it/s]Loading weights:  63%|██████▎   | 485/774 [00:03<00:02, 139.05it/s]Loading weights:  65%|██████▌   | 505/774 [00:03<00:01, 146.48it/s]Loading weights:  67%|██████▋   | 521/774 [00:03<00:01, 141.10it/s]Loading weights:  69%|██████▉   | 536/774 [00:03<00:01, 136.45it/s]Loading weights: 100%|██████████| 774/774 [00:03<00:00, 213.27it/s]
+model loaded in 8s
+[k=1 1/40 turn.1] 192 questions in 16s (batch 48), right 0.35, finished 1.00; about 0.7 h left in this mode
+[k=1 2/40 turn.2] 192 questions in 18s (batch 48), right 0.02, finished 1.00; about 0.8 h left in this mode
+[k=1 3/40 turn.3] 192 questions in 20s (batch 48), right 0.19, finished 1.00; about 0.8 h left in this mode
+[k=1 4/40 turn.4] 192 questions in 21s (batch 48), right 0.11, finished 1.00; about 0.8 h left in this mode
+[k=1 5/40 switch.1] 192 questions in 20s (batch 48), right 0.52, finished 1.00; about 0.8 h left in this mode
+[k=1 6/40 switch.2] 192 questions in 22s (batch 48), right 0.44, finished 1.00; about 0.8 h left in this mode
+[k=1 7/40 switch.3] 192 questions in 24s (batch 48), right 0.58, finished 1.00; about 0.9 h left in this mode
+[k=1 8/40 switch.4] 192 questions in 27s (batch 48), right 0.46, finished 1.00; about 0.9 h left in this mode
+[k=1 9/40 order.1] 192 questions in 19s (batch 48), right 0.58, finished 1.00; about 0.9 h left in this mode
+[k=1 10/40 order.2] 192 questions in 21s (batch 48), right 0.52, finished 1.00; about 0.9 h left in this mode
+[k=1 11/40 order.3] 192 questions in 23s (batch 48), right 0.52, finished 1.00; about 0.9 h left in this mode
+[k=1 12/40 order.4] 192 questions in 25s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 13/40 linked.1] 192 questions in 19s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 14/40 linked.2] 192 questions in 23s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 15/40 linked.3] 192 questions in 27s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 16/40 linked.4] 192 questions in 31s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 17/40 liar.1] 192 questions in 17s (batch 48), right 0.59, finished 1.00; about 0.9 h left in this mode
+[k=1 18/40 liar.2] 192 questions in 21s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 19/40 liar.3] 192 questions in 24s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 20/40 liar.4] 192 questions in 27s (batch 48), right 0.50, finished 1.00; about 0.9 h left in this mode
+[k=1 21/40 sum.1] 192 questions in 19s (batch 48), right 0.91, finished 1.00; about 0.9 h left in this mode
+[k=1 22/40 sum.2] 192 questions in 21s (batch 48), right 0.80, finished 1.00; about 0.8 h left in this mode
+[k=1 23/40 sum.3] 192 questions in 23s (batch 48), right 0.46, finished 1.00; about 0.8 h left in this mode
+[k=1 24/40 sum.4] 192 questions in 26s (batch 48), right 0.15, finished 1.00; about 0.8 h left in this mode
+[k=1 25/40 day.1] 192 questions in 17s (batch 48), right 0.85, finished 1.00; about 0.8 h left in this mode
+[k=1 26/40 day.2] 192 questions in 21s (batch 48), right 0.10, finished 1.00; about 0.8 h left in this mode
+[k=1 27/40 day.3] 192 questions in 25s (batch 48), right 0.18, finished 1.00; about 0.8 h left in this mode
+[k=1 28/40 day.4] 192 questions in 28s (batch 48), right 0.17, finished 1.00; about 0.8 h left in this mode
+[k=1 29/40 count.1] 192 questions in 23s (batch 48), right 0.84, finished 1.00; about 0.8 h left in this mode
+[k=1 30/40 count.2] 192 questions in 26s (batch 48), right 0.74, finished 1.00; about 0.8 h left in this mode
+[k=1 31/40 count.3] 192 questions in 30s (batch 48), right 0.64, finished 1.00; about 0.8 h left in this mode
+[k=1 32/40 count.4] 192 questions in 34s (batch 48), right 0.59, finished 1.00; about 0.8 h left in this mode
+[k=1 33/40 turn.look] 192 questions in 17s (batch 48), right 0.00, finished 1.00; about 0.8 h left in this mode
+[k=1 34/40 switch.look] 192 questions in 16s (batch 48), right 0.54, finished 1.00; about 0.8 h left in this mode
+[k=1 35/40 order.look] 192 questions in 19s (batch 48), right 0.55, finished 1.00; about 0.8 h left in this mode
+[k=1 36/40 linked.look] 192 questions in 17s (batch 48), right 1.00, finished 1.00; about 0.8 h left in this mode
+[k=1 37/40 liar.look] 192 questions in 19s (batch 48), right 0.56, finished 1.00; about 0.8 h left in this mode
+[k=1 38/40 sum.look] 192 questions in 19s (batch 48), right 1.00, finished 1.00; about 0.8 h left in this mode
+[k=1 39/40 day.look] 192 questions in 17s (batch 48), right 1.00, finished 1.00; about 0.7 h left in this mode
+[k=1 40/40 count.look] 192 questions in 21s (batch 48), right 0.96, finished 1.00; about 0.7 h left in this mode
+[k=2 1/40 turn.1] 192 questions in 24s (batch 48), right 0.37, finished 1.00; about 0.7 h left in this mode
+[k=2 2/40 turn.2] 192 questions in 26s (batch 48), right 0.14, finished 1.00; about 0.7 h left in this mode
+[k=2 3/40 turn.3] 192 questions in 29s (batch 48), right 0.23, finished 1.00; about 0.7 h left in this mode
+[k=2 4/40 turn.4] 192 questions in 31s (batch 48), right 0.24, finished 1.00; about 0.7 h left in this mode
+[k=2 5/40 switch.1] 192 questions in 28s (batch 48), right 0.52, finished 1.00; about 0.7 h left in this mode
+[k=2 6/40 switch.2] 192 questions in 31s (batch 48), right 0.48, finished 1.00; about 0.7 h left in this mode
+[k=2 7/40 switch.3] 192 questions in 34s (batch 48), right 0.53, finished 1.00; about 0.7 h left in this mode
+[k=2 8/40 switch.4] 192 questions in 37s (batch 48), right 0.47, finished 1.00; about 0.7 h left in this mode
+[k=2 9/40 order.1] 192 questions in 28s (batch 48), right 0.68, finished 1.00; about 0.7 h left in this mode
+[k=2 10/40 order.2] 192 questions in 31s (batch 48), right 0.56, finished 1.00; about 0.7 h left in this mode
+[k=2 11/40 order.3] 192 questions in 34s (batch 48), right 0.58, finished 1.00; about 0.7 h left in this mode
+[k=2 12/40 order.4] 192 questions in 38s (batch 48), right 0.52, finished 1.00; about 0.7 h left in this mode
+[k=2 13/40 linked.1] 192 questions in 28s (batch 48), right 0.75, finished 1.00; about 0.7 h left in this mode
+[k=2 14/40 linked.2] 192 questions in 34s (batch 48), right 0.54, finished 1.00; about 0.7 h left in this mode
+[k=2 15/40 linked.3] 192 questions in 40s (batch 48), right 0.51, finished 1.00; about 0.7 h left in this mode
+[k=2 16/40 linked.4] 192 questions in 46s (batch 48), right 0.50, finished 1.00; about 0.7 h left in this mode
+[k=2 17/40 liar.1] 192 questions in 26s (batch 48), right 0.75, finished 1.00; about 0.7 h left in this mode
+[k=2 18/40 liar.2] 192 questions in 30s (batch 48), right 0.50, finished 1.00; about 0.7 h left in this mode
+[k=2 19/40 liar.3] 192 questions in 35s (batch 48), right 0.50, finished 1.00; about 0.7 h left in this mode
+[k=2 20/40 liar.4] 192 questions in 39s (batch 48), right 0.50, finished 1.00; about 0.7 h left in this mode
+[k=2 21/40 sum.1] 192 questions in 28s (batch 48), right 0.96, finished 1.00; about 0.7 h left in this mode
+[k=2 22/40 sum.2] 192 questions in 31s (batch 48), right 0.95, finished 1.00; about 0.7 h left in this mode
+[k=2 23/40 sum.3] 192 questions in 34s (batch 48), right 0.48, finished 1.00; about 0.7 h left in this mode
+[k=2 24/40 sum.4] 192 questions in 37s (batch 48), right 0.20, finished 1.00; about 0.7 h left in this mode
+[k=2 25/40 day.1] 192 questions in 26s (batch 48), right 0.52, finished 1.00; about 0.7 h left in this mode
+[k=2 26/40 day.2] 192 questions in 31s (batch 48), right 0.08, finished 1.00; about 0.7 h left in this mode
+[k=2 27/40 day.3] 192 questions in 36s (batch 48), right 0.16, finished 1.00; about 0.7 h left in this mode
+[k=2 28/40 day.4] 192 questions in 41s (batch 48), right 0.14, finished 1.00; about 0.7 h left in this mode
+[k=2 29/40 count.1] 192 questions in 34s (batch 48), right 0.97, finished 1.00; about 0.7 h left in this mode
+[k=2 30/40 count.2] 192 questions in 37s (batch 48), right 0.81, finished 1.00; about 0.7 h left in this mode
+[k=2 31/40 count.3] 192 questions in 44s (batch 48), right 0.72, finished 1.00; about 0.7 h left in this mode
+[k=2 32/40 count.4] 192 questions in 50s (batch 48), right 0.58, finished 1.00; about 0.7 h left in this mode
+[k=2 33/40 turn.look] 192 questions in 25s (batch 48), right 0.12, finished 1.00; about 0.7 h left in this mode
+[k=2 34/40 switch.look] 192 questions in 23s (batch 48), right 1.00, finished 1.00; about 0.6 h left in this mode
+[k=2 35/40 order.look] 192 questions in 28s (batch 48), right 0.69, finished 1.00; about 0.6 h left in this mode
+[k=2 36/40 linked.look] 192 questions in 24s (batch 48), right 1.00, finished 1.00; about 0.6 h left in this mode
+[k=2 37/40 liar.look] 192 questions in 28s (batch 48), right 0.79, finished 1.00; about 0.6 h left in this mode
+[k=2 38/40 sum.look] 192 questions in 28s (batch 48), right 1.00, finished 1.00; about 0.6 h left in this mode
+[k=2 39/40 day.look] 192 questions in 25s (batch 48), right 1.00, finished 1.00; about 0.6 h left in this mode
+[k=2 40/40 count.look] 192 questions in 30s (batch 48), right 1.00, finished 1.00; about 0.6 h left in this mode
+[k=3 1/40 turn.1] 192 questions in 31s (batch 48), right 0.49, finished 1.00; about 0.6 h left in this mode
+[k=3 2/40 turn.2] 192 questions in 34s (batch 48), right 0.19, finished 1.00; about 0.6 h left in this mode
+[k=3 3/40 turn.3] 192 questions in 38s (batch 48), right 0.20, finished 1.00; about 0.6 h left in this mode
+[k=3 4/40 turn.4] 192 questions in 41s (batch 48), right 0.17, finished 1.00; about 0.6 h left in this mode
+[k=3 5/40 switch.1] 192 questions in 36s (batch 48), right 0.52, finished 1.00; about 0.6 h left in this mode
+[k=3 6/40 switch.2] 192 questions in 40s (batch 48), right 0.38, finished 1.00; about 0.6 h left in this mode
+[k=3 7/40 switch.3] 192 questions in 43s (batch 48), right 0.55, finished 1.00; about 0.6 h left in this mode
+[k=3 8/40 switch.4] 192 questions in 47s (batch 48), right 0.47, finished 1.00; about 0.6 h left in this mode
+[k=3 9/40 order.1] 192 questions in 37s (batch 48), right 0.73, finished 1.00; about 0.6 h left in this mode
+[k=3 10/40 order.2] 192 questions in 41s (batch 48), right 0.57, finished 1.00; about 0.6 h left in this mode
+[k=3 11/40 order.3] 192 questions in 45s (batch 48), right 0.55, finished 1.00; about 0.5 h left in this mode
+[k=3 12/40 order.4] 192 questions in 49s (batch 48), right 0.52, finished 1.00; about 0.5 h left in this mode
+[k=3 13/40 linked.1] 192 questions in 37s (batch 48), right 0.75, finished 1.00; about 0.5 h left in this mode
+[k=3 14/40 linked.2] 192 questions in 44s (batch 48), right 0.60, finished 1.00; about 0.5 h left in this mode
+[k=3 15/40 linked.3] 192 questions in 53s (batch 48), right 0.51, finished 1.00; about 0.5 h left in this mode
+[k=3 16/40 linked.4] 192 questions in 61s (batch 48), right 0.50, finished 1.00; about 0.5 h left in this mode
+[k=3 17/40 liar.1] 192 questions in 33s (batch 48), right 0.75, finished 1.00; about 0.5 h left in this mode
+[k=3 18/40 liar.2] 192 questions in 40s (batch 48), right 0.50, finished 1.00; about 0.5 h left in this mode
+[k=3 19/40 liar.3] 192 questions in 46s (batch 48), right 0.50, finished 1.00; about 0.5 h left in this mode
+[k=3 20/40 liar.4] 192 questions in 52s (batch 48), right 0.50, finished 1.00; about 0.5 h left in this mode
+[k=3 21/40 sum.1] 192 questions in 36s (batch 48), right 0.96, finished 1.00; about 0.5 h left in this mode
+[k=3 22/40 sum.2] 192 questions in 40s (batch 48), right 0.97, finished 1.00; about 0.5 h left in this mode
+[k=3 23/40 sum.3] 192 questions in 44s (batch 48), right 0.55, finished 1.00; about 0.5 h left in this mode
+[k=3 24/40 sum.4] 192 questions in 49s (batch 48), right 0.32, finished 1.00; about 0.5 h left in this mode
+[k=3 25/40 day.1] 192 questions in 34s (batch 48), right 0.77, finished 1.00; about 0.5 h left in this mode
+[k=3 26/40 day.2] 192 questions in 40s (batch 48), right 0.16, finished 1.00; about 0.5 h left in this mode
+[k=3 27/40 day.3] 192 questions in 47s (batch 48), right 0.18, finished 1.00; about 0.5 h left in this mode
+[k=3 28/40 day.4] 192 questions in 54s (batch 48), right 0.16, finished 1.00; about 0.4 h left in this mode
+[k=3 29/40 count.1] 192 questions in 45s (batch 48), right 0.99, finished 1.00; about 0.4 h left in this mode
+[k=3 30/40 count.2] 192 questions in 49s (batch 48), right 0.81, finished 1.00; about 0.4 h left in this mode
+[k=3 31/40 count.3] 192 questions in 57s (batch 48), right 0.78, finished 1.00; about 0.4 h left in this mode
+[k=3 32/40 count.4] 192 questions in 66s (batch 48), right 0.54, finished 1.00; about 0.4 h left in this mode
+[k=3 33/40 turn.look] 192 questions in 32s (batch 48), right 0.45, finished 1.00; about 0.4 h left in this mode
+[k=3 34/40 switch.look] 192 questions in 31s (batch 48), right 1.00, finished 1.00; about 0.4 h left in this mode
+[k=3 35/40 order.look] 192 questions in 37s (batch 48), right 0.75, finished 1.00; about 0.4 h left in this mode
+[k=3 36/40 linked.look] 192 questions in 32s (batch 48), right 1.00, finished 1.00; about 0.4 h left in this mode
+[k=3 37/40 liar.look] 192 questions in 37s (batch 48), right 0.93, finished 1.00; about 0.4 h left in this mode
+[k=3 38/40 sum.look] 192 questions in 36s (batch 48), right 1.00, finished 1.00; about 0.4 h left in this mode
+[k=3 39/40 day.look] 192 questions in 33s (batch 48), right 1.00, finished 1.00; about 0.4 h left in this mode
+[k=3 40/40 count.look] 192 questions in 40s (batch 48), right 1.00, finished 1.00; about 0.4 h left in this mode
+[k=4 1/40 turn.1] 192 questions in 38s (batch 48), right 0.57, finished 1.00; about 0.3 h left in this mode
+[k=4 2/40 turn.2] 192 questions in 43s (batch 48), right 0.17, finished 1.00; about 0.3 h left in this mode
+[k=4 3/40 turn.3] 192 questions in 47s (batch 48), right 0.17, finished 1.00; about 0.3 h left in this mode
+[k=4 4/40 turn.4] 192 questions in 51s (batch 48), right 0.18, finished 1.00; about 0.3 h left in this mode
+[k=4 5/40 switch.1] 192 questions in 45s (batch 48), right 0.54, finished 1.00; about 0.3 h left in this mode
+[k=4 6/40 switch.2] 192 questions in 49s (batch 48), right 0.38, finished 1.00; about 0.3 h left in this mode
+[k=4 7/40 switch.3] 192 questions in 54s (batch 48), right 0.55, finished 1.00; about 0.3 h left in this mode
+[k=4 8/40 switch.4] 192 questions in 59s (batch 48), right 0.48, finished 1.00; about 0.3 h left in this mode
+[k=4 9/40 order.1] 192 questions in 46s (batch 48), right 0.81, finished 1.00; about 0.3 h left in this mode
+[k=4 10/40 order.2] 192 questions in 51s (batch 48), right 0.58, finished 1.00; about 0.3 h left in this mode
+[k=4 11/40 order.3] 192 questions in 56s (batch 48), right 0.60, finished 1.00; about 0.3 h left in this mode
+[k=4 12/40 order.4] 192 questions in 61s (batch 48), right 0.55, finished 1.00; about 0.3 h left in this mode
+[k=4 13/40 linked.1] 192 questions in 45s (batch 48), right 0.75, finished 1.00; about 0.3 h left in this mode
+[k=4 14/40 linked.2] 192 questions in 55s (batch 48), right 0.62, finished 1.00; about 0.2 h left in this mode
+[k=4 15/40 linked.3] 192 questions in 65s (batch 48), right 0.52, finished 1.00; about 0.2 h left in this mode
+[k=4 16/40 linked.4] 192 questions in 75s (batch 48), right 0.51, finished 1.00; about 0.2 h left in this mode
+[k=4 17/40 liar.1] 192 questions in 42s (batch 48), right 0.75, finished 1.00; about 0.2 h left in this mode
+[k=4 18/40 liar.2] 192 questions in 49s (batch 48), right 0.51, finished 1.00; about 0.2 h left in this mode
+[k=4 19/40 liar.3] 192 questions in 57s (batch 48), right 0.50, finished 1.00; about 0.2 h left in this mode
+[k=4 20/40 liar.4] 192 questions in 64s (batch 48), right 0.50, finished 1.00; about 0.2 h left in this mode
+[k=4 21/40 sum.1] 192 questions in 45s (batch 48), right 0.98, finished 1.00; about 0.2 h left in this mode
+[k=4 22/40 sum.2] 192 questions in 50s (batch 48), right 0.98, finished 1.00; about 0.2 h left in this mode
+[k=4 23/40 sum.3] 192 questions in 55s (batch 48), right 0.58, finished 1.00; about 0.2 h left in this mode
+[k=4 24/40 sum.4] 192 questions in 61s (batch 48), right 0.32, finished 1.00; about 0.2 h left in this mode
+[k=4 25/40 day.1] 192 questions in 42s (batch 48), right 0.81, finished 1.00; about 0.1 h left in this mode
+[k=4 26/40 day.2] 192 questions in 50s (batch 48), right 0.13, finished 1.00; about 0.1 h left in this mode
+[k=4 27/40 day.3] 192 questions in 58s (batch 48), right 0.21, finished 1.00; about 0.1 h left in this mode
+[k=4 28/40 day.4] 192 questions in 67s (batch 48), right 0.17, finished 1.00; about 0.1 h left in this mode
+[k=4 29/40 count.1] 192 questions in 56s (batch 48), right 0.99, finished 1.00; about 0.1 h left in this mode
+[k=4 30/40 count.2] 192 questions in 61s (batch 48), right 0.83, finished 1.00; about 0.1 h left in this mode
+[k=4 31/40 count.3] 192 questions in 71s (batch 48), right 0.79, finished 1.00; about 0.1 h left in this mode
+[k=4 32/40 count.4] 192 questions in 81s (batch 48), right 0.55, finished 1.00; about 0.1 h left in this mode
+[k=4 33/40 turn.look] 192 questions in 40s (batch 48), right 0.79, finished 1.00; about 0.1 h left in this mode
+[k=4 34/40 switch.look] 192 questions in 38s (batch 48), right 1.00, finished 1.00; about 0.1 h left in this mode
+[k=4 35/40 order.look] 192 questions in 46s (batch 48), right 0.79, finished 1.00; about 0.1 h left in this mode
+[k=4 36/40 linked.look] 192 questions in 39s (batch 48), right 1.00, finished 1.00; about 0.0 h left in this mode
+[k=4 37/40 liar.look] 192 questions in 46s (batch 48), right 1.00, finished 1.00; about 0.0 h left in this mode
+[k=4 38/40 sum.look] 192 questions in 45s (batch 48), right 1.00, finished 1.00; about 0.0 h left in this mode
+[k=4 39/40 day.look] 192 questions in 41s (batch 48), right 1.00, finished 1.00; about 0.0 h left in this mode
+[k=4 40/40 count.look] 192 questions in 49s (batch 48), right 1.00, finished 1.00; about 0.0 h left in this mode

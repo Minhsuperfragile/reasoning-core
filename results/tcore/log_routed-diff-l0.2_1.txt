@@ -1,0 +1,32 @@
+routed-diff-l0.2 seed 1 step 1000 loss 0.148 acc [0.996, 0.734, 1.0, 1.0, 0.996, 0.996, 1.0] 213s
+routed-diff-l0.2 seed 1 step 2000 loss 0.073 acc [1.0, 0.906, 1.0, 1.0, 1.0, 0.996, 1.0] 423s
+routed-diff-l0.2 seed 1 step 3000 loss 0.023 acc [1.0, 0.973, 1.0, 1.0, 1.0, 1.0, 1.0] 634s
+routed-diff-l0.2 seed 1 step 4000 loss 0.023 acc [1.0, 0.98, 1.0, 1.0, 0.996, 1.0, 1.0] 846s
+routed-diff-l0.2 seed 1 step 5000 loss 0.013 acc [1.0, 0.973, 1.0, 1.0, 1.0, 1.0, 1.0] 1036s
+routed-diff-l0.2 seed 1 step 6000 loss 0.013 acc [1.0, 0.973, 1.0, 0.996, 1.0, 0.996, 1.0] 1230s
+routed-diff-l0.2 seed 1 step 7000 loss 0.023 acc [1.0, 0.988, 1.0, 1.0, 1.0, 1.0, 1.0] 1414s
+routed-diff-l0.2 seed 1 step 8000 loss 0.026 acc [1.0, 0.988, 1.0, 1.0, 1.0, 1.0, 1.0] 1592s
+routed-diff-l0.2_1 planted hidden look 12s
+routed-diff-l0.2_1 planted hidden back 23s
+routed-diff-l0.2_1 planted hidden mix 33s
+routed-diff-l0.2_1 planted hidden both 44s
+routed-diff-l0.2_1 planted hidden place 55s
+routed-diff-l0.2_1 planted hidden pick 63s
+routed-diff-l0.2_1 kappa hidden look 76s
+routed-diff-l0.2_1 kappa hidden back 89s
+routed-diff-l0.2_1 kappa hidden mix 103s
+routed-diff-l0.2_1 kappa hidden both 116s
+routed-diff-l0.2_1 kappa hidden place 129s
+routed-diff-l0.2_1 kappa hidden pick 142s
+routed-diff-l0.2_1 energy hidden look 153s
+routed-diff-l0.2_1 energy hidden back 165s
+routed-diff-l0.2_1 energy hidden mix 176s
+routed-diff-l0.2_1 energy hidden both 188s
+routed-diff-l0.2_1 energy hidden place 199s
+routed-diff-l0.2_1 energy hidden pick 211s
+routed-diff-l0.2_1 acc [1.0, 0.985, 1.0, 1.0, 1.0, 1.0, 1.0] | planted|P RCI +0.93 [True, True, True] | kappa|0.5 RCI +0.84 [True, True, False] | kappa|0.25 RCI +0.94 [True, True, True] | energy|0.5 RCI +0.79 [True, True, False] | energy|0.25 RCI +0.94 [True, True, True]
+routed-diff-l0.2_1 overlap done 22s
+{'model': 'routed-diff-l0.2_1', 'arm': 'old', 'untaught': [0.047, 0.01, 0.002], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_1', 'arm': 'new', 'untaught': [0.001, 0.009, 0.001], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_1', 'arm': 'old without P', 'untaught': [0.0, 0.018, 0.003], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_1', 'arm': 'old without random', 'untaught': [0.05, 0.002, 0.003], 'taught': [1.0, 1.0, 1.0]}

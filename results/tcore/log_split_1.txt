@@ -1,0 +1,31 @@
+split seed 1 step 1000 loss 1.185 acc [0.277, 0.305, 0.297, 0.27, 0.723, 0.91, 1.0] 101s
+split seed 1 step 2000 loss 1.124 acc [0.254, 0.254, 0.297, 0.273, 0.93, 0.957, 1.0] 200s
+split seed 1 step 3000 loss 1.112 acc [0.262, 0.297, 0.266, 0.281, 0.984, 0.977, 0.996] 298s
+split seed 1 step 4000 loss 0.805 acc [0.41, 0.605, 0.418, 0.691, 0.984, 0.98, 1.0] 397s
+split seed 1 step 5000 loss 0.659 acc [0.621, 0.602, 0.652, 0.715, 0.965, 0.973, 1.0] 496s
+split seed 1 step 6000 loss 0.529 acc [0.785, 0.582, 0.688, 0.688, 0.992, 0.977, 1.0] 594s
+split seed 1 step 7000 loss 0.482 acc [0.93, 0.609, 0.727, 0.906, 0.992, 0.992, 1.0] 693s
+split seed 1 step 8000 loss 0.286 acc [0.973, 0.766, 0.719, 0.961, 0.992, 0.996, 1.0] 792s
+split seed 1 step 9000 loss 0.135 acc [0.949, 1.0, 1.0, 0.977, 0.988, 0.992, 1.0] 890s
+split seed 1 step 10000 loss 0.154 acc [0.969, 1.0, 0.996, 0.98, 1.0, 1.0, 1.0] 989s
+split seed 1 step 11000 loss 0.124 acc [0.992, 1.0, 1.0, 0.996, 0.996, 0.992, 1.0] 1088s
+split seed 1 step 12000 loss 0.143 acc [0.992, 1.0, 1.0, 0.988, 0.988, 0.988, 1.0] 1186s
+split_1 planted hidden order 7s
+split_1 planted hidden hop 15s
+split_1 planted hidden rule 21s
+split_1 planted hidden track 27s
+split_1 planted hidden arith 33s
+split_1 planted hidden count 39s
+split_1 kappa hidden order 54s
+split_1 kappa hidden hop 75s
+split_1 kappa hidden rule 91s
+split_1 kappa hidden track 106s
+split_1 kappa hidden arith 122s
+split_1 kappa hidden count 138s
+split_1 energy hidden order 150s
+split_1 energy hidden hop 168s
+split_1 energy hidden rule 181s
+split_1 energy hidden track 193s
+split_1 energy hidden arith 205s
+split_1 energy hidden count 216s
+split_1 acc [0.983, 1.0, 0.998, 0.993, 0.99, 0.975, 1.0] | planted|P RCI -0.32 [False, False, True] | kappa|0.5 RCI +0.39 [True, True, False] | kappa|0.25 RCI +0.40 [True, True, False] | energy|0.5 RCI +0.39 [True, True, True] | energy|0.25 RCI +0.09 [True, True, True]

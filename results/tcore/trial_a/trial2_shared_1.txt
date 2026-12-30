@@ -1,0 +1,35 @@
+shared seed 1 step 1000 loss 1.216 acc [0.305, 0.301, 0.281, 0.27, 0.527, 0.859, 1.0] 74s
+shared seed 1 step 2000 loss 1.078 acc [0.285, 0.289, 0.363, 0.363, 0.891, 0.961, 1.0] 147s
+shared seed 1 step 3000 loss 0.672 acc [0.492, 0.66, 0.59, 0.793, 0.898, 0.984, 1.0] 220s
+shared seed 1 step 4000 loss 0.329 acc [0.863, 0.98, 0.832, 0.965, 0.961, 0.984, 1.0] 292s
+shared seed 1 step 5000 loss 0.176 acc [0.902, 0.988, 1.0, 0.98, 0.969, 0.984, 1.0] 365s
+shared seed 1 step 6000 loss 0.172 acc [0.953, 0.992, 1.0, 0.984, 0.961, 0.988, 1.0] 437s
+shared seed 1 step 7000 loss 0.169 acc [0.961, 1.0, 0.996, 0.977, 0.984, 0.973, 1.0] 510s
+shared seed 1 step 8000 loss 0.170 acc [0.934, 1.0, 1.0, 0.988, 0.984, 0.996, 1.0] 583s
+shared seed 1 step 9000 loss 0.169 acc [0.973, 0.98, 1.0, 0.98, 0.965, 0.984, 1.0] 655s
+shared seed 1 step 10000 loss 0.126 acc [0.984, 1.0, 1.0, 0.992, 0.957, 0.996, 1.0] 728s
+shared seed 1 step 11000 loss 0.116 acc [0.996, 1.0, 1.0, 0.988, 0.973, 0.996, 1.0] 800s
+shared seed 1 step 12000 loss 0.135 acc [0.98, 1.0, 0.992, 0.984, 0.977, 0.996, 1.0] 873s
+shared seed 1 step 13000 loss 0.137 acc [0.977, 1.0, 1.0, 0.984, 0.984, 0.996, 1.0] 946s
+shared seed 1 step 14000 loss 0.104 acc [0.977, 1.0, 1.0, 0.977, 0.996, 1.0, 1.0] 1018s
+shared seed 1 step 15000 loss 0.107 acc [0.988, 1.0, 1.0, 0.996, 1.0, 0.996, 1.0] 1091s
+shared seed 1 step 16000 loss 0.112 acc [0.992, 1.0, 1.0, 0.996, 1.0, 0.98, 1.0] 1163s
+shared_1 planted hidden order 6s
+shared_1 planted hidden hop 14s
+shared_1 planted hidden rule 19s
+shared_1 planted hidden track 24s
+shared_1 planted hidden arith 30s
+shared_1 planted hidden count 35s
+shared_1 kappa hidden order 48s
+shared_1 kappa hidden hop 66s
+shared_1 kappa hidden rule 79s
+shared_1 kappa hidden track 92s
+shared_1 kappa hidden arith 106s
+shared_1 kappa hidden count 119s
+shared_1 energy hidden order 130s
+shared_1 energy hidden hop 146s
+shared_1 energy hidden rule 157s
+shared_1 energy hidden track 169s
+shared_1 energy hidden arith 180s
+shared_1 energy hidden count 192s
+shared_1 acc [0.99, 1.0, 1.0, 1.0, 0.998, 0.985, 1.0] | planted|P RCI +0.65 [True, False, False] | kappa|0.5 RCI +0.39 [True, False, False] | kappa|0.25 RCI +0.65 [True, False, False] | energy|0.5 RCI +0.56 [True, False, False] | energy|0.25 RCI +0.65 [True, False, False]

@@ -1,0 +1,3 @@
+split-same-l0.2 seed 20 step 1000 loss 0.328 acc [1.0, 0.32, 1.0, 1.0, 1.0, 1.0, 1.0] 172s
+split-same-l0.2 seed 20 step 2000 loss 0.030 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 353s
+split-same-l0.2 seed 20 step 3000 loss 0.011 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.996, 1.0] 507s

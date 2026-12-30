@@ -5,8 +5,12 @@
   model; averaged over each visible skill's questions, normalised so every skill has total 1, then averaged over skills.
 - energy: sqrt(sum over tokens of a_i^2 |D_i|^2 / size of the stream), the same pooling over skills.
 - Both cut 12% of the remaining neurons per round and score again; no layer falls under 2% of its neurons.
+- overlap: do two skills need the SAME neurons? RCI cannot say: a set made of one private group per skill passes it too.
+  Rank the neurons for one skill alone, remove from the top until half of that skill is lost, see what else is lost.
 """
 from __future__ import annotations
+
+import random
 
 import numpy as np
 import torch
@@ -16,6 +20,11 @@ from rcore.rci import excess, g_draws, like, parts, rci, selective
 from .data import KINDS, N_OPT, SKILLS, TASKS, chunks
 
 RATE, FLOOR, KEEP = 0.12, 0.02, (0.5, 0.25)
+
+# overlap: one cell per skill and symbol set. The two cells of a skill are the positive control: same skill, other symbols.
+# arith and count look the same whether the answer is a digit or a word, so they have one cell.
+CELLS = [(s, k) for s in ("order", "hop", "rule", "track") for k in ("name", "digit")] + [("arith", "digit"), ("count", "digit")]
+MAX_SHARE = 0.10  # a larger set (more than one private group of `split`) breaks everything, so it says nothing about sharing
 
 
 def to(b, device):
@@ -91,24 +100,24 @@ def top(score, n):
     return k.view_as(score)
 
 
-def cut(s, keep, n):
-    """Keep the n best still active neurons; no layer falls under FLOOR of its size (as in run_rci.py)."""
+def cut(s, keep, n, least=FLOOR):
+    """Keep the n best still active neurons; no layer falls under the share `least` of its size (as in run_rci.py)."""
     s = s.masked_fill(~keep, -torch.inf)
     r = torch.empty(s.numel(), device=s.device)
     r[s.flatten().argsort()] = torch.arange(s.numel(), dtype=torch.float, device=s.device)
     r = r.view_as(s)
-    floor = torch.stack([top(x, FLOOR * x.numel()) for x in r]) & keep
+    floor = torch.stack([top(x, least * x.numel()) for x in r]) & keep
     return top(r + floor * 2.0 * s.numel(), n) & keep
 
 
-def choose(net, cal, mu, p0, visible, how, device, keeps=KEEP):
+def choose(net, cal, mu, p0, visible, how, device, keeps=KEEP, least=FLOOR):
     """{fraction kept: mask (L, C)} for how in ("kappa", "energy"), shrinking 12% per round."""
     keep = torch.ones(net.c.layers, net.c.C, dtype=torch.bool, device=device)
     N, done = keep.numel(), {}
     for stop in sorted(keeps, reverse=True):
         while int(keep.sum()) > int(stop * N):
             E = kappa_effects(net, cal, keep, mu, p0, device) if how == "kappa" else energy_effects(net, cal, keep, mu, device)
-            keep = cut(pooled(E, keep.float(), visible), keep, max(int(keep.sum() * (1 - RATE)), int(stop * N)))
+            keep = cut(pooled(E, keep.float(), visible), keep, max(int(keep.sum() * (1 - RATE)), int(stop * N)), least)
         done[stop] = keep.clone()
     return done
 
@@ -122,9 +131,10 @@ def teacher(net, b, device):
     return torch.cat(out)
 
 
-def score(right_of, k, full, task, kind, P, hidden, nr=20):
-    """Everything RCI needs for one hidden skill and one set k. right_of(mask) -> correct per test question."""
-    seed = hidden
+def score(right_of, k, full, task, kind, P, hidden, nr=20, seed=None):
+    """Everything RCI needs for one hidden skill and one set k. right_of(mask) -> correct per test question.
+    seed: which random sets are drawn; by default others for every hidden skill."""
+    seed = hidden if seed is None else seed
     q, f = (task == hidden) & (full == 1), (task == len(SKILLS)) & (full == 1)
     c, cf = np.full(q.sum(), 1 / N_OPT), np.full(f.sum(), 1 / N_OPT)
     pair = lambda m: (right_of(m), right_of(~m))
@@ -151,12 +161,97 @@ def score(right_of, k, full, task, kind, P, hidden, nr=20):
                 found=float((k & P).sum() / P.sum()), size=float(k.float().mean()))
 
 
-def verdict(per):
+def grid_score(right_of, k, full, cell, cells, min_acc, seed, nr=20):
+    """The 2 x 2 grid (World.grid) for one set k, chosen without seeing hop. Per cell, on the questions the untouched model gets right:
+    only = what is left with only k, lost = what is lost without k, and both minus the mean of layer-matched random sets.
+    None for a cell the untouched model cannot do."""
+    sets = [k] + [like(k.cpu(), 1000 * seed + i).to(k.device) for i in range(nr)]
+    out = [(right_of(m), right_of(~m)) for m in sets]
+    res = []
+    for c in range(cells):
+        q = (cell == c) & (full == 1)
+        if full[cell == c].mean() < min_acc or not q.any():
+            res.append(None)
+            continue
+        v = np.array([parts(a[q], b[q], np.full(q.sum(), 1 / N_OPT))[1:] for a, b in out])  # (sets, 2)
+        ex = v[0] - v[1:].mean(0)
+        res.append(dict(only=float(v[0, 0]), lost=float(v[0, 1]), only_x=float(ex[0]), lost_x=float(ex[1])))
+    return res
+
+
+def verdict(per, skills=SKILLS):
     """per: {hidden skill: score(...)} -> the three conditions and the claim, as in run_rci_toy.py."""
     r = rci({s: v["res"] for s, v in per.items()})
     ok = [bool(r["core"]), all(v["sel"] > 0 for v in per.values()), not any(v["spec"] > 0 for v in per.values())]
     m = lambda key: float(np.mean([v[key] for v in per.values()]))
-    return dict(rci=r["rci"], ci=r["ci"], worst=SKILLS[r["worst"]] if isinstance(r["worst"], int) else r["worst"], ok=ok, core=all(ok),
+    return dict(rci=r["rci"], ci=r["ci"], worst=skills[r["worst"]] if isinstance(r["worst"], int) else r["worst"], ok=ok, core=all(ok),
                 only_skill=m("only_skill"), lost_skill=m("lost_skill"), only_fact=m("only_fact"), lost_fact=m("lost_fact"),
                 found=m("found"), size=m("size"), rand=np.mean([v["rand"] for v in per.values()], 0).tolist(),
-                by_kind={s: v["by_kind"] for s, v in per.items()}, per_skill={SKILLS[s]: float(v["res"][0]) for s, v in per.items()})
+                by_kind={s: v["by_kind"] for s, v in per.items()}, per_skill={skills[s]: float(v["res"][0]) for s, v in per.items()})
+
+
+def sizes(N, first=8, step=2 ** .5):
+    out = [first]
+    while out[-1] < N * .4:
+        out.append(int(out[-1] * step) + 1)
+    return out
+
+
+def smallest(lost, ns, goal=0.5):
+    """First n in ns with lost(n) >= goal, by bisection; the largest if none reaches it."""
+    lo, hi = 0, len(ns) - 1
+    while lo < hi:
+        m = (lo + hi) // 2
+        lo, hi = (lo, m) if lost(ns[m]) >= goal else (m + 1, hi)
+    return ns[lo]
+
+
+def overlap_score(orders, right_cal, right_test, cell_cal, cell_test, shape, nr=5):
+    """orders: per cell (CELLS, or those of the suite), neuron indices from most to least important. right_*(mask) -> correct per question.
+
+    Per cell: n = neurons removed to lose half of it (found on training questions); lost = share of every cell then lost on test
+    questions (chance-corrected, among those the untouched model gets right); rand = the same for layer-matched random sets."""
+    N = shape[0] * shape[1]
+    every = torch.ones(shape, dtype=torch.bool, device=orders[0].device)
+    fc, ft = right_cal(every) == 1, right_test(every) == 1
+    lost = lambda r, q: float(1 - (r[q].mean() - 1 / N_OPT) / (1 - 1 / N_OPT)) if q.any() else float("nan")
+    out = []
+    for i, o in enumerate(orders):
+        top_n = lambda n: torch.zeros(N, dtype=torch.bool, device=o.device).index_fill(0, o[:n], True).view(shape)
+        n = smallest(lambda n: lost(right_cal(~top_n(n)), (cell_cal == i) & fc), sizes(N))
+        k = top_n(n)
+        every_cell = lambda m: [lost(r, (cell_test == j) & ft) for r in [right_test(~m)] for j in range(len(orders))]
+        out.append(dict(n=n, lost=every_cell(k), rand=np.mean([every_cell(like(k.cpu(), 100 * i + s).to(k.device)) for s in range(nr)], 0).tolist()))
+    return out
+
+
+def overlap(net, world, mu, how, device, n=200, draws=6, nr=5, cells=CELLS):
+    """kappa draws one answer y per question, which is noisy on skills the model is sure about: here it is averaged over `draws`."""
+    make = lambda split, seed: world.batch([world.make(s, g, split, None, k) for i, (s, k) in enumerate(cells)
+                                            for g in [random.Random(seed + i)] for _ in range(n)])
+    cal, test, cell = make("train", 11000), make("test", 12000), np.repeat(np.arange(len(cells)), n)
+    every = torch.ones(net.c.layers, net.c.C, dtype=torch.bool, device=device)
+    orders = []
+    for i, (s, _) in enumerate(cells):
+        b = {k: v[torch.from_numpy(cell == i)] for k, v in cal.items()}
+        if how == "kappa":
+            p0 = teacher(net, b, device)
+            E = sum(kappa_effects(net, b, every, mu, p0, device) for _ in range(draws))
+        else:
+            E = energy_effects(net, b, every, mu, device)
+        orders.append(E[world.tasks.index(s)].flatten().argsort(descending=True))
+    return overlap_score(orders, lambda m: right(net, cal, m, mu, device), lambda m: right(net, test, m, mu, device), cell, cell, tuple(every.shape), nr)
+
+
+def overlap_summary(rows, N, cells=CELLS):
+    """Per cell that broke with at most MAX_SHARE of the neurons: loss in the same skill with other symbols, and in other skills, over its own loss.
+    Close to 1: the same neurons serve both. Close to 0: they do not."""
+    out = []
+    for i, r in enumerate(rows):
+        x = np.array(r["lost"]) - np.array(r["rand"])
+        if r["n"] > MAX_SHARE * N or x[i] < .25:
+            continue
+        twin = [x[j] / x[i] for j, c in enumerate(cells) if c[0] == cells[i][0] and j != i]
+        out.append(dict(cell=" ".join(filter(None, cells[i])), n=r["n"], twin=float(twin[0]) if twin else None,
+                        others=float(np.mean([x[j] / x[i] for j, c in enumerate(cells) if c[0] != cells[i][0]]))))
+    return out

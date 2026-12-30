@@ -1,0 +1,30 @@
+routed-diff-l0.2 seed 0 step 1000 loss 0.302 acc [0.996, 0.266, 1.0, 0.996, 0.98, 0.992, 1.0] 213s
+routed-diff-l0.2 seed 0 step 2000 loss 0.030 acc [1.0, 0.969, 1.0, 1.0, 1.0, 1.0, 1.0] 423s
+routed-diff-l0.2 seed 0 step 3000 loss 0.018 acc [1.0, 0.98, 1.0, 1.0, 1.0, 0.992, 1.0] 634s
+routed-diff-l0.2 seed 0 step 4000 loss 0.016 acc [1.0, 0.973, 0.996, 1.0, 1.0, 0.977, 1.0] 844s
+routed-diff-l0.2 seed 0 step 5000 loss 0.011 acc [1.0, 0.992, 1.0, 1.0, 1.0, 1.0, 1.0] 1055s
+routed-diff-l0.2 seed 0 step 6000 loss 0.002 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 1266s
+routed-diff-l0.2_0 planted hidden look 14s
+routed-diff-l0.2_0 planted hidden back 27s
+routed-diff-l0.2_0 planted hidden mix 40s
+routed-diff-l0.2_0 planted hidden both 53s
+routed-diff-l0.2_0 planted hidden place 65s
+routed-diff-l0.2_0 planted hidden pick 78s
+routed-diff-l0.2_0 kappa hidden look 112s
+routed-diff-l0.2_0 kappa hidden back 146s
+routed-diff-l0.2_0 kappa hidden mix 179s
+routed-diff-l0.2_0 kappa hidden both 213s
+routed-diff-l0.2_0 kappa hidden place 247s
+routed-diff-l0.2_0 kappa hidden pick 280s
+routed-diff-l0.2_0 energy hidden look 308s
+routed-diff-l0.2_0 energy hidden back 336s
+routed-diff-l0.2_0 energy hidden mix 364s
+routed-diff-l0.2_0 energy hidden both 392s
+routed-diff-l0.2_0 energy hidden place 419s
+routed-diff-l0.2_0 energy hidden pick 447s
+routed-diff-l0.2_0 acc [1.0, 1.0, 0.998, 1.0, 1.0, 1.0, 1.0] | planted|P RCI +0.92 [True, True, True] | kappa|0.5 RCI +0.80 [True, True, False] | kappa|0.25 RCI +0.91 [True, True, True] | energy|0.5 RCI +0.77 [True, True, False] | energy|0.25 RCI +0.92 [True, True, True]
+routed-diff-l0.2_0 overlap done 52s
+{'model': 'routed-diff-l0.2_0', 'arm': 'old', 'untaught': [0.021, 0.008, 0.012], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_0', 'arm': 'new', 'untaught': [0.011, 0.02, 0.01], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_0', 'arm': 'old without P', 'untaught': [0.0, 0.0, 0.0], 'taught': [1.0, 1.0, 1.0]}
+{'model': 'routed-diff-l0.2_0', 'arm': 'old without random', 'untaught': [0.014, 0.012, 0.03], 'taught': [1.0, 1.0, 1.0]}

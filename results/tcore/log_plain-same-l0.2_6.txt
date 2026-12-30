@@ -1,0 +1,3 @@
+plain-same-l0.2 seed 6 step 1000 loss 0.252 acc [1.0, 0.461, 1.0, 1.0, 1.0, 0.996, 1.0] 140s
+plain-same-l0.2 seed 6 step 2000 loss 0.009 acc [1.0, 0.996, 1.0, 1.0, 1.0, 0.988, 1.0] 281s
+plain-same-l0.2 seed 6 step 3000 loss 0.001 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 423s

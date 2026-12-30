@@ -1,0 +1,31 @@
+routed-p0.025 seed 0 step 1000 loss 1.361 acc [0.258, 0.281, 0.266, 0.297, 0.582, 0.777, 0.996] 135s
+routed-p0.025 seed 0 step 2000 loss 1.088 acc [0.273, 0.441, 0.348, 0.52, 0.773, 0.957, 1.0] 261s
+routed-p0.025 seed 0 step 3000 loss 0.839 acc [0.445, 0.562, 0.48, 0.625, 0.859, 0.965, 1.0] 349s
+routed-p0.025 seed 0 step 4000 loss 0.673 acc [0.465, 0.594, 0.648, 0.676, 0.945, 0.969, 1.0] 438s
+routed-p0.025 seed 0 step 5000 loss 0.412 acc [0.785, 0.781, 0.746, 0.957, 0.93, 0.996, 1.0] 527s
+routed-p0.025 seed 0 step 6000 loss 0.235 acc [0.875, 1.0, 1.0, 0.965, 0.969, 0.934, 1.0] 616s
+routed-p0.025 seed 0 step 7000 loss 0.151 acc [0.945, 1.0, 0.992, 0.984, 0.957, 0.992, 1.0] 704s
+routed-p0.025 seed 0 step 8000 loss 0.178 acc [0.961, 1.0, 1.0, 0.977, 0.938, 0.973, 1.0] 793s
+routed-p0.025 seed 0 step 9000 loss 0.136 acc [0.977, 1.0, 1.0, 0.98, 0.984, 0.996, 1.0] 881s
+routed-p0.025 seed 0 step 10000 loss 0.138 acc [0.992, 1.0, 1.0, 0.992, 0.98, 0.988, 1.0] 970s
+routed-p0.025 seed 0 step 11000 loss 0.146 acc [0.992, 1.0, 0.996, 0.98, 0.98, 1.0, 1.0] 1059s
+routed-p0.025_0 planted hidden order 6s
+routed-p0.025_0 planted hidden hop 13s
+routed-p0.025_0 planted hidden rule 19s
+routed-p0.025_0 planted hidden track 24s
+routed-p0.025_0 planted hidden arith 29s
+routed-p0.025_0 planted hidden count 34s
+routed-p0.025_0 kappa hidden order 47s
+routed-p0.025_0 kappa hidden hop 64s
+routed-p0.025_0 kappa hidden rule 77s
+routed-p0.025_0 kappa hidden track 90s
+routed-p0.025_0 kappa hidden arith 103s
+routed-p0.025_0 kappa hidden count 116s
+routed-p0.025_0 energy hidden order 127s
+routed-p0.025_0 energy hidden hop 142s
+routed-p0.025_0 energy hidden rule 153s
+routed-p0.025_0 energy hidden track 165s
+routed-p0.025_0 energy hidden arith 176s
+routed-p0.025_0 energy hidden count 187s
+routed-p0.025_0 acc [0.99, 1.0, 1.0, 0.988, 0.963, 0.99, 1.0] | planted|P RCI +0.04 [True, True, True] | kappa|0.5 RCI -0.01 [False, False, True] | kappa|0.25 RCI +0.03 [True, False, False] | energy|0.5 RCI -0.02 [False, False, False] | energy|0.25 RCI +0.03 [True, False, False]
+routed-p0.025_0 overlap done 21s

@@ -1,0 +1,9 @@
+plain-diff-l0.2 seed 7 step 1000 loss 0.318 acc [1.0, 0.25, 1.0, 1.0, 1.0, 1.0, 1.0] 139s
+plain-diff-l0.2 seed 7 step 2000 loss 0.057 acc [1.0, 0.848, 1.0, 1.0, 1.0, 0.996, 1.0] 279s
+plain-diff-l0.2 seed 7 step 3000 loss 0.041 acc [1.0, 0.957, 1.0, 1.0, 1.0, 1.0, 1.0] 367s
+plain-diff-l0.2 seed 7 step 4000 loss 0.025 acc [1.0, 0.969, 1.0, 0.996, 1.0, 1.0, 1.0] 439s
+plain-diff-l0.2 seed 7 step 5000 loss 0.023 acc [1.0, 0.977, 1.0, 1.0, 1.0, 1.0, 1.0] 511s
+plain-diff-l0.2 seed 7 step 6000 loss 0.029 acc [1.0, 0.949, 0.996, 1.0, 1.0, 1.0, 1.0] 583s
+plain-diff-l0.2 seed 7 step 7000 loss 0.011 acc [1.0, 0.969, 1.0, 1.0, 0.996, 1.0, 1.0] 656s
+plain-diff-l0.2 seed 7 step 8000 loss 0.009 acc [1.0, 0.992, 1.0, 0.992, 1.0, 1.0, 1.0] 728s
+plain-diff-l0.2 seed 7 step 9000 loss 0.019 acc [1.0, 0.98, 1.0, 1.0, 1.0, 1.0, 0.996] 800s

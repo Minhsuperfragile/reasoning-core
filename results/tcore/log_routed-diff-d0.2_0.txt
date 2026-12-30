@@ -1,0 +1,22 @@
+routed-diff-d0.2 seed 0 step 1000 loss 1.304 acc [0.227, 0.281, 0.285, 0.234, 0.984, 0.527, 1.0] 317s
+routed-diff-d0.2 seed 0 step 2000 loss 1.158 acc [0.277, 0.285, 0.406, 0.234, 1.0, 0.59, 1.0] 606s
+routed-diff-d0.2 seed 0 step 3000 loss 1.165 acc [0.297, 0.32, 0.461, 0.273, 1.0, 0.547, 1.0] 917s
+routed-diff-d0.2 seed 0 step 4000 loss 1.128 acc [0.312, 0.293, 0.441, 0.285, 1.0, 0.609, 1.0] 1128s
+routed-diff-d0.2 seed 0 step 5000 loss 1.105 acc [0.305, 0.273, 0.5, 0.285, 1.0, 0.586, 1.0] 1338s
+routed-diff-d0.2 seed 0 step 6000 loss 1.108 acc [0.301, 0.355, 0.512, 0.297, 1.0, 0.586, 1.0] 1549s
+routed-diff-d0.2 seed 0 step 7000 loss 1.105 acc [0.301, 0.316, 0.508, 0.266, 1.0, 0.586, 1.0] 1760s
+routed-diff-d0.2 seed 0 step 8000 loss 1.087 acc [0.293, 0.332, 0.504, 0.289, 0.992, 0.641, 1.0] 1970s
+routed-diff-d0.2 seed 0 step 9000 loss 1.109 acc [0.328, 0.297, 0.445, 0.289, 1.0, 0.637, 1.0] 2181s
+routed-diff-d0.2 seed 0 step 10000 loss 1.054 acc [0.328, 0.293, 0.473, 0.238, 0.996, 0.605, 1.0] 2392s
+routed-diff-d0.2 seed 0 step 11000 loss 1.044 acc [0.309, 0.297, 0.543, 0.277, 1.0, 0.625, 1.0] 2603s
+routed-diff-d0.2 seed 0 step 12000 loss 1.025 acc [0.336, 0.312, 0.5, 0.297, 1.0, 0.656, 1.0] 2814s
+routed-diff-d0.2 seed 0 step 13000 loss 1.091 acc [0.336, 0.312, 0.535, 0.297, 1.0, 0.652, 1.0] 3024s
+routed-diff-d0.2 seed 0 step 14000 loss 1.084 acc [0.309, 0.32, 0.496, 0.285, 1.0, 0.656, 1.0] 3235s
+routed-diff-d0.2 seed 0 step 15000 loss 1.133 acc [0.34, 0.32, 0.559, 0.309, 1.0, 0.629, 1.0] 3446s
+routed-diff-d0.2 seed 0 step 16000 loss 1.114 acc [0.312, 0.312, 0.52, 0.293, 1.0, 0.637, 1.0] 3656s
+routed-diff-d0.2 seed 0 step 17000 loss 1.092 acc [0.285, 0.297, 0.492, 0.277, 1.0, 0.664, 1.0] 3867s
+routed-diff-d0.2 seed 0 step 18000 loss 1.131 acc [0.32, 0.332, 0.527, 0.266, 1.0, 0.621, 1.0] 4078s
+routed-diff-d0.2 seed 0 step 19000 loss 1.069 acc [0.293, 0.289, 0.52, 0.281, 1.0, 0.68, 1.0] 4289s
+routed-diff-d0.2 seed 0 step 20000 loss 1.120 acc [0.34, 0.316, 0.551, 0.285, 1.0, 0.648, 1.0] 4496s
+routed-diff-d0.2_0 acc [0.287, 0.318, 0.477, 0.31, 1.0, 0.588, 1.0]
+routed-diff-d0.2_0 overlap done 45s

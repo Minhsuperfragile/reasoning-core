@@ -1,0 +1,23 @@
+plain_0 planted hidden order 7s
+plain_0 planted hidden hop 14s
+plain_0 planted hidden rule 19s
+plain_0 planted hidden track 24s
+plain_0 planted hidden arith 30s
+plain_0 planted hidden count 35s
+plain_0 kappa hidden order 48s
+plain_0 kappa hidden hop 66s
+plain_0 kappa hidden rule 79s
+plain_0 kappa hidden track 92s
+plain_0 kappa hidden arith 105s
+plain_0 kappa hidden count 118s
+plain_0 energy hidden order 129s
+plain_0 energy hidden hop 145s
+plain_0 energy hidden rule 156s
+plain_0 energy hidden track 168s
+plain_0 energy hidden arith 179s
+plain_0 energy hidden count 191s
+plain_0 acc [0.985, 1.0, 0.998, 0.993, 0.975, 1.0, 1.0] | planted|P RCI -0.02 [False, False, True] | kappa|0.5 RCI +0.13 [True, True, False] | kappa|0.25 RCI +0.01 [False, False, False] | energy|0.5 RCI +0.42 [True, True, False] | energy|0.25 RCI +0.27 [True, True, False]
+
+real	3m12.216s
+user	0m0.000s
+sys	0m0.000s

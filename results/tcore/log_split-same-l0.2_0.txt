@@ -1,0 +1,10 @@
+split-same-l0.2 seed 0 step 1000 loss 0.301 acc [1.0, 0.293, 1.0, 1.0, 1.0, 1.0, 0.984] 153s
+split-same-l0.2 seed 0 step 2000 loss 0.279 acc [1.0, 0.312, 1.0, 1.0, 1.0, 0.996, 1.0] 370s
+split-same-l0.2 seed 0 step 3000 loss 0.290 acc [1.0, 0.34, 1.0, 1.0, 1.0, 1.0, 1.0] 518s
+split-same-l0.2 seed 0 step 4000 loss 0.278 acc [1.0, 0.344, 1.0, 1.0, 1.0, 1.0, 1.0] 608s
+split-same-l0.2 seed 0 step 5000 loss 0.280 acc [1.0, 0.328, 1.0, 1.0, 1.0, 1.0, 1.0] 697s
+split-same-l0.2 seed 0 step 6000 loss 0.337 acc [1.0, 0.344, 1.0, 1.0, 1.0, 1.0, 0.996] 786s
+split-same-l0.2 seed 0 step 7000 loss 0.319 acc [1.0, 0.328, 1.0, 1.0, 1.0, 1.0, 1.0] 874s
+split-same-l0.2 seed 0 step 8000 loss 0.320 acc [1.0, 0.379, 1.0, 1.0, 1.0, 1.0, 1.0] 963s
+split-same-l0.2 seed 0 step 9000 loss 0.010 acc [1.0, 1.0, 0.996, 1.0, 1.0, 0.992, 1.0] 1108s
+split-same-l0.2 seed 0 step 10000 loss 0.007 acc [1.0, 1.0, 1.0, 1.0, 1.0, 0.996, 1.0] 1281s

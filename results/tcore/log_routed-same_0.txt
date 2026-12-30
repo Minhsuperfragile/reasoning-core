@@ -1,0 +1,32 @@
+routed-same seed 0 step 1000 loss 1.532 acc [0.316, 0.34, 0.422, 0.281, 1.0, 0.281, 1.0] 97s
+routed-same seed 0 step 2000 loss 1.557 acc [0.379, 0.363, 0.488, 0.32, 1.0, 0.324, 1.0] 190s
+routed-same seed 0 step 3000 loss 1.475 acc [0.309, 0.363, 0.441, 0.359, 1.0, 0.461, 1.0] 283s
+routed-same seed 0 step 4000 loss 0.726 acc [0.465, 0.34, 0.996, 0.578, 1.0, 1.0, 1.0] 376s
+routed-same seed 0 step 5000 loss 0.273 acc [1.0, 0.363, 1.0, 1.0, 1.0, 0.996, 1.0] 470s
+routed-same seed 0 step 6000 loss 0.326 acc [1.0, 0.352, 1.0, 1.0, 1.0, 0.988, 1.0] 563s
+routed-same seed 0 step 7000 loss 0.295 acc [1.0, 0.332, 1.0, 1.0, 1.0, 0.996, 1.0] 655s
+routed-same seed 0 step 8000 loss 0.267 acc [1.0, 0.551, 1.0, 1.0, 1.0, 0.992, 1.0] 748s
+routed-same seed 0 step 9000 loss 0.040 acc [1.0, 0.945, 1.0, 1.0, 1.0, 1.0, 1.0] 841s
+routed-same seed 0 step 10000 loss 0.043 acc [1.0, 0.949, 1.0, 1.0, 1.0, 1.0, 1.0] 934s
+routed-same seed 0 step 11000 loss 0.021 acc [1.0, 0.98, 1.0, 0.996, 1.0, 1.0, 1.0] 1027s
+routed-same seed 0 step 12000 loss 0.013 acc [1.0, 0.992, 1.0, 1.0, 1.0, 1.0, 1.0] 1120s
+routed-same_0 planted hidden look 6s
+routed-same_0 planted hidden back 12s
+routed-same_0 planted hidden mix 17s
+routed-same_0 planted hidden both 23s
+routed-same_0 planted hidden place 28s
+routed-same_0 planted hidden pick 34s
+routed-same_0 kappa hidden look 48s
+routed-same_0 kappa hidden back 63s
+routed-same_0 kappa hidden mix 78s
+routed-same_0 kappa hidden both 92s
+routed-same_0 kappa hidden place 107s
+routed-same_0 kappa hidden pick 122s
+routed-same_0 energy hidden look 134s
+routed-same_0 energy hidden back 145s
+routed-same_0 energy hidden mix 157s
+routed-same_0 energy hidden both 169s
+routed-same_0 energy hidden place 181s
+routed-same_0 energy hidden pick 192s
+routed-same_0 acc [1.0, 0.988, 1.0, 1.0, 1.0, 1.0, 1.0] | planted|P RCI +0.97 [True, True, False] | kappa|0.5 RCI +0.50 [True, True, False] | kappa|0.25 RCI +0.96 [True, True, False] | energy|0.5 RCI +0.58 [True, True, False] | energy|0.25 RCI +0.97 [True, True, False]
+routed-same_0 overlap done 22s

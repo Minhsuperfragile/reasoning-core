@@ -1,0 +1,19 @@
+03:34:30 GPU 1.3 GB used, 14.4 free (needs 10.7); RAM 18.9 GB free (needs 13)
+03:35:30 GPU 1.3 GB used, 14.4 free (needs 10.7); RAM 19.0 GB free (needs 13)
+03:36:30 GPU 1.3 GB used, 14.4 free (needs 10.7); RAM 19.0 GB free (needs 13)
+W1229 03:36:31.515000 16688 .venv-dory\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+g:\Code\Python\reasoning-core\.venv-dory\Lib\site-packages\megatron_fsdp\mixed_precision.py:115: UserWarning: Transformer Engine and Apex are not installed. Falling back to local implementations of multi_tensor_applier and multi_tensor_scale
+  warnings.warn(
+W1229 03:36:32.142000 16688 .venv-dory\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/774 [00:00<?, ?it/s]Loading weights:   1%|          | 9/774 [00:00<00:11, 68.95it/s]Loading weights:   2%|▏         | 19/774 [00:00<00:11, 66.28it/s]Loading weights:   4%|▍         | 31/774 [00:00<00:09, 77.21it/s]Loading weights:   5%|▌         | 41/774 [00:00<00:09, 77.09it/s]Loading weights:   7%|▋         | 54/774 [00:00<00:09, 78.95it/s]Loading weights:  10%|▉         | 75/774 [00:00<00:06, 102.55it/s]Loading weights:  14%|█▍        | 112/774 [00:00<00:04, 153.84it/s]Loading weights:  18%|█▊        | 140/774 [00:01<00:03, 170.42it/s]Loading weights:  21%|██        | 160/774 [00:01<00:03, 177.43it/s]Loading weights:  23%|██▎       | 178/774 [00:01<00:03, 164.64it/s]Loading weights:  25%|██▌       | 195/774 [00:01<00:04, 144.45it/s]Loading weights:  27%|██▋       | 210/774 [00:01<00:03, 143.18it/s]Loading weights:  30%|██▉       | 232/774 [00:01<00:03, 159.73it/s]Loading weights:  32%|███▏      | 249/774 [00:01<00:03, 160.51it/s]Loading weights:  35%|███▍      | 270/774 [00:01<00:03, 159.04it/s]Loading weights:  37%|███▋      | 288/774 [00:02<00:03, 155.55it/s]Loading weights:  41%|████      | 314/774 [00:02<00:02, 178.76it/s]Loading weights:  43%|████▎     | 333/774 [00:02<00:02, 179.57it/s]Loading weights:  46%|████▌     | 355/774 [00:02<00:02, 189.06it/s]Loading weights:  48%|████▊     | 375/774 [00:02<00:02, 171.28it/s]Loading weights:  51%|█████     | 393/774 [00:02<00:02, 151.49it/s]Loading weights:  53%|█████▎    | 409/774 [00:02<00:02, 137.02it/s]Loading weights:  55%|█████▍    | 424/774 [00:03<00:02, 126.10it/s]Loading weights:  57%|█████▋    | 439/774 [00:03<00:02, 111.74it/s]Loading weights:  60%|█████▉    | 462/774 [00:03<00:02, 129.47it/s]Loading weights: 100%|██████████| 774/774 [00:03<00:00, 228.56it/s]
+model loaded in 8s
+  token 200: 9.11 GB used, 9.25 held, card free 5.0
+  token 400: 9.39 GB used, 9.52 held, card free 4.7
+  token 600: 9.66 GB used, 10.03 held, card free 4.2
+  token 800: 9.93 GB used, 10.61 held, card free 3.6
+  token 1000: 10.21 GB used, 10.74 held, card free 3.5
+  token 1200: 10.48 GB used, 10.93 held, card free 3.3
+CUDA out of memory. Tried to allocate 350.00 MiB. GPU 0 has a total capacity of 15.93 GiB of which 2.16 GiB is free. 12.81 GiB allowed; Of the allocated memory 11.41 GiB is allocated by PyTorch, and 1.12 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+out of GPU memory: the same batch again in a minute
+  token 200: 9.11 GB used, 9.25 held, card free 5.0
+  token 400: 9.39 GB used, 9.51 held, card free 4.7

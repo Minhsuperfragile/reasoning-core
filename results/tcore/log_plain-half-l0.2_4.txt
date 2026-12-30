@@ -1,0 +1,7 @@
+plain-half-l0.2 seed 4 step 1000 loss 0.293 acc [0.996, 0.289, 1.0, 0.996, 1.0, 0.996, 1.0] 142s
+plain-half-l0.2 seed 4 step 2000 loss 0.051 acc [1.0, 0.93, 1.0, 1.0, 1.0, 1.0, 1.0] 257s
+plain-half-l0.2 seed 4 step 3000 loss 0.027 acc [1.0, 0.977, 1.0, 1.0, 1.0, 1.0, 1.0] 329s
+plain-half-l0.2 seed 4 step 4000 loss 0.018 acc [1.0, 0.969, 1.0, 1.0, 1.0, 1.0, 1.0] 401s
+plain-half-l0.2 seed 4 step 5000 loss 0.011 acc [1.0, 0.949, 1.0, 1.0, 1.0, 1.0, 1.0] 473s
+plain-half-l0.2 seed 4 step 6000 loss 0.018 acc [1.0, 0.988, 1.0, 1.0, 1.0, 1.0, 1.0] 545s
+plain-half-l0.2 seed 4 step 7000 loss 0.013 acc [1.0, 0.984, 1.0, 1.0, 1.0, 1.0, 1.0] 617s

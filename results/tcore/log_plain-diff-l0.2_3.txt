@@ -1,0 +1,22 @@
+plain-diff-l0.2 seed 3 step 1000 loss 0.540 acc [1.0, 0.273, 1.0, 0.996, 1.0, 0.242, 1.0] 144s
+plain-diff-l0.2 seed 3 step 2000 loss 0.014 acc [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] 284s
+plain-diff-l0.2 seed 3 step 3000 loss 0.002 acc [1.0, 0.996, 1.0, 0.996, 1.0, 0.996, 1.0] 427s
+plain-diff-l0.2_3 planted hidden look 12s
+plain-diff-l0.2_3 planted hidden back 23s
+plain-diff-l0.2_3 planted hidden mix 33s
+plain-diff-l0.2_3 planted hidden both 44s
+plain-diff-l0.2_3 planted hidden place 55s
+plain-diff-l0.2_3 planted hidden pick 66s
+plain-diff-l0.2_3 kappa hidden look 94s
+plain-diff-l0.2_3 kappa hidden back 122s
+plain-diff-l0.2_3 kappa hidden mix 150s
+plain-diff-l0.2_3 kappa hidden both 172s
+plain-diff-l0.2_3 kappa hidden place 185s
+plain-diff-l0.2_3 kappa hidden pick 199s
+plain-diff-l0.2_3 energy hidden look 210s
+plain-diff-l0.2_3 energy hidden back 221s
+plain-diff-l0.2_3 energy hidden mix 233s
+plain-diff-l0.2_3 energy hidden both 244s
+plain-diff-l0.2_3 energy hidden place 256s
+plain-diff-l0.2_3 energy hidden pick 267s
+plain-diff-l0.2_3 acc [0.998, 0.998, 1.0, 1.0, 1.0, 1.0, 1.0] | planted|P RCI -0.01 [False, False, True] | kappa|0.5 RCI +0.23 [True, True, True] | kappa|0.25 RCI +0.10 [True, True, True] | energy|0.5 RCI +0.23 [True, True, False] | energy|0.25 RCI +0.14 [True, True, True]

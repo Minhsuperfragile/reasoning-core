@@ -1,0 +1,244 @@
+23:57:22 GPU 1.8 GB used, 13.9 free (needs 10.7); RAM 17.6 GB free (needs 13)
+23:58:22 GPU 1.4 GB used, 14.3 free (needs 10.7); RAM 19.4 GB free (needs 13)
+23:59:22 GPU 1.6 GB used, 14.1 free (needs 10.7); RAM 19.3 GB free (needs 13)
+W1228 23:59:23.831000 19240 .venv-dory\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+g:\Code\Python\reasoning-core\.venv-dory\Lib\site-packages\megatron_fsdp\mixed_precision.py:115: UserWarning: Transformer Engine and Apex are not installed. Falling back to local implementations of multi_tensor_applier and multi_tensor_scale
+  warnings.warn(
+W1228 23:59:24.472000 19240 .venv-dory\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/774 [00:00<?, ?it/s]Loading weights:   1%|          | 5/774 [00:00<00:17, 43.65it/s]Loading weights:   2%|▏         | 14/774 [00:00<00:12, 62.27it/s]Loading weights:   3%|▎         | 25/774 [00:00<00:12, 62.08it/s]Loading weights:   4%|▍         | 32/774 [00:00<00:12, 57.62it/s]Loading weights:   6%|▌         | 45/774 [00:00<00:10, 67.92it/s]Loading weights:   7%|▋         | 56/774 [00:00<00:10, 70.43it/s]Loading weights:   9%|▉         | 72/774 [00:00<00:08, 83.96it/s]Loading weights:  13%|█▎        | 101/774 [00:01<00:05, 113.30it/s]Loading weights:  32%|███▏      | 246/774 [00:01<00:01, 372.89it/s]Loading weights:  37%|███▋      | 284/774 [00:01<00:01, 280.40it/s]Loading weights:  41%|████      | 315/774 [00:01<00:02, 206.71it/s]Loading weights:  44%|████▍     | 340/774 [00:02<00:02, 187.76it/s]Loading weights:  47%|████▋     | 362/774 [00:02<00:02, 175.00it/s]Loading weights:  49%|████▉     | 381/774 [00:02<00:02, 160.15it/s]Loading weights:  52%|█████▏    | 404/774 [00:02<00:02, 173.26it/s]Loading weights:  55%|█████▍    | 423/774 [00:02<00:02, 155.55it/s]Loading weights:  57%|█████▋    | 442/774 [00:02<00:02, 137.88it/s]Loading weights:  60%|██████    | 465/774 [00:02<00:02, 151.85it/s]Loading weights:  63%|██████▎   | 489/774 [00:03<00:01, 169.57it/s]Loading weights:  66%|██████▌   | 508/774 [00:03<00:01, 147.15it/s]Loading weights:  68%|██████▊   | 524/774 [00:03<00:01, 135.52it/s]Loading weights:  70%|██████▉   | 539/774 [00:03<00:01, 131.00it/s]Loading weights: 100%|██████████| 774/774 [00:03<00:00, 220.35it/s]
+model loaded in 9s
+23:59:38 alone k=1: 10/400 batches, about 4 min left for this part
+23:59:44 alone k=1: 20/400 batches, about 4 min left for this part
+23:59:50 alone k=1: 30/400 batches, about 4 min left for this part
+23:59:57 alone k=1: 40/400 batches, about 4 min left for this part
+00:00:04 alone k=1: 50/400 batches, about 4 min left for this part
+00:00:13 alone k=1: 60/400 batches, about 4 min left for this part
+00:00:22 alone k=1: 70/400 batches, about 4 min left for this part
+00:00:31 alone k=1: 80/400 batches, about 4 min left for this part
+00:00:37 alone k=1: 90/400 batches, about 4 min left for this part
+00:00:45 alone k=1: 100/400 batches, about 4 min left for this part
+00:00:52 alone k=1: 110/400 batches, about 4 min left for this part
+00:01:00 alone k=1: 120/400 batches, about 3 min left for this part
+00:01:07 alone k=1: 130/400 batches, about 3 min left for this part
+00:01:15 alone k=1: 140/400 batches, about 3 min left for this part
+00:01:24 alone k=1: 150/400 batches, about 3 min left for this part
+00:01:33 alone k=1: 160/400 batches, about 3 min left for this part
+00:01:40 alone k=1: 170/400 batches, about 3 min left for this part
+00:01:47 alone k=1: 180/400 batches, about 3 min left for this part
+00:01:55 alone k=1: 190/400 batches, about 3 min left for this part
+00:02:03 alone k=1: 200/400 batches, about 3 min left for this part
+00:02:10 alone k=1: 210/400 batches, about 2 min left for this part
+00:02:17 alone k=1: 220/400 batches, about 2 min left for this part
+00:02:24 alone k=1: 230/400 batches, about 2 min left for this part
+00:02:32 alone k=1: 240/400 batches, about 2 min left for this part
+00:02:38 alone k=1: 250/400 batches, about 2 min left for this part
+00:02:45 alone k=1: 260/400 batches, about 2 min left for this part
+00:02:52 alone k=1: 270/400 batches, about 2 min left for this part
+00:03:01 alone k=1: 280/400 batches, about 1 min left for this part
+00:03:08 alone k=1: 290/400 batches, about 1 min left for this part
+00:03:16 alone k=1: 300/400 batches, about 1 min left for this part
+00:03:25 alone k=1: 310/400 batches, about 1 min left for this part
+00:03:35 alone k=1: 320/400 batches, about 1 min left for this part
+00:03:43 alone k=1: 330/400 batches, about 1 min left for this part
+00:03:48 alone k=1: 340/400 batches, about 1 min left for this part
+00:03:55 alone k=1: 350/400 batches, about 1 min left for this part
+00:04:01 alone k=1: 360/400 batches, about 0 min left for this part
+00:04:07 alone k=1: 370/400 batches, about 0 min left for this part
+00:04:13 alone k=1: 380/400 batches, about 0 min left for this part
+00:04:19 alone k=1: 390/400 batches, about 0 min left for this part
+00:04:26 alone k=1: 400/400 batches, about 0 min left for this part
+00:04:38 alone k=4: 10/400 batches, about 8 min left for this part
+00:04:52 alone k=4: 20/400 batches, about 8 min left for this part
+00:05:06 alone k=4: 30/400 batches, about 8 min left for this part
+00:05:21 alone k=4: 40/400 batches, about 8 min left for this part
+00:05:35 alone k=4: 50/400 batches, about 8 min left for this part
+00:05:50 alone k=4: 60/400 batches, about 8 min left for this part
+00:06:06 alone k=4: 70/400 batches, about 8 min left for this part
+00:06:23 alone k=4: 80/400 batches, about 8 min left for this part
+00:06:37 alone k=4: 90/400 batches, about 8 min left for this part
+00:06:52 alone k=4: 100/400 batches, about 7 min left for this part
+00:07:08 alone k=4: 110/400 batches, about 7 min left for this part
+00:07:26 alone k=4: 120/400 batches, about 7 min left for this part
+00:07:41 alone k=4: 130/400 batches, about 7 min left for this part
+00:07:57 alone k=4: 140/400 batches, about 7 min left for this part
+00:08:16 alone k=4: 150/400 batches, about 6 min left for this part
+00:08:37 alone k=4: 160/400 batches, about 6 min left for this part
+00:08:51 alone k=4: 170/400 batches, about 6 min left for this part
+00:09:07 alone k=4: 180/400 batches, about 6 min left for this part
+00:09:24 alone k=4: 190/400 batches, about 5 min left for this part
+00:09:44 alone k=4: 200/400 batches, about 5 min left for this part
+00:09:58 alone k=4: 210/400 batches, about 5 min left for this part
+00:10:13 alone k=4: 220/400 batches, about 5 min left for this part
+00:10:29 alone k=4: 230/400 batches, about 4 min left for this part
+00:10:47 alone k=4: 240/400 batches, about 4 min left for this part
+00:11:00 alone k=4: 250/400 batches, about 4 min left for this part
+00:11:15 alone k=4: 260/400 batches, about 4 min left for this part
+00:11:32 alone k=4: 270/400 batches, about 3 min left for this part
+00:11:51 alone k=4: 280/400 batches, about 3 min left for this part
+00:12:08 alone k=4: 290/400 batches, about 3 min left for this part
+00:12:26 alone k=4: 300/400 batches, about 3 min left for this part
+00:12:46 alone k=4: 310/400 batches, about 2 min left for this part
+00:13:09 alone k=4: 320/400 batches, about 2 min left for this part
+00:13:22 alone k=4: 330/400 batches, about 2 min left for this part
+00:13:34 alone k=4: 340/400 batches, about 2 min left for this part
+00:13:48 alone k=4: 350/400 batches, about 1 min left for this part
+00:14:01 alone k=4: 360/400 batches, about 1 min left for this part
+00:14:16 alone k=4: 370/400 batches, about 1 min left for this part
+00:14:30 alone k=4: 380/400 batches, about 1 min left for this part
+00:14:43 alone k=4: 390/400 batches, about 0 min left for this part
+00:14:57 alone k=4: 400/400 batches, about 0 min left for this part
+00:15:44 equal k=1: 10/32 batches, about 2 min left for this part
+00:16:41 equal k=1: 20/32 batches, about 1 min left for this part
+00:17:48 equal k=1: 30/32 batches, about 0 min left for this part
+00:18:05 equal k=1: 32/32 batches, about 0 min left for this part
+00:19:52 equal k=4: 10/32 batches, about 4 min left for this part
+00:22:01 equal k=4: 20/32 batches, about 2 min left for this part
+00:24:39 equal k=4: 30/32 batches, about 0 min left for this part
+00:25:19 equal k=4: 32/32 batches, about 0 min left for this part
+00:26:04 padded k=1: 10/149 batches, about 11 min left for this part
+00:26:57 padded k=1: 20/149 batches, about 11 min left for this part
+00:27:59 padded k=1: 30/149 batches, about 11 min left for this part
+00:28:54 padded k=1: 40/149 batches, about 10 min left for this part
+00:29:50 padded k=1: 50/149 batches, about 9 min left for this part
+00:30:57 padded k=1: 60/149 batches, about 8 min left for this part
+00:31:53 padded k=1: 70/149 batches, about 7 min left for this part
+00:32:53 padded k=1: 80/149 batches, about 7 min left for this part
+00:33:49 padded k=1: 90/149 batches, about 6 min left for this part
+00:34:41 padded k=1: 100/149 batches, about 5 min left for this part
+00:35:47 padded k=1: 110/149 batches, about 4 min left for this part
+00:36:55 padded k=1: 120/149 batches, about 3 min left for this part
+00:37:56 padded k=1: 130/149 batches, about 2 min left for this part
+00:38:42 padded k=1: 140/149 batches, about 1 min left for this part
+00:39:25 padded k=1: 149/149 batches, about 0 min left for this part
+00:41:12 padded k=4: 10/149 batches, about 25 min left for this part
+00:43:12 padded k=4: 20/149 batches, about 24 min left for this part
+00:45:28 padded k=4: 30/149 batches, about 24 min left for this part
+00:47:37 padded k=4: 40/149 batches, about 22 min left for this part
+00:49:52 padded k=4: 50/149 batches, about 21 min left for this part
+00:52:31 padded k=4: 60/149 batches, about 19 min left for this part
+00:54:43 padded k=4: 70/149 batches, about 17 min left for this part
+00:57:04 padded k=4: 80/149 batches, about 15 min left for this part
+00:59:17 padded k=4: 90/149 batches, about 13 min left for this part
+01:01:20 padded k=4: 100/149 batches, about 11 min left for this part
+01:03:55 padded k=4: 110/149 batches, about 9 min left for this part
+01:06:36 padded k=4: 120/149 batches, about 7 min left for this part
+01:09:00 padded k=4: 130/149 batches, about 4 min left for this part
+01:10:48 padded k=4: 140/149 batches, about 2 min left for this part
+01:12:30 padded k=4: 149/149 batches, about 0 min left for this part
+{
+ "per_k": {
+  "1": {
+   "n": 400,
+   "n_with_equal_length_batch": 400,
+   "padded": {
+    "flips": 3,
+    "flips_on_all": 3,
+    "by_task": {
+     "turn": 0,
+     "switch": 1,
+     "order": 0,
+     "linked": 0,
+     "liar": 0,
+     "sum": 0,
+     "day": 1,
+     "count": 1
+    },
+    "median_gap_flipped": 0.125,
+    "median_gap_unflipped": 0.75,
+    "measured": 400,
+    "in_full_batch": 400,
+    "in_batch_with_padding": 25,
+    "row_itself_padded": 12
+   },
+   "equal": {
+    "flips": 4,
+    "flips_on_all": 4,
+    "by_task": {
+     "turn": 0,
+     "switch": 2,
+     "order": 0,
+     "linked": 0,
+     "liar": 0,
+     "sum": 0,
+     "day": 1,
+     "count": 1
+    },
+    "median_gap_flipped": 0.125,
+    "median_gap_unflipped": 0.75,
+    "measured": 400,
+    "in_full_batch": 399,
+    "in_batch_with_padding": 0,
+    "row_itself_padded": 0
+   },
+   "flip_share_padded": 0.0075,
+   "flip_share_equal": 0.01,
+   "accuracy": {
+    "alone": 0.4975,
+    "padded": 0.49,
+    "alone_where_equal": 0.4975,
+    "equal": 0.4875
+   },
+   "a_passed": true,
+   "b_passed_padded": true,
+   "b_passed_equal": true
+  },
+  "4": {
+   "n": 400,
+   "n_with_equal_length_batch": 400,
+   "padded": {
+    "flips": 2,
+    "flips_on_all": 2,
+    "by_task": {
+     "turn": 1,
+     "switch": 0,
+     "order": 0,
+     "linked": 0,
+     "liar": 0,
+     "sum": 0,
+     "day": 0,
+     "count": 1
+    },
+    "median_gap_flipped": 0.0,
+    "median_gap_unflipped": 0.5000000596046448,
+    "measured": 400,
+    "in_full_batch": 400,
+    "in_batch_with_padding": 25,
+    "row_itself_padded": 12
+   },
+   "equal": {
+    "flips": 2,
+    "flips_on_all": 2,
+    "by_task": {
+     "turn": 1,
+     "switch": 0,
+     "order": 0,
+     "linked": 0,
+     "liar": 0,
+     "sum": 0,
+     "day": 0,
+     "count": 1
+    },
+    "median_gap_flipped": 0.0,
+    "median_gap_unflipped": 0.5000000596046448,
+    "measured": 400,
+    "in_full_batch": 399,
+    "in_batch_with_padding": 0,
+    "row_itself_padded": 0
+   },
+   "flip_share_padded": 0.005,
+   "flip_share_equal": 0.005,
+   "accuracy": {
+    "alone": 0.6075,
+    "padded": 0.61,
+    "alone_where_equal": 0.6075,
+    "equal": 0.61
+   },
+   "a_passed": true,
+   "b_passed_padded": true,
+   "b_passed_equal": true
+  }
+ },
+ "direct_batching": "padded",
+ "batch": 48,
+ "questions": 400
+}

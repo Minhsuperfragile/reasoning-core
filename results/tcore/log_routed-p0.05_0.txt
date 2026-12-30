@@ -1,0 +1,34 @@
+routed-p0.05 seed 0 step 1000 loss 1.309 acc [0.242, 0.254, 0.285, 0.277, 0.559, 0.867, 1.0] 304s
+routed-p0.05 seed 0 step 2000 loss 1.174 acc [0.305, 0.375, 0.309, 0.402, 0.809, 0.914, 1.0] 637s
+routed-p0.05 seed 0 step 3000 loss 0.861 acc [0.41, 0.516, 0.477, 0.641, 0.836, 0.961, 0.988] 936s
+routed-p0.05 seed 0 step 4000 loss 0.452 acc [0.715, 0.789, 0.715, 0.93, 0.914, 0.977, 1.0] 1234s
+routed-p0.05 seed 0 step 5000 loss 0.201 acc [0.891, 1.0, 0.988, 0.961, 0.922, 0.965, 1.0] 1484s
+routed-p0.05 seed 0 step 6000 loss 0.220 acc [0.973, 1.0, 0.996, 0.938, 0.965, 0.988, 1.0] 1779s
+routed-p0.05 seed 0 step 7000 loss 0.157 acc [0.977, 1.0, 1.0, 0.977, 0.957, 0.992, 1.0] 1952s
+routed-p0.05 seed 0 step 8000 loss 0.178 acc [0.965, 0.996, 1.0, 0.992, 0.965, 0.984, 1.0] 2047s
+routed-p0.05 seed 0 step 9000 loss 0.136 acc [0.977, 1.0, 1.0, 0.992, 0.988, 1.0, 1.0] 2147s
+routed-p0.05 seed 0 step 10000 loss 0.152 acc [0.98, 1.0, 0.992, 0.98, 0.957, 0.996, 1.0] 2337s
+routed-p0.05 seed 0 step 11000 loss 0.115 acc [0.973, 1.0, 1.0, 0.988, 0.996, 0.996, 1.0] 2536s
+routed-p0.05 seed 0 step 12000 loss 0.111 acc [0.984, 1.0, 1.0, 0.98, 0.953, 1.0, 1.0] 2729s
+routed-p0.05 seed 0 step 13000 loss 0.144 acc [0.996, 1.0, 1.0, 0.992, 0.984, 0.996, 1.0] 2932s
+routed-p0.05 seed 0 step 14000 loss 0.101 acc [0.992, 1.0, 1.0, 0.988, 0.984, 1.0, 1.0] 3171s
+routed-p0.05_0 planted hidden order 15s
+routed-p0.05_0 planted hidden hop 34s
+routed-p0.05_0 planted hidden rule 47s
+routed-p0.05_0 planted hidden track 60s
+routed-p0.05_0 planted hidden arith 73s
+routed-p0.05_0 planted hidden count 87s
+routed-p0.05_0 kappa hidden order 125s
+routed-p0.05_0 kappa hidden hop 166s
+routed-p0.05_0 kappa hidden rule 207s
+routed-p0.05_0 kappa hidden track 228s
+routed-p0.05_0 kappa hidden arith 248s
+routed-p0.05_0 kappa hidden count 268s
+routed-p0.05_0 energy hidden order 285s
+routed-p0.05_0 energy hidden hop 308s
+routed-p0.05_0 energy hidden rule 325s
+routed-p0.05_0 energy hidden track 342s
+routed-p0.05_0 energy hidden arith 358s
+routed-p0.05_0 energy hidden count 376s
+routed-p0.05_0 acc [0.993, 1.0, 1.0, 0.99, 0.99, 0.998, 1.0] | planted|P RCI +0.10 [True, True, True] | kappa|0.5 RCI +0.07 [True, False, False] | kappa|0.25 RCI +0.09 [True, False, False] | energy|0.5 RCI +0.07 [True, False, False] | energy|0.25 RCI +0.09 [True, False, False]
+routed-p0.05_0 overlap done 32s
