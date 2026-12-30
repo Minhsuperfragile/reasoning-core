@@ -153,7 +153,7 @@ def test_measure_and_overlap_run_on_a_suite(tmp_path, monkeypatch):
     import argparse
     import json
 
-    import run_tcore
+    from experiments.tiny import run_tcore
     from tcore.model import Cfg, Net, save
     monkeypatch.setattr(run_tcore, "MODELS", tmp_path / "m")
     monkeypatch.setattr(run_tcore, "OUT", tmp_path / "r")

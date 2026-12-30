@@ -3,8 +3,8 @@ import random
 
 import torch
 
-import swap as W
-from check_rci import NEW, new_skill
+from experiments.tiny import swap as W
+from experiments.tiny.check_rci import NEW, new_skill
 from tcore.data import latin, make_world
 from tcore.model import Cfg, Net
 

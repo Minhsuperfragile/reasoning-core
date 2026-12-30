@@ -4,7 +4,7 @@ import random
 import pytest
 import torch
 
-import swap_real as W
+from experiments.real import swap_real as W
 
 
 @pytest.mark.parametrize("skill", ["add.sym", "mul.sym", "copy.mul"])

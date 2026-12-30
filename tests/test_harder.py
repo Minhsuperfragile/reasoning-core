@@ -4,7 +4,7 @@ import re
 
 import pytest
 
-import harder as H
+from experiments.real import harder as H
 
 ALL = H.tasks()
 

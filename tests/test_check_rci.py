@@ -8,7 +8,7 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import check_rci as cr  # noqa: E402
+from experiments.tiny import check_rci as cr  # noqa: E402
 from tcore.data import Calc, latin  # noqa: E402
 from tcore.model import Cfg, Net, save  # noqa: E402
 from tcore.train import planted  # noqa: E402

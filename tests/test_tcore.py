@@ -202,7 +202,7 @@ def test_measure_and_show_end_to_end(tmp_path, monkeypatch):
     import argparse
     import json
 
-    import run_tcore
+    from experiments.tiny import run_tcore
     from tcore.model import save
     monkeypatch.setattr(run_tcore, "MODELS", tmp_path / "m")
     monkeypatch.setattr(run_tcore, "OUT", tmp_path / "r")

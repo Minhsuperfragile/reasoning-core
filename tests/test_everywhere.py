@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import pytest
 import torch
 
-import everywhere as W
+from experiments.real import everywhere as W
 
 ALL = {k: g for d in W.tasks(0).values() for k, g in d.items()}
 

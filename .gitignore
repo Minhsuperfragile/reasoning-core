@@ -1,8 +1,13 @@
 .venv/
 __pycache__/
 .pytest_cache/
-# trained small transformers (python run_tcore.py train ...)
+# trained small transformers (python -m experiments.tiny.run_tcore train ...)
 models/
 # masks, scores and activations: big, kept on disk only
 results/**/*.pt
 results/**/*.npz
+.venv-dory/
+*.egg-info/
+# the data is a release asset (scripts/fetch_assets.sh)
+data/*
+!data/README.md

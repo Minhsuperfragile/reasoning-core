@@ -4,8 +4,8 @@ import json
 import pytest
 import torch
 
-import dory as D
-import harder as H
+from experiments.real import dory as D
+from experiments.real import harder as H
 
 # ---------------------------------------------------------------- D1, D2, D3 on results whose outcome is known
 

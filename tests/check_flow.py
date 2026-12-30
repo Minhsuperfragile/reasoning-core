@@ -9,7 +9,7 @@ from pathlib import Path
 import torch
 from transformers import GraniteConfig, GraniteForCausalLM, OlmoeConfig, OlmoeForCausalLM
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from rcore import flow, stream  # noqa: E402
 
 stream.hf_hub_download = lambda repo, f, **k: str(Path(repo) / f)

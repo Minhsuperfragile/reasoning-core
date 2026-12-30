@@ -3,7 +3,7 @@ import random
 
 import pytest
 
-import edit_granite as E
+from experiments.real import edit_granite as E
 
 ALL = E.SKILLS + E.STAY + E.PROBE + [E.OPS[0] + ".zib", E.OPS[1] + ".zib"]
 

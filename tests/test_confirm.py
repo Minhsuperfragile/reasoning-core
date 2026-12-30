@@ -5,8 +5,8 @@ import numpy as np
 import pytest
 import torch
 
-import confirm as C
-from swap import Swaps
+from experiments.tiny import confirm as C
+from experiments.tiny.swap import Swaps
 from tcore.data import make_world
 from tcore.model import Cfg, Net
 

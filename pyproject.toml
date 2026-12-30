@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reasoning-core"
+version = "0.1.0"
+requires-python = ">=3.12"
+# the same pins as requirements.txt
+dependencies = [
+    "torch==2.11.0",
+    "transformers==5.27.1",
+    "accelerate==1.16.0",
+    "datasets==5.2.0",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "pytest==9.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["rcore*", "tcore*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
