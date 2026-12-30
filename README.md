@@ -76,7 +76,7 @@ Dory needs a separate environment: see `results/dory/env.txt` and [PREREG_DORY.m
 
 Trained models and data are not in the repository. Download the archives from Google Drive:
 
-**Google Drive: link to be added**
+[**Google Drive: link to be added**](https://drive.google.com/drive/folders/1WdZvyVWRhI_SJ59nlLkIAvmNE4ilBHH3?usp=sharing)
 
 Then, with FOLDER the folder that holds them:
 
