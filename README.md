@@ -50,10 +50,10 @@ src/rcore/       selection, ridge re-solve, pruned models, tasks, RCI
 src/tcore/       the small transformers and their data
 experiments/     pruning (report §1-5), stages (§6), core (§7-9), rci (§10),
                  tiny (§11, 13, 14), real (§12, 14-17)
-scripts/         sweep.sh, facts.sh, fetch_assets.sh
+scripts/         sweep.sh, facts.sh, unpack_assets.sh, checksums
 docs/            REPORT.md, THEORY.md, prereg/
 tests/           pytest
-data/ models/    downloaded from the release (not in git)
+data/ models/    downloaded from Google Drive (not in git)
 results/         saved tables, logs and per-question results
 ```
 
@@ -74,10 +74,14 @@ Dory needs a separate environment: see `results/dory/env.txt` and [PREREG_DORY.m
 
 ## Models and data
 
-Trained models and data are not in the repository. They are in the release **v1.0**:
+Trained models and data are not in the repository. Download the archives from Google Drive:
+
+**Google Drive: link to be added**
+
+Then, with FOLDER the folder that holds them:
 
 ```bash
-bash scripts/fetch_assets.sh       # downloads, unpacks and checks SHA-256
+bash scripts/unpack_assets.sh FOLDER   # unpacks and checks SHA-256
 ```
 
 | Archive | Content | Size |
@@ -86,7 +90,7 @@ bash scripts/fetch_assets.sh       # downloads, unpacks and checks SHA-256
 | `planted-granite.tar` | only the neurons added to Granite as planted controls; no Granite weights | about 140 MB |
 | `data.tar.gz` | question sets and calibration text | about 1 MB |
 
-Intermediate masks and activations (`results/**/*.pt`, `*.npz`) are not published and must be recomputed. The base models (Granite, OLMo, Qwen and others) are not redistributed here.
+Intermediate masks and activations (`results/**/*.pt`, `*.npz`) are not published and must be recomputed. The base models (Granite, OLMo, Qwen and others) are not redistributed here. The `.pt` files are Python pickles: load them only if you trust this source.
 
 ## Running
 

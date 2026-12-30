@@ -1,6 +1,6 @@
 # Data
 
-The files are not in git. `bash scripts/fetch_assets.sh data` downloads them from release v1.0.
+The files are not in git. They are in `data.tar.gz` on Google Drive: see "Models and data" in the main [README](../README.md).
 
 | File | Content | Source and licence |
 |---|---|---|

@@ -8,6 +8,6 @@ results/**/*.pt
 results/**/*.npz
 .venv-dory/
 *.egg-info/
-# the data is a release asset (scripts/fetch_assets.sh)
+# the data is on Google Drive (link in README.md)
 data/*
 !data/README.md
